@@ -48,8 +48,8 @@ to select the relevant points for the n-m distance matrix.
 Since, we mostly need a distance matrix, there should be at least an option to return distance matrix only and omit extra work on extracting paths. Should it be different function? It would be nice if extracted paths could be in form of phRouting 'path' type with additional 'from' and 'to' columns.
 
 **Points that need discussion**
-What should be exact Function arguments?
-What should the Pseudo Code look like?
-Should we use boost Warshall Implementation or write it from scratch so as to build simultaneous path Matrix?
-What should be functions return format?
-How can we provide options for n source, to m destination kind of problem?
+* What should be exact Function arguments?
+* What should the Pseudo Code look like?
+* Should we use boost Warshall Implementation or write it from scratch so as to build simultaneous path Matrix?
+* What should be functions return format?
+* How can we provide options for n source, to m destination kind of problem?
