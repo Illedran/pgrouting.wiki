@@ -53,6 +53,7 @@ Since, we mostly need a distance matrix, there should be at least an option to r
 Since, we mostly need a distance matrix, there should be at least an option to return distance matrix only and omit extra work on extracting paths. Should it be different function? It would be nice if extracted paths could be in form of phRouting 'path' type with additional 'from' and 'to' columns.
 
 **Points that need discussion**
+
 * What should be exact Function arguments?
 
 * What should the Pseudo Code look like?
