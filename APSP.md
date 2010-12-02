@@ -15,13 +15,21 @@ The boost implementation of Warshall returns just a distance matrix: [[http://ww
 
 
 **Possible pseudo-code**
+
 Build graph from bounding box
+
 if num pairs is < some limit then   //According to bound mentioned above
+
  loop thought pairs and solve shortest path
+
 else
+
  use APSP algorithm
+
 return results as:
+
 from,to,distance[,array{from,node,node,...,to}]
+
 
 
 **Possible function prototype **
