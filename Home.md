@@ -1,7 +1,7 @@
 # Quick Links
 
 * [[Automated Testing (Unit Tests)]]
-* [[GSoC2011 - Time Dependent / Dynamic Shortest Path|TDSP]]
-* [[GSoC2011 - Multi-modal Public Transit Routing|multimodal]]
+* [[Time Dependent / Dynamic Shortest Path]]
+* [[Multi-modal Public Transit Routing]]
 * [[All Pair Shortest Path (APSP)|APSP]]
 
