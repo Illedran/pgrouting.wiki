@@ -2,6 +2,6 @@
 
 * [[Automated Testing (Unit Tests)]]
 * [[Time Dependent / Dynamic Shortest Path|Time-dependent---Dynamic-Shortest-Path]]
-* [[Multi-modal Public Transit Routing|Multi-modal-public-transit-routing]]
+* [[Multi-modal Public Transit Routing|Multi-modal-Public-Transit-Routing]]
 * [[All Pair Shortest Path (APSP)|APSP]]
 
