@@ -1,0 +1,1 @@
+Some good place to start might be the PostGIS testing chapter: [[http://postgis.refractions.net/docs/ch02.html#id2630100]]
