@@ -1,3 +1,3 @@
 # Quick Links
 
-* [[APSP|All Pair Shortest Path (APSP)]]
+* [[All Pair Shortest Path (APSP)|APSP]]
