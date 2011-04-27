@@ -73,6 +73,6 @@ Note - This plan is subject to minor changes as the project proceeds.
     * Wrap-up any remaining tasks.
     * Start working on the final report for the project.
 
-#17th August - 22nd August:
+**17th August - 22nd August:**
 
     * Complete and Submit the final report for the project.
