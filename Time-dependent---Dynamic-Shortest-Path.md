@@ -18,7 +18,8 @@ You can find regular updates on what I am doing on my blog: [[http://floatingpoi
 
 
 ### ToDo [Tickets]
-...
+* Acquire time dependent data for testing
+
 
 
 
