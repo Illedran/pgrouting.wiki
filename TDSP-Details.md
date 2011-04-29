@@ -25,14 +25,19 @@ The pseudo-code for solving the Single source – destination query is as follow
 **Initialization:**
 
 For all i ∈ N\{s} : EAsi(t)←∞
+
 EAss(t)←t
+
 S ←N
 
 **Main Loop:**
 
 While S != ∅
+
 Select i ∈ S minimizing EAsi(t) S ←S\{i}
+
 For all j such that (i, j) ∈ A
+
 EAsj(t) ← min{EAsj(t), aij(EAsi(t))}
 
 **4. The result will be returned**
