@@ -33,7 +33,7 @@ S ←N
 While S != ∅
 Select i ∈ S minimizing EAsi(t) S ←S\{i}
 For all j such that (i, j) ∈ A
-EAsj(t)←min{EAsj(t), aij(EAsi(t))}
+EAsj(t) ← min{EAsj(t), aij(EAsi(t))}
 
 **4. The result will be returned**
 //Todo- write details
