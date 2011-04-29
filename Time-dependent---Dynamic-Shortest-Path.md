@@ -7,6 +7,7 @@ This module aims at extending the pgRouting library to support time-dependent sh
 * Proposal: [[http://www.google-melange.com/gsoc/project/google/gsoc2011/jaymahadeokar/7001]]
 * Timeline: [[http://wiki.osgeo.org/wiki/Google_Summer_of_Code_2011_Ideas#Timeline]]
 * Tentative project plan as per initial proposal: [[TDSP tentative project plan]]
+* Implementation Details: [[TDSP Details]]
 
 ### Weekly Reports
 [[http://wiki.osgeo.org/wiki/Google_Summer_of_Code_2011_Ideas#Weekly_reports]]
