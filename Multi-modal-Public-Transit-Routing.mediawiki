@@ -2,6 +2,10 @@
 
 To implement multi-modal public transport routing(MMPTR) functions in pgRouting and to make pgrouting easy to use for various applications dealing with public transport.
 
+==Code==
+
+Live, Unstable, Tests failing code is accessible at this branch: [[/justjkk/pgrouting/tree/mmptr|https://github.com/justjkk/pgrouting/tree/mmptr]].
+
 ==GSoC Links==
 
 * [[Link to Project Proposal|http://www.google-melange.com/gsoc/proposal/review/google/gsoc2011/justjkk/1]]
@@ -29,7 +33,7 @@ To implement multi-modal public transport routing(MMPTR) functions in pgRouting 
 ==ToDo(Tickets)==
 ===Pre-GSoC===
 
-* Create a test environment for pgRouting functions
+* <del>Create a test environment for pgRouting functions</del>
 * Write Tests for MMPTR functions
 
 ===Target 1===
