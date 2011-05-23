@@ -8,7 +8,7 @@ The basic overview of Time Dependent Shortest Path (TDSP) Algorithm is as follow
 
 We assume we have following database tables:
 
-   1. Ways: (On lines of the one in pgrouting-workshop)
+1. Ways: (On lines of the one in pgrouting-workshop)
 
     * gid
     * source
@@ -16,19 +16,18 @@ We assume we have following database tables:
     * name
     * the_geom
     * static_length    (In case time dependent routing is not used)
-    * any other attributes..
+    * any other attributes
 
-    2.  TimeDepCosts
+2.  TimeDepCosts
 
     * gid
     * day_of_week
     * time_of_day
     * travel_time / arrival_time
-
-    3. TurnRestrictions (Time dependent)
+    
+3. TurnRestrictions (Time dependent)
 
     * node/source
-
     * time_from
     * time_to
     * node_to
@@ -43,11 +42,7 @@ If in time-dependent shortest path query with turn restrictions is made , all 3 
 //Same as normal dijkstra - Return type
 CREATE TYPE path_result AS (vertex_id integer, edge_id integer, cost float8); 
 
-
------------------------------------------------------------------------
--- Core function for time dependent shortest_path computation
--- See README for description
------------------------------------------------------------------------
+//Main time dependent query
 CREATE OR REPLACE FUNCTION time_dependent_shortest_path(sql text, source_id integer,
         target_id integer, directed boolean, has_reverse_cost boolean, day_of_week integer, time_of_day double precision)
         RETURNS SETOF path_result
@@ -58,7 +53,8 @@ CREATE OR REPLACE FUNCTION time_dependent_shortest_path(sql text, source_id inte
 //TODO: Decide what wrapper functions will be required, including bounding box and sliding window functionality.
 
 **2. Using the information, a graph will be generated**
-Code Design
+
+Code Design:
 
 Additional DS to be used besides normal dijkstra:
     typedef struct Time_Dependent_Costs
@@ -93,9 +89,13 @@ It  will generate the boost graph using the information in edge_t.
 It will generate the WeightMap using information in time_dep_cost_t.
 
 WeightMap:
-It is a type of Boost::PropertyMap.
-The key will be Boost::Tuple<unsigned int,int,double>  - representing <edgeId,day_of_week,time_of_day>
-The value will be cost (double)
+The design would be more modular if we keep the weightMap independent of the underlying time conventions. This algorithm can also be used for non-road networks.
+So, whatever the underlying time conventions, we can assume that in the end the query should return pairs like:
+
+( (edgeId, offset_time) , travel_time/speed)
+
+We will assume that query_start_time is 0, i.e we offset every thing by query_start_time.
+The offset_time will be as follows:
 
 Then it will call the dijkstra_time_dep_shortest_path() defined in time_dep_dijkstra_shortest_path.hpp
 This will be the core algorithm.
@@ -132,29 +132,7 @@ For all j such that (i, j) ∈ A
 
 EAsj(t) ← min{EAsj(t), aij(EAsi(t))}
 
-**weightMap Abstraction**
-
-I think the design would be more modular if we keep the weightMap independent of the underlying time conventions. Since as Daniel pointed out, this algorithm can also be used for non-road networks.
-
-So, whatever the underlying time conventions, we can assume that in the end the query should return pairs like:
-
-< <edgeId, offset_time> , travel_time/speed >
-
-We will assume that query_start_time is 0, i.e we offset every thing by query_start_time.
-The offset_time will be as follows:
-
-As in above example,
-If start_tme is 02:00 and day_of_week is -1, and delta as 10 hours.
-
-Then, edge entries for edgeId 1 will be:
-< <1, 05:00 > , 30 mph>
-< <1, 08:01 > , 55 mph>
-< <1, 14:31 > , 30 mph>
-
-Basically, the offset_time will abstract out any internal details of weekdays, change of days etc and it will just contain the offset from start_time.
-
-This will greatly simplify the core time dependent dijkstra implementation.
-
+//Todo finalize detlails.
 
 **4. The result will be returned**
 //Todo- write details
