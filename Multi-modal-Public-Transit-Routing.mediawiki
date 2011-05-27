@@ -4,7 +4,7 @@ To implement multi-modal public transport routing(MMPTR) functions in pgRouting 
 
 ==Code==
 
-Live, Unstable, Tests failing code is accessible at this branch: [[/justjkk/pgrouting/tree/mmptr|https://github.com/justjkk/pgrouting/tree/mmptr]].
+Live, Unstable, Tests failing code is accessible through [[gsoc-multimodal|https://github.com/pgRouting/pgrouting/tree/gsoc-multimodal]] branch.
 
 ==GSoC Links==
 
@@ -15,20 +15,20 @@ Live, Unstable, Tests failing code is accessible at this branch: [[/justjkk/pgro
 ==Weekly Reports==
 (Ref: [[http://wiki.osgeo.org/wiki/Google_Summer_of_Code_2011_Ideas#Weekly_reports]])
 
-#<nowiki>[2011/05/29]</nowiki>(Target 1) - [[Dummy Link|http://jkk-2010.blogspot.com/2011/05/GSoC-week1-report.html]]
-#<nowiki>[2011/06/05]</nowiki>(Target 1)
-#<nowiki>[2011/06/12]</nowiki>(Target 2)
-#<nowiki>[2011/06/19]</nowiki>(Target 2)
-#<nowiki>[2011/06/26]</nowiki>(Target 3)
-#<nowiki>[2011/07/03]</nowiki>(Target 3)
-#<nowiki>[2011/07/10]</nowiki>(Code Cleanup)
-#<nowiki>[2011/07/17]</nowiki>(MidTerm Week)
-#<nowiki>[2011/07/24]</nowiki>(Target 4)
-#<nowiki>[2011/07/31]</nowiki>(Target 5)
-#<nowiki>[2011/08/07]</nowiki>(Target 6)
-#<nowiki>[2011/08/14]</nowiki>(Documentation)
-#<nowiki>[2011/08/21]</nowiki>(Documentation)
-#<nowiki>[2011/08/28]</nowiki>(Final Evaluations)
+#<nowiki>[2011/05/27]</nowiki>(Target 1)
+#<nowiki>[2011/06/03]</nowiki>(Target 1) 
+#<nowiki>[2011/06/10]</nowiki>(Target 2) 
+#<nowiki>[2011/06/17]</nowiki>(Target 2) 
+#<nowiki>[2011/06/24]</nowiki>(Target 3)
+#<nowiki>[2011/07/01]</nowiki>(Target 3)
+#<nowiki>[2011/07/08]</nowiki>(Code Cleanup)
+#<nowiki>[2011/07/15]</nowiki>(MidTerm Week)
+#<nowiki>[2011/07/22]</nowiki>(Target 4)
+#<nowiki>[2011/07/29]</nowiki>(Target 5)
+#<nowiki>[2011/08/05]</nowiki>(Target 6)
+#<nowiki>[2011/08/12]</nowiki>(Documentation)
+#<nowiki>[2011/08/19]</nowiki>(Documentation)
+#<nowiki>[2011/08/26]</nowiki>(Final Evaluations)
 
 ==ToDo(Tickets)==
 ===Pre-GSoC===
