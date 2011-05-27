@@ -15,7 +15,7 @@ Live, Unstable, Tests failing code is accessible through [[gsoc-multimodal|https
 ==Weekly Reports==
 (Ref: [[http://wiki.osgeo.org/wiki/Google_Summer_of_Code_2011_Ideas#Weekly_reports]])
 
-#<nowiki>[2011/05/27]</nowiki>(Target 1)
+#<nowiki>[2011/05/27]</nowiki>(Target 1) - [[Weekly Report|http://lists.osgeo.org/pipermail/soc/2011-May/001318.html]]
 #<nowiki>[2011/06/03]</nowiki>(Target 1) 
 #<nowiki>[2011/06/10]</nowiki>(Target 2) 
 #<nowiki>[2011/06/17]</nowiki>(Target 2) 
