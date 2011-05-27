@@ -10,8 +10,7 @@ This module aims at extending the pgRouting library to support time-dependent sh
 * Implementation Details: [[TDSP Details]]
 
 ### Weekly Reports
-[[http://wiki.osgeo.org/wiki/Google_Summer_of_Code_2011_Ideas#Weekly_reports]]
-1. [2010/xx/xx] [[Some text with link to sub-page]]
+1. [27-May-2011] https://github.com/jay-mahadeokar/GSoc-2011-Project-Docs/blob/master/weekly-reports/27-May-2011
 
 ###Blog
 You can find regular updates on what I am doing on my blog: [[http://floatingpoints.wordpress.com/category/gsoc2011/]]
