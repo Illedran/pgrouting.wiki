@@ -34,7 +34,6 @@ Live, Unstable, Tests failing code is accessible through [[gsoc-multimodal|https
 ===Pre-GSoC===
 
 * <del>Create a test environment for pgRouting functions</del>
-* Write Tests for MMPTR functions
 
 ===Target 1===
 
@@ -42,13 +41,12 @@ Live, Unstable, Tests failing code is accessible through [[gsoc-multimodal|https
 
 ===Target 2===
 
-* Pass cunit tests written for sm_public_transit_routing c function
-* Pass unittest tests written for sm_public_transit_routing sql function
+* <del>Pass unittest tests written for non-scheduled routing sql function</del>
 
 ===Target 3===
 
-* Pass all tests written for sm_public_transit_scheduled_routing function
-* Pass all tests written for connect_stops_* wrapper functions
+* Pass all tests written for scheduled routing sql function
+* Pass all tests written for wrapper functions
 
 ===Code cleanup===
 
@@ -62,11 +60,11 @@ Live, Unstable, Tests failing code is accessible through [[gsoc-multimodal|https
 
 ===Target 5===
 
-* Pass tests for wrapper functions connect_points_*, *_itinerary and *_with_geom
+* Pass tests for wrapper functions of multi-modal routing functions
 
 ===Target 6===
 
-* Write data importers to import transit data(Eg: GTFS) into database.
+* <del>Write data importers to import transit data(Eg: GTFS) into database.</del>
 
 ===Documentation===
 
