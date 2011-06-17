@@ -4,4 +4,6 @@
 * [[Time Dependent / Dynamic Shortest Path|Time-dependent---Dynamic-Shortest-Path]]
 * [[Multi-modal Public Transit Routing|Multi-modal-Public-Transit-Routing]]
 * [[All Pair Shortest Path (APSP)|APSP]]
+* [[2.0 Development Plan|v2.0-plan]]
+
 
