@@ -19,7 +19,7 @@ Live, Unstable, Tests failing code is accessible through [[gsoc-multimodal|https
 #<nowiki>[2011/06/03]</nowiki>(Target 1) - [[2nd Week Report|http://lists.osgeo.org/pipermail/soc/2011-June/001349.html]]
 #<nowiki>[2011/06/10]</nowiki>(Target 2) - [[3rd Week Report|http://lists.osgeo.org/pipermail/soc/2011-June/001379.html]]
 #<nowiki>[2011/06/17]</nowiki>(Target 2) - [[4th Week Report|http://lists.osgeo.org/pipermail/soc/2011-June/001397.html]]
-#<nowiki>[2011/06/24]</nowiki>(Target 3)
+#<nowiki>[2011/06/24]</nowiki>(Target 3) - [[5th Week Report|http://lists.osgeo.org/pipermail/soc/2011-June/001421.html]]
 #<nowiki>[2011/07/01]</nowiki>(Target 3)
 #<nowiki>[2011/07/08]</nowiki>(Code Cleanup)
 #<nowiki>[2011/07/15]</nowiki>(MidTerm Week)
