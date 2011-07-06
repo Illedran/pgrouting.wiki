@@ -21,36 +21,38 @@ If only static shortest path query is made, then only table 1 is required. If ti
 
 ### Time Dependent SQL Query prototype:
 
-CREATE OR REPLACE FUNCTION time_dependent_shortest_path
-(
-        sql text, 
-        source_id integer, 
-        target_id integer, 
-        directed boolean, 
-        has_reverse_cost boolean, 
-        time_dep_sql text,
-        query_start_time integer
-)
-RETURNS SETOF path_result AS '$libdir/librouting_tdsp' 
-LANGUAGE 'C' IMMUTABLE STRICT;
+        CREATE OR REPLACE FUNCTION time_dependent_shortest_path
+        (
+                sql text, 
+                source_id integer, 
+                target_id integer, 
+                directed boolean, 
+                has_reverse_cost boolean, 
+                time_dep_sql text,
+                query_start_time integer
+        )
+        RETURNS SETOF path_result AS '$libdir/librouting_tdsp' 
+        LANGUAGE 'C' IMMUTABLE STRICT;
 
 ## 2. The postgresql Server Programming Interface is used to retrieve data from database.
 The time_dependent_shortest_path query is internally calls the dynamically loaded objects which are postgresql C functions. It is defined in tdsp.h [3].
 The Server Programming Interface (SPI) is used to retrieve tuples from ways table into array of edge_columns, defined in tdsp.h.  Similarly tuples from time_dep_costs table are retrieved into array of weight_map_elements. 
 These are then passed on to the tdsp_wrapper() function which has following prototype:
-int tdsp_wrapper(		
-	edge_columns_t *edges, 
-	unsigned int edge_count, 
-	weight_map_element_t *weight_map_elements, 
-	int weight_map_element_count,
-	int start_vertex, 
-	int end_vertex,
-            bool directed, 
-            bool has_reverse_cost,
-            path_element_t **path, 
-            int *path_count, 
-            char **err_msg
-);
+
+         int tdsp_wrapper
+         (		
+	        edge_columns_t *edges, 
+	        unsigned int edge_count, 
+	        weight_map_element_t *weight_map_elements, 
+	        int weight_map_element_count,
+	        int start_vertex, 
+	        int end_vertex,
+                bool directed, 
+                bool has_reverse_cost,
+                path_element_t **path, 
+                int *path_count, 
+                char **err_msg
+          );
 The tdsp_wrapper internally calls the tdsp() function, details are given in next section.
 
 ### Core function Assumption:
