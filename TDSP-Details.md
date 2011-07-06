@@ -93,7 +93,7 @@ The pseudo-code for solving the Single source – destination query is as follow
 
 ## The design overview is as follows:
 
-
+[ https://github.com/jay-mahadeokar/GSoc-2011-Project-Docs/blob/master/Images/designOverview.png ]
 
 ### Edge Wrapper 
 The edges retrieved from the ways table are fed to the edge wrapper. The edge wrapper provides wrapper functions that help answer queries like - 
