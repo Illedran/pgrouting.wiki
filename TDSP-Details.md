@@ -97,18 +97,21 @@ The pseudo-code for solving the Single source – destination query is as follow
 
 ### Edge Wrapper 
 The edges retrieved from the ways table are fed to the edge wrapper. The edge wrapper provides wrapper functions that help answer queries like - 
-Given an edge_id, what are the source and target vertex ids.
-Given source and target vertex ids, what is the edge id.
+
+* Given an edge_id, what are the source and target vertex ids.
+* Given source and target vertex ids, what is the edge id.
 
 ### Weight Map 
 The weight map elements retrieved from the time_dep_costs table are fed to the Weight Map. It answers queries like - 
-Given an edge_id and start_time, what is the travel time for the edge.
+
+* Given an edge_id and start_time, what is the travel time for the edge.
 
 ### Binary Heap 
 It is used as priority queue while performing time dependent dijkstra search. It provides following functionality -
-Insert – Add a vertex to the heap.
-Decrease_Key – Given a vertex_id and delta value, decrease the key of that vertex by delta.
-Delete_min – Delete and return the vertex with minimum key value and rebalance the heap.
+
+* Insert – Add a vertex to the heap.
+* Decrease_Key – Given a vertex_id and delta value, decrease the key of that vertex by delta.
+* Delete_min – Delete and return the vertex with minimum key value and rebalance the heap.
 
 ### Boost Adjecency List Graph
 It is the graph constructed from the edges retrieved from ways table. It is used to examine the out_edges from a vertex while running the time dependent dijkstra algorithm. It offers many flexible options. For more details refer the boost documentation [2].
