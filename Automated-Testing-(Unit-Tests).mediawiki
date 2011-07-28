@@ -40,3 +40,15 @@ The code is under active development in a separate branch: [https://github.com/j
 * The basic framework for creating test database, loading just compiled SQL functions, creating and populating test tables are done
 * Very primitive testing for Dijkstra(proof of concept) is implemented
 * Have to write tests for all core and wrapper SQL functions with diverse test data
+
+==Writing New tests==
+===SQL Testing===
+
+* Add necessary sql files inside SetUpDB function in tests/__init__.py
+* Create ''yourdata''.sql and ''yourdata''.csv files under tests/loaders ( use simplegraph.csv and simplegraph.sql for the format )
+* Create ''yourtest''.py in tests/ using tests/test_dijktra.py as reference
+* Use loadTable() inside SetUp function of ''yourtest'' class and pass ''yourdata'' as argument to load ''yourdata''.sql and ''yourdata''.csv during testing
+* Add ''yourtest''.py inside tests/CMakeLists.txt
+* Make sure you have a tests/settings.py copied from tests/settings.py.sample and filled with actual values
+* <code>cmake; make; make test</code> to test the application
+* Or run ''yourtest''.py to run your test alone
