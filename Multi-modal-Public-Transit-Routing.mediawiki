@@ -24,7 +24,7 @@ Live, Unstable, Tests failing code is accessible through [[gsoc-multimodal|https
 #<nowiki>[2011/07/08]</nowiki>(Code Cleanup) - [[7th Week Report|http://lists.osgeo.org/pipermail/soc/2011-July/001465.html]]
 #<nowiki>[2011/07/15]</nowiki>(MidTerm Week) - [[8th Week Report|http://lists.osgeo.org/pipermail/soc/2011-July/001483.html]]
 #<nowiki>[2011/07/22]</nowiki>(Target 4) - [[9th Week Report|http://lists.osgeo.org/pipermail/soc/2011-July/001502.html]]
-#<nowiki>[2011/07/29]</nowiki>(Target 5)
+#<nowiki>[2011/07/29]</nowiki>(Target 5) - [[10th Week Report|http://lists.osgeo.org/pipermail/soc/2011-July/001530.html]]
 #<nowiki>[2011/08/05]</nowiki>(Target 6)
 #<nowiki>[2011/08/12]</nowiki>(Documentation)
 #<nowiki>[2011/08/19]</nowiki>(Documentation)
