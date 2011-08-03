@@ -1,4 +1,3 @@
-
 ###Pre-requisites:
 
 Compile and install the code from the github gsoc-tdsp branch.
@@ -16,7 +15,7 @@ Now, to make sure you have installed the tdsp function, type:
 
 It should show the installed function. If not perform the following command:
 
-        CREATE OR REPLACE FUNCTION time_dependent_shortest_path
+        CREATE OR REPLACE FUNCTION pgr_time_dependent_shortest_path
         (
             sql text, 
             source_id integer, 
