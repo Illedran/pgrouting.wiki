@@ -17,8 +17,11 @@ Now, to make sure you have installed the tdsp function, type:
 ```sql        
        \df+ 'time_dependent_shortest_path'
 ```
+
 It should show the installed function. If not perform the following command:
+
 ```sql
+
         CREATE OR REPLACE FUNCTION pgr_time_dependent_shortest_path
         (
             sql text, 
