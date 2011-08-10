@@ -2,19 +2,23 @@
 
 Compile and install the code from the github gsoc-tdsp branch.
 
+
+```sql
         cmake -DWITH_DD=ON
         sudo make install
-
+```
 To make sure the time_dependent_shortest_path function is installed, log in to pgrouting-worskhop database.
 
+```sql
         Psql pgrouting-workshop
-
+```
 Now, to make sure you have installed the tdsp function, type:
-        
-        \df+ 'time_dependent_shortest_path'
 
+```sql        
+       \df+ 'time_dependent_shortest_path'
+```
 It should show the installed function. If not perform the following command:
-
+```sql
         CREATE OR REPLACE FUNCTION pgr_time_dependent_shortest_path
         (
             sql text, 
@@ -27,10 +31,12 @@ It should show the installed function. If not perform the following command:
        )
        RETURNS SETOF path_result AS '$libdir/librouting_tdsp' 
        LANGUAGE 'C' IMMUTABLE STRICT;
+```
 
 Along with the ways table in pgrouting-workshop, we need an additional table time_dep_costs.
 Give the following command:
 
+```sql
         create table time_dep_costs
         (
 	    edge_id integer,
@@ -38,9 +44,11 @@ Give the following command:
 	    end_time integer,
 	    travel_time double precision
         );
+```
 
 Now we create a function which will populate the time_dep_costs table with time_dependent_data:
 
+```sql
         create function generate_time_dep_data() returns integer as $$
         declare 
         way ways%rowtype;
@@ -103,20 +111,22 @@ Now we create a function which will populate the time_dep_costs table with time_
 	    RETURN 1;
         END;
         $$ language plpgsql;
-
+```
 
 
 You can play around with the values and times. Example to disable the roads with class_id 106 from 9 AM to 10 AM, perform following command:
 
+```sql
         update time_dep_costs set travel_time = 100000 where edge_id in (select gid from ways where class_id = 106) and start_time = 9; 
-
+```
 
 Now we are ready to try out the queries.
 
 Perform the following query:
 
-        SELECT * FROM time_dependent_shortest_path(' SELECT gid as id, source::integer, target::integer, length::double precision as cost FROM ways', 81, 359, true, false,'SELECT edge_id, start_time ,travel_time from time_dep_costs',14);
-
+```sql
+        SELECT * FROM pgr_time_dependent_shortest_path(' SELECT gid as id, source::integer, target::integer, length::double precision as cost FROM ways', 81, 359, true, false,'SELECT edge_id, start_time ,travel_time from time_dep_costs',14);
+```
 Expected output:
 
      vertex_id | edge_id |       cost       
@@ -146,7 +156,8 @@ Expected output:
 
 Now if you perform the following query:
 
-        SELECT * FROM time_dependent_shortest_path('SELECT gid as id, source::integer, target::integer, length::double precision as cost FROM ways', 81, 359, true, false,'SELECT edge_id, start_time ,travel_time from time_dep_costs',9);
-
+```sql
+        SELECT * FROM pgr_time_dependent_shortest_path('SELECT gid as id, source::integer, target::integer, length::double precision as cost FROM ways', 81, 359, true, false,'SELECT edge_id, start_time ,travel_time from time_dep_costs',9);
+```
 
 The outputs are different. The path returned by second query where query_start_time is 9 avoids the edge (81,82) since its cost is too high, its class_id = 106, and instead takes a longer route of 39 hops.  On other hand, path returned by 1st query where query_start_time is 14 returns shortest path of 20 hops.
