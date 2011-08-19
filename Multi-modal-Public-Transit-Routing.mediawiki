@@ -55,7 +55,7 @@ Live, Unstable, Tests failing code is accessible through [[gsoc-multimodal|https
 
 ===Target 4===
 
-* Pass tests for core multi-modal routing functions
+* <del>Pass tests for core multi-modal routing functions</del>
 
 ===Target 5===
 
