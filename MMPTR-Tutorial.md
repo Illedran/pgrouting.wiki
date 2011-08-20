@@ -1,27 +1,28 @@
-# Installation from source
-## Pre-requisites
+# Transit Routing Tutorial
+## Installation from source
+### Pre-requisites
 1. [cmake](http://www.cmake.org)
 2. postgresql-server
 3. boost-graph library 1.46
 
-## Ubuntu
+### Ubuntu
 The following commands and instructions should help you install and set up on a fresh Ubuntu system.
 
-### Installing Postgresql
+#### Installing Postgresql
 
 ```bash
 sudo apt-get install postgresql
 #TODO: Create a user
 ```
 
-### Installing Postgis
+#### Installing Postgis
 
 ```bash
 sudo apt-get install postgis
 ```
 Refer [here](http://brandonkonkle.com/blog/2010/jul/19/setting-template_postgis-lucid/) for instructions on creating a postgis template database.
 
-### Installing Boost-1.46
+#### Installing Boost-1.46
 If using Ubuntu 11.10, boost 1.46 can be installed from the repository,
 
 ```bash
@@ -37,20 +38,20 @@ sudo mkdir -p /usr/local/include/boost
 sudo cp -r boost_1_46_1/boost/graph /usr/local/include/boost/
 ```
 
-### Installing Build utilities
+#### Installing Build utilities
 
 ```bash
 sudo apt-get install gcc g++ cmake
 ```
 
-### Installing Required libraries
+#### Installing Required libraries
 
 ```bash
 sudo apt-get install postgresql-server-dev-all libpq-dev libcunit1-dev \
 libgmp-dev
 ```
 
-### Compiling
+#### Compiling
 
 ```bash
 PGROUTING_PATH=/usr/local/src/pgrouting
@@ -60,27 +61,27 @@ make
 sudo make install
 ```
 
-# Testing
+## Testing
 
 1. Copy test/settings.sample.py into settings.py
 2. Edit settings.py with actual database username, password, etc..
 3. If you don't have a postgis template, refer [here](http://brandonkonkle.com/blog/2010/jul/19/setting-template_postgis-lucid/)
 3. Invoke `make test` from inside `PGROUTING_PATH`
 
-# Configuring Database
+## Configuring Database
 
-## Create a transit database
+### Create a transit database
 
 ```bash
 DBNAME=transit
 createdb $DBNAME -T template_postgis
 ```
 
-## Loading GTFS data
+### Loading GTFS data
 
 GTFS data can be easily loaded using [gtfs2pgrouting](https://github.com/justjkk/gtfs2pgrouting). Please check the project's README file for instructions.
 
-## Loading pgrouting sql functions
+### Loading pgrouting sql functions
 
 Open a client connection to the transit database(`psql transit`) and run the following,
 
@@ -91,9 +92,9 @@ Open a client connection to the transit database(`psql transit`) and run the fol
 \i /usr/share/pgrouting/routing_transit_wrappers.sql
 ```
 
-# Executing Queries
+## Executing Queries
 
-## Preparing Dataset for routing
+### Preparing Dataset for routing
 
 ```sql
 SELECT prepare_scheduled('gtfs'); -- where 'gtfs' is the schema name
@@ -102,7 +103,7 @@ SELECT prepare_scheduled('gtfs'); -- where 'gtfs' is the schema name
 Now, prepare_scheduled function adds a new column named 'stop_id_int4' to the
 'stops' table.
 
-## Executing core queries
+### Executing core queries
 
 ```sql
 SELECT s.stop_id, trip_id, waiting_time, travel_time
@@ -118,7 +119,7 @@ The above query returns a list of stops(changeovers) and the trips to take
 between them along with the waiting time and travel time (in seconds) for that
 trip.
 
-## Executing wrapped queries
+### Executing wrapped queries
 
 The same result can be obtained using a wrapper function:
 
