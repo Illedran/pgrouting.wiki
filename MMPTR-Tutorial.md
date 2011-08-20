@@ -1,5 +1,7 @@
 # Transit Routing Tutorial
+
 ## Installation from source
+
 ### Pre-requisites
 1. [cmake](http://www.cmake.org)
 2. postgresql-server
