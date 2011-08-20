@@ -15,6 +15,7 @@ Live, Unstable, Tests failing code is accessible through [[gsoc-multimodal|https
 ==Other Links==
 
 * [[Link to Algorithm flowchart|http://lists.osgeo.org/pipermail/pgrouting-dev/attachments/20110810/24ad7995/mmptr_flowchart-0001.pdf]]
+* [[MMPTR-Tutorial|Tutorial Page]]
 
 ==Weekly Reports==
 (Ref: [[http://wiki.osgeo.org/wiki/Google_Summer_of_Code_2011_Ideas#Weekly_reports]])
@@ -63,7 +64,7 @@ Live, Unstable, Tests failing code is accessible through [[gsoc-multimodal|https
 
 ===Target 5===
 
-* Pass tests for wrapper functions of multi-modal routing functions
+* <del>Pass tests for wrapper functions of multi-modal routing functions</del>
 
 ===Target 6===
 
