@@ -89,7 +89,8 @@ Open a client connection to the transit database(`psql transit`) and run the fol
 \i /usr/share/pgrouting/routing_core.sql
 \i /usr/share/pgrouting/routing_core_wrappers.sql
 \i /usr/share/pgrouting/routing_transit.sql
-\i /usr/share/pgrouting/routing_transit_wrappers.sql --This step may take several minutes based on the volume of gtfs data loaded.
+--The following step may take several minutes based on the volume of gtfs data loaded
+\i /usr/share/pgrouting/routing_transit_wrappers.sql
 ```
 
 ## Executing Queries
@@ -102,6 +103,7 @@ SELECT prepare_scheduled('gtfs'); -- where 'gtfs' is the schema name
 
 Now, prepare_scheduled function adds a new column named 'stop_id_int4' to the
 'stops' table.
+
 **NOTE**: The above query may take several minutes to execute and consume 100% CPU during the process.
 
 ### Executing core queries
