@@ -128,3 +128,22 @@ The same result can be obtained using a wrapper function:
 SELECT stop_id, trip_id, waiting_time, travel_time
 FROM gtfs_route('SRC_ID', 'DEST_ID', '20-Aug-2011 8:30PM Asia/Kolkata');
 ```
+
+The wrapper functions also return an additional column 'the_point' which has type [ST_POINT](http://www.postgis.org/docs/ST_Point.html) that corresponds to the stop_id.
+
+Eg: Executing the following query on [this GTFS dataset](https://github.com/justjkk/chennai-rail-gtfs)
+
+```sql
+SELECT stop_id, trip_id, waiting_time, travel_time, ST_AsText(the_point)
+FROM gtfs_route_with_schema('chennai_rail', 'Thiruvanmiyur', 'Chennai Egmore', '3-Jun-2011 8:00AM Asia/Kolkata');
+```
+returns the following output:
+
+```
+    stop_id     | trip_id  | waiting_time | travel_time |             st_astext              
+----------------+----------+--------------+-------------+------------------------------------
+ Thiruvanmiyur  | VLB24WDS | 00:13:00     | 00:24:00    | POINT(80.2511111111 12.9880555556)
+ Chennai Fort   | T27WDS   | 00:04:00     | 00:06:00    | POINT(80.2825 13.0830555556)
+ Chennai Egmore |          |              |             | POINT(80.2602777778 13.0777777778)
+(3 rows)
+```
