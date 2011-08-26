@@ -74,4 +74,4 @@ Live, Unstable, Tests failing code is accessible through [[gsoc-multimodal|https
 ===Documentation===
 
 * <del>Prepare documentation and tutorial for using pgRouting’s new public transit routing</del>
-* Make a demo using multi-modal transit library.
+* <del>Make a demo using multi-modal transit library.</del>
