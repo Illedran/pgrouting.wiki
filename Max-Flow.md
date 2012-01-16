@@ -15,26 +15,30 @@ We use the [push-relabel algorithm](http://www.boost.org/doc/libs/1_46_1/libs/gr
 **SQL flow_result type:**
 This will be the result that will be returned by the query.
 
-> CREATE TYPE flow_result AS (src_vertex_id integer, dest_vertex_id integer, flow float8);
-
+```
+CREATE TYPE flow_result AS (src_vertex_id integer, dest_vertex_id integer, flow float8);
+```
 **Function prototype for Max Flow with single source / sink:**
 
-> CREATE OR REPLACE FUNCTION pgr_max_flow
-> (
->         sql text,
->         sourceList text,
->         sinkList text,
->         directed boolean
-> )
-> RETURNS SETOF flow_result
-> AS '$libdir/librouting'
-> LANGUAGE 'C' IMMUTABLE STRICT;
-
+```
+CREATE OR REPLACE FUNCTION pgr_max_flow
+(
+         sql text,
+         sourceList text,
+         sinkList text,
+         directed boolean
+)
+RETURNS SETOF flow_result
+AS '$libdir/librouting'
+LANGUAGE 'C' IMMUTABLE STRICT;
+```
 **Example Query**
-> Select * from pgr_max_flow
->     (
->     "Select source, target, capacity from pipes",
->          "select 108 as source",  \\Source
->          "select 516 as source",   \\Sink
->          false
->     );
+```
+Select * from pgr_max_flow
+(
+     "select source, target, capacity from pipes",
+     "select 108 as source",  \\Source
+     "select 516 as source",   \\Sink
+      false
+);
+```
