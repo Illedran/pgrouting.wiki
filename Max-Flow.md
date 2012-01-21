@@ -5,13 +5,11 @@ A **flow network** is a directed graph G=(V,E) with a source vertex s and a sink
 
 * f(u,v) <= c(u,v) for all (u,v) in V x V (Capacity constraint)
 * f(u,v) = - f(v,u) for all (u,v) in V x V (Skew symmetry)
-* sum of all v in V f(u,v) = 0 for all u in V - {s,t} (Flow conservation)
+* Sum of flow going out of vertex must be equal to sum of flow coming in to vertex.
 
-The flow of the network is the net flow entering the sink vertex t (which is equal to the net flow leaving the source vertex s).
+The **flow** of the network is the net flow entering the sink vertex t (which is equal to the net flow leaving the source vertex s).
 
-|f| = sum of all u in V f(u,t) = sum of all v in V f(s,v)
-
-The residual capacity of an edge is r(u,v) = c(u,v) - f(u,v). The edges with r(u,v) > 0 are residual edges Ef which induce the residual graph Gf = (V, Ef). An edge with r(u,v) = 0 is saturated.
+The **residual capacity** of an edge is r(u,v) = c(u,v) - f(u,v). The edges with r(u,v) > 0 are residual edges Ef which induce the residual graph Gf = (V, Ef). An edge with r(u,v) = 0 is saturated.
 
 The maximum flow problem is to determine the maximum possible value for |f| and the corresponding flow values for every vertex pair in the graph.
 
@@ -21,15 +19,15 @@ More details can be found on the [wikipedia page.](http://en.wikipedia.org/wiki/
 
 At the core of the implementation, we will be using the [Push Relabel Max Flow](http://www.boost.org/doc/libs/1_46_1/libs/graph/doc/push_relabel_max_flow.html) Algorithm of Boost Graph Library.
 
-There are several special requirements on the input graph and property map parameters for this algorithm. First, the directed graph G=(V,E) that represents the network must be augmented to include the reverse edge E' for every edge in E. That is, the input graph should be Gin = (V,{E U E'}). The ReverseEdgeMap argument rev must map each edge in the original graph to its reverse edge, that is (u,v) -> (v,u) for all (u,v) in E. 
+There are several special requirements on the input graph and property map parameters for this algorithm. First, the directed graph G=(V,E) that represents the network must be augmented to include the reverse edge (or residual edge) E' for every edge in E. That is, the input graph should be Gin = (V,{E U E'}). The ReverseEdgeMap argument rev must map each edge in the original graph to its reverse edge, that is (u,v) -> (v,u) for all (u,v) in E. 
 
 ###We can have the following 2 Cases:
 
-1. For directed edge, the forward capacity in any edge c(u,v) will be c, and the reverse capacity c(v,u) will be added as 0, since we do not allow flow in reverse direction at start of algorithm. The algorithm basically pushes flow through some edges and re-calculates residual capacities in each direction after each pass.  So, if after pass 1, suppose flow f from u to v, then the residual capacities will be c-f for (u,v) and f for (v,u).
+1. For directed edge, the forward capacity in any edge c(u,v) will be c, and the reverse (residual) capacity c(v,u) will be added as 0, since we do not allow flow in reverse direction at start of algorithm. The algorithm basically pushes flow through some edges and re-calculates residual capacities in each direction after each pass.  So, if after pass 1, suppose flow f from u to v, then the residual capacities will be c-f for (u,v) and f for (v,u).
 Thus, the CapacityEdgeMap argument cap must map each edge in E to a positive number, and each edge in E' to 0. 
 
 
-2. For undirected edge, i.e flow is allowed in both directions from start, then capacities for both (u,v) and (v,u) should be c at start. Now suppose algorithm sends flow f from u to v, then the residual capacities will be c-f for (u,v) and c+f for (v,u). This means that in future we can only send flow c-f units from u to v, but we can send a flow of c+f units from v to u.
+2. For undirected edge, i.e flow is allowed in both directions from start, then capacities for both (u,v) and (v,u) (i.e residual capacity of (u,v)) should be c at start. Now suppose algorithm sends flow f from u to v, then the residual capacities will be c-f for (u,v) and c+f for (v,u). This means that in future we can only send flow c-f units from u to v, but we can send a flow of c+f units from v to u.
 Thus, the CapacityEdgeMap argument cap must map each edge in E to a positive number c, and each edge in E' also to c to represent undirected edge. 
 
 
