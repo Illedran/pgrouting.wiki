@@ -30,15 +30,16 @@ Thus, the CapacityEdgeMap argument cap must map each edge in E to a positive num
 2. For undirected edge, i.e flow is allowed in both directions from start, then capacities for both (u,v) and (v,u) (i.e residual capacity of (u,v)) should be c at start. Now suppose algorithm sends flow f from u to v, then the residual capacities will be c-f for (u,v) and c+f for (v,u). This means that in future we can only send flow c-f units from u to v, but we can send a flow of c+f units from v to u.
 Thus, the CapacityEdgeMap argument cap must map each edge in E to a positive number c, and each edge in E' also to c to represent undirected edge. 
 
-So, to handle instances when some edges in graph allow flow in both directions, while some edges are directed, the edge structure should have a bool directed attribute.
-Sample edge structure:
+So, to handle instances when some edges in graph allow flow in both directions, while some edges are directed, the edge table should have a bool directed attribute.
+Sample edge table:
 ```
-struct edge
+Edge
 {
     int source;
     int target;
     double capacity;
     bool directed;
+    //other attributes
 }
 ```
 
