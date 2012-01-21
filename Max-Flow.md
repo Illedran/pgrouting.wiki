@@ -3,9 +3,9 @@ Following details are taken from [Boost Documentation](http://www.boost.org/doc/
 
 A **flow network** is a directed graph G=(V,E) with a source vertex s and a sink vertex t. Each edge has a positive real valued capacity function c and there is a flow function f defined over every vertex pair. The flow function must satisfy three contraints:
 
-f(u,v) <= c(u,v) for all (u,v) in V x V (Capacity constraint)
-f(u,v) = - f(v,u) for all (u,v) in V x V (Skew symmetry)
-sum of all v in V f(u,v) = 0 for all u in V - {s,t} (Flow conservation)
+* f(u,v) <= c(u,v) for all (u,v) in V x V (Capacity constraint)
+* f(u,v) = - f(v,u) for all (u,v) in V x V (Skew symmetry)
+* sum of all v in V f(u,v) = 0 for all u in V - {s,t} (Flow conservation)
 
 The flow of the network is the net flow entering the sink vertex t (which is equal to the net flow leaving the source vertex s).
 
