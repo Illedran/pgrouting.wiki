@@ -2,5 +2,6 @@
 [http://www.google-melange.com/gsoc/proposal/review/google/gsoc2012/jinfu/1](http://www.google-melange.com/gsoc/proposal/review/google/gsoc2012/jinfu/1)
 
 ### Weekly Report
-May 21 - May 27
+May21 - May27
+[https://github.com/jinfu-leng/pgrouting/wiki/Weekly-Report:-May21---May27](https://github.com/jinfu-leng/pgrouting/wiki/Weekly-Report:-May21---May27)
 
