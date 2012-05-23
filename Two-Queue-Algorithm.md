@@ -3,5 +3,5 @@
 
 ### Weekly Report
 May21 - May27
-[https://github.com/jinfu-leng/pgrouting/wiki/Weekly-Report:-May21---May27](https://github.com/jinfu-leng/pgrouting/wiki/Weekly-Report:-May21---May27)
+[https://github.com/jinfu-leng/GSoC2012_Docs/blob/master/report_may21_may27](https://github.com/jinfu-leng/GSoC2012_Docs/blob/master/report_may21_may27)
 
