@@ -17,3 +17,7 @@ As I have 12 weeks to complete the project, I like to have a tentative schedule 
 * Week 6-8: Start coding for bidirectional A*. Implement necessary data structures and the algorithm.
 * Week 9: Integration with pgRouting. Implementation of necessary wrapper classes.
 * Week 10-12: Testing, Bug fixing and implementation of nice to have features.
+
+## Reports
+
+* (25.05.2012)1st Week report: [https://github.com/pgRouting/pgrouting/wiki/First-Week-Report](https://github.com/pgRouting/pgrouting/wiki/First-Week-Report)
