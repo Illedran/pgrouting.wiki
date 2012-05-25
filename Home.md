@@ -6,4 +6,3 @@
 * [[Multi modal Public Transit Routing|Multi-modal-Public-Transit-Routing]]
 * [[Time dependent Dynamic Shortest Path|Time-dependent---Dynamic-Shortest-Path]]
 * [[Bidirectional Shortest Path|Bidirectional-Shortest-Path]]
-* 
