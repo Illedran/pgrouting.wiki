@@ -1,9 +1,11 @@
 ## Jinfu Leng
 
 ### Biography
-* I am doing my master degree in computer science and geography at University of Nebraska - Lincoln, US.
+I am doing my master degree in computer science and geography at University of Nebraska - Lincoln, USA.
 
 ### GSoC project
-* copy you project description here or link to it
+##Proposal
+[http://www.google-melange.com/gsoc/proposal/review/google/gsoc2012/jinfu/1](http://www.google-melange.com/gsoc/proposal/review/google/gsoc2012/jinfu/1)
 
 ### My Status Reports
+* [[Report 1, 2012-05-2012|GSOC2012-Jinfu-Leng-R1]]
