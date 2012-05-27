@@ -4,7 +4,7 @@
 I am doing my master degree in computer science and geography at University of Nebraska - Lincoln, USA.
 
 ### GSoC project
-##Proposal
+#### Proposal
 [http://www.google-melange.com/gsoc/proposal/review/google/gsoc2012/jinfu/1](http://www.google-melange.com/gsoc/proposal/review/google/gsoc2012/jinfu/1)
 
 ### My Status Reports
