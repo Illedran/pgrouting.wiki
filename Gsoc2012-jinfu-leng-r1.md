@@ -1,9 +1,12 @@
 ## What have been done?
-### Get used to development environment:
+
+### Get used to development environment
 * Prerequisites were installed, source code was successfully compiled and installed
 * Git branch was created, wiki page was created
-### Be familiar with the architecture of pgRouting:
+
+### Be familiar with the architecture of pgRouting
 * Source code was went through
+
 ### Learned to use pgrouting: 
 * Network database was created
 
