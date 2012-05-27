@@ -8,7 +8,7 @@
 * [[Revision of return results|Revision-of-return-results]]
 
 ### Algorithms
-* [[Turn Restricted Shortest Path (TRSP)|TRSP]]
+* [[Turn Restricted Shortest Path (TRSP)|Turn-Restricted-Shortest-Path-(TRSP)]]
 * [[All Pairs Shorest Path (APSP)|APSP]]
 * [[Bidirectional Shortest Path|Bidirectional-Shortest-Path]]
 * [[Max Flow|Max-Flow]]
