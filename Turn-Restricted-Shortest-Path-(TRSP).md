@@ -171,3 +171,86 @@ ALTER TABLE ONLY restrictions1
 --
 
 ```
+
+The following are some sample queries and results:
+
+```
+select * from turn_restrict_shortest_path(
+	'select eid as id, source::integer, target::integer,cost, reverse_cost from edges1',
+	1,     -- edge_id for start
+	0.5,   -- midpoint of edge
+	6,     -- edge_id of route end
+	0.5,   -- midpoint of edge
+	true,  -- directed graph?
+	true,  -- has_reverse_cost?
+	null); -- no turn restrictions
+
+vertex_id; edge_id; cost
+-1; 1; 0.5
+2; 4; 1
+7; 7; 1
+6; 6; 0.5
+
+
+select * from turn_restrict_shortest_path(
+	'select eid as id, source::integer, target::integer,cost, reverse_cost from edges1',
+	1,     -- node_id of start
+	5,     -- node_id of end
+	true,  -- directed graph?
+	true,  -- has_reverse_cost?
+	null); -- no turn restrictions
+
+vertex_id; edge_id; cost
+1; 1; 1
+2; 4; 1
+7; 7; 1
+6; 6; 1
+5; -1; 0
+
+
+select * from turn_restrict_shortest_path(
+	'select eid as id, source::integer, target::integer,cost, reverse_cost from edges1',
+	1,    -- edge_id for start
+	0.5,  -- midpoint of edge
+	6,    -- edge_id of route end
+	0.5,  -- midpoint of edge
+	true, -- directed graph?
+	true, -- has_reverse_cost?
+              -- include the turn restrictions
+	'select to_cost, teid as target_id, feid||coalesce('',''||via,'''') as via_path from restrictions1');
+
+vertex_id; edge_id; cost
+-1; 1; 0.5
+2; 4; 1
+7; 8; 1
+8; 9; 1
+9; 16; 1
+4; 3; 1
+3; 5; 1
+8; 8; 1
+7; 7; 1
+6; 6; 0.5
+
+
+select * from turn_restrict_shortest_path(
+	'select eid as id, source::integer, target::integer,cost, reverse_cost from edges1',
+	1,     -- node_id of start
+	5,     -- node_id of end
+	true,  -- directed graph?
+	true,  -- has_reverse_cost?
+               -- include the turn restrictions
+	'select to_cost, teid as target_id, feid||coalesce('',''||via,'''') as via_path from restrictions1');
+
+vertex_id; edge_id; cost
+1; 1; 1
+2; 4; 1
+7; 8; 1
+8; 9; 1
+9; 16; 1
+4; 3; 1
+3; 5; 1
+8; 8; 1
+7; 7; 1
+6; 6; 1
+5; -1; 0
+```
