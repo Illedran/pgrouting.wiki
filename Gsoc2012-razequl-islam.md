@@ -1,0 +1,13 @@
+## Khondoker Md. Razequl Islam
+
+### Biography
+* Country: Bangladesh
+* School and degree: University of Dhaka & Bachelor of Science 
+* Major: Computer Science & Engineering
+* Email: ziboncsedu@gmail.com
+
+### GSoC project
+* [https://github.com/pgRouting/pgrouting/wiki/Bidirectional-Shortest-Path](https://github.com/pgRouting/pgrouting/wiki/Bidirectional-Shortest-Path)
+
+### My Status Reports
+* [[Report 1, 25-05-2012|GSOC2012-Razequl-Islam-R1]]
