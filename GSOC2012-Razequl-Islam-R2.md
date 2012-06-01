@@ -1,7 +1,7 @@
 ## Plans
 For the second week i had the following plans :
-* Review the data structures and algorithm for bi directional dijkstra.
-* Start coding bi directional dijkstra and check the performance.
+* Review the data structures and algorithm for bi directional Dijkstra.
+* Start coding bi directional Dijkstra and check the performance.
 * The initial implementation will use STL for the heap data structure. Later if necessary, own binary heap will be implemented.
 
 ## Tasks Done
@@ -10,7 +10,7 @@ I have already done the following tasks:
 * Could not yet evaluate the performance.Hope i can evaluate the performance next week.
 
 ## Next Week Plan
-* Finish up the first implementation of bi-directional dijkstra and evaluate the performance.
+* Finish up the first implementation of bi-directional Dijkstra and evaluate the performance.
 * if necessary start implementing heap data structure.
 
 ## Issues
