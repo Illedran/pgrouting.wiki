@@ -8,5 +8,5 @@
 [http://www.google-melange.com/gsoc/proposal/review/google/gsoc2012/jinfu/1](http://www.google-melange.com/gsoc/proposal/review/google/gsoc2012/jinfu/1)
 
 ### My Status Reports
-* [[Report 1, 2012-05-2012|GSOC2012-Jinfu-Leng-R1]]
-* [[Report 1, 2012-05-2012|GSOC2012-Jinfu-Leng-R2]]
+* [[Report 1, 2012-05-25|GSOC2012-Jinfu-Leng-R1]]
+* [[Report 1, 2012-06-01|GSOC2012-Jinfu-Leng-R2]]
