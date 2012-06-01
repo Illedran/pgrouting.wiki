@@ -9,4 +9,4 @@
 
 ### My Status Reports
 * [[Report 1, 2012-05-25|GSOC2012-Jinfu-Leng-R1]]
-* [[Report 1, 2012-06-01|GSOC2012-Jinfu-Leng-R2]]
+* [[Report 2, 2012-06-01|GSOC2012-Jinfu-Leng-R2]]
