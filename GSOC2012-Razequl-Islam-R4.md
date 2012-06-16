@@ -1,6 +1,6 @@
 ## Plans
-For the fourth week i had the following plans :
-* Comperative performance evaluation.
+For the fourth week I had the following plans :
+* Comparative performance evaluation.
 * if necessary start implementing heap data structure.
 
 ## Tasks Done
