@@ -17,3 +17,4 @@
 * [[Report 5, 22-06-2012|GSOC2012-Razequl-Islam-R5]]
 * [[Report 6, 29-06-2012|GSOC2012-Razequl-Islam-R6]]
 * [[Report 7, 06-07-2012|GSOC2012-Razequl-Islam-R7]]
+* [[Report 8, 13-07-2012|GSOC2012-Razequl-Islam-R8]]
