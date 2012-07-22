@@ -17,4 +17,5 @@
 * [[Report 5, 2012-06-22|GSOC2012-Jinfu-Leng-R5]]
 * [[Report 6, 2012-06-29|GSOC2012-Jinfu-Leng-R6]]
 * [[Report 7, 2012-07-06|GSOC2012-Jinfu-Leng-R7]]
-* [[Report 8, 2012-07-06|GSOC2012-Jinfu-Leng-R8]]
+* [[Report 8, 2012-07-13|GSOC2012-Jinfu-Leng-R8]]
+* [[Report 9, 2012-07-20|GSOC2012-Jinfu-Leng-R9]]
