@@ -25,26 +25,26 @@ These will install the stored procedures in your database and enable you to call
 There is also a sample table dumped as ways.sql in the sql directory. Use this table if necessary.
 Sample query:  
 
-    `SELECT * FROM bidir_dijkstra_shortest_path('
-         SELECT gid as id,
-         source::integer,
-         target::integer,
-         length::double precision as cost,
-         length::double precision as reverse_cost
-         FROM ways',
-         5700, 6733, true, true);`  
+    SELECT * FROM bidir_dijkstra_shortest_path('
+        SELECT gid as id,
+        source::integer,
+        target::integer,
+        length::double precision as cost,
+        length::double precision as reverse_cost
+        FROM ways',
+        5700, 6733, true, true);  
 
 The correct output for this query is in the ans1.txt file under the tester directory.  
 
-    `SELECT * FROM bidir_astar_shortest_path('
-         SELECT gid as id,
-         source::integer,
-         target::integer,
-         length::double precision as cost,
-         length::double precision as reverse_cost,
-         x1, y1, x2, y2
-         FROM ways',
-         6585, 8247, true, true);`  
+    SELECT * FROM bidir_astar_shortest_path('
+        SELECT gid as id,
+        source::integer,
+        target::integer,
+        length::double precision as cost,
+        length::double precision as reverse_cost,
+        x1, y1, x2, y2
+        FROM ways',
+        6585, 8247, true, true);`  
 
 The correct output for this query is in the ans2.txt file under the tester directory.  
 ## How to compile and run the tester
