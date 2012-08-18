@@ -44,7 +44,7 @@ The correct output for this query is in the ans1.txt file under the tester direc
         length::double precision as reverse_cost,
         x1, y1, x2, y2
         FROM ways',
-        6585, 8247, true, true);`  
+        6585, 8247, true, true);  
 
 The correct output for this query is in the ans2.txt file under the tester directory.  
 ## How to compile and run the tester
