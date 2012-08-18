@@ -6,7 +6,7 @@ My mentors asked me to implement test application that will enable user to run t
 I have implemented bi directional dijkstra and bi directional A* in pgrouting. I have also developed the test application that enables user to test the code without database. I have developed custom minheap and used that with bi directional A*.  
 ## Where the source code is
 My source code can be found in [https://github.com/zibon/pgrouting/](https://github.com/zibon/pgrouting/)  
-Please download the latest revision.  
+Please download the latest revision. My works are in bdsp and bdastar directories under extra directory. 
 ## How to build and install it
 You must have the prerequisits for running pgrouting installed. For more information go to:[http://www.pgrouting.org/documentation.html](http://www.pgrouting.org/documentation.html)  
 Download the source from the above location. Then go to the pgrouting directory and run the following commands:
