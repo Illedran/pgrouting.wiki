@@ -8,7 +8,7 @@ It can be very useful if you want to generate a distance matrix; it is an altern
 You can extract the contents of [this](https://github.com/downloads/HSylvio/pgrouting/Kdijkstra.tar.gz) in your /extra directory and add KDijkstra in its CMakeLists.txt.
 
 Then CMake (with your prefered options) and `make && sudo make install`.
-In my case, I also have to `sudo -u postgres -i -H` in order to `psql 'yourDB' -f /extra/sql/routing_tomany.sql` but I think my installation is somehow incomplete...
+In my case, I also have to `sudo -u postgres -i -H` in order to `psql 'yourDB' -f /extra/KDijkstra/sql/routing_tomany.sql` but I think my installation is somehow incomplete...
 
 ***
 
