@@ -28,9 +28,33 @@ make install will copy librouting.so librouting_dd.so librouting_tsp.so to /usr/
 
 You need to restart the server if you change these libraries when developing.
 
-Debugging is trickier. There is a way to start the postgresql server in single user mode running in gdb and you can set a break point in your code to trace and examine it, but I have not used this.
+Debugging is trickier. If you need to debug code running in the database in gdb you can do it like this:
 
-In your C code you can call DBG(format, args...) if you use:
+~~~
+
+# In one window start psql
+psql -U postgres -h localhost mydb
+mydb=# select * from pg_backend_pid();
+ pg_backend_pid
+----------------
+           4576
+(1 row)
+
+
+# in another window
+sudo -u postgres gdb
+(gdb) attach 4576
+(gdb) b my_c_code_function
+Function "my_c_code_function" not defined.
+Make breakpoint pending on future shared library load? (y or [n]) y
+
+# now back in psql run a sql query that will hit this breakpoint
+# and you should be in the debugger in the other window.
+# you can "detach" in gdb and then "quit" to exit gdb
+
+~~~
+
+If you just want some simple output in the form of NOTICEs then you can add to your C code the following and you can call DBG(format, args...) if you use:
 
 ~~~
 // #undef DEBUG
