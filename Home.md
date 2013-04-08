@@ -21,5 +21,12 @@
 * [[Two Queue Algorithm|Two-Queue-Algorithm]]
 
 ### Google Summer of Code
+
+* [[GSoC-Ideas]]
+
+**Previous GSoC students:**
+
 * [[Jinfu Leng|GSOC2012-Jinfu-Leng]]
 * [[Razequl Islam|GSOC2012-Razequl-Islam]]
+* Jay Mahadeokar
+* Kishore Kumar
