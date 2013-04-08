@@ -7,6 +7,7 @@ To give you an idea about possible pgRouting GSoC topics:
 * Network Partitioning
 * "Chinese Postman Problem"
 * "Contraction Hierarchies"
+* ...
 
 If you're interested, best you introduce yourself and your project idea on the [pgRouting Developer mailing list](http://lists.osgeo.org/mailman/listinfo/pgrouting-dev). 
 
