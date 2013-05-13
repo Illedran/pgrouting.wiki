@@ -1,5 +1,9 @@
 ## pgRouting wiki home
 
+### Learning pgRouting
+
+* [[Writing Functions|writing-functions]]
+
 ### Development
 * [[Developer - Getting Started|Developer---Getting-Started]]
 * [[Automated Testing (Unit Tests)|Automated-Testing-(Unit-Tests)]]
