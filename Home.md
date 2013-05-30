@@ -11,7 +11,7 @@
 * [[2.0 Development Guidelines and Standards]]
 * [[Revision of core function|Revision-of-core-function]]
 * [[Revision of return results|Revision-of-return-results]]
-* [[Release Process|Release_Process]]
+* [[pgRouting Release Process Checklist|pgRouting-Release-Process-Checklist]]
 
 ### Algorithms
 * [[Turn Restricted Shortest Path (TRSP)|Turn-Restricted-Shortest-Path-(TRSP)]]
