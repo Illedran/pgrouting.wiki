@@ -6,6 +6,7 @@
 
 ### Development
 * [[Developer - Getting Started|Developer---Getting-Started]]
+* [[Developer - How to debug|Developer---How-to-debug]]
 * [[Automated Testing (Unit Tests)|Automated-Testing-(Unit-Tests)]]
 * [[2.0 Development Plan|2.0-Development-Plan]]
 * [[2.0 Development Guidelines and Standards]]
