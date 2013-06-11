@@ -1,10 +1,8 @@
-## pgRouting wiki home
-
-### Learning pgRouting
+## Learning pgRouting
 
 * [[Writing Functions|writing-functions]]
 
-### Development
+## Development
 * [[Developer - Getting Started|Developer---Getting-Started]]
 * [[Developer - How to debug|Developer---How-to-debug]]
 * [[Automated Testing (Unit Tests)|Automated-Testing-(Unit-Tests)]]
@@ -14,7 +12,7 @@
 * [[Revision of return results|Revision-of-return-results]]
 * [[pgRouting Release Process Checklist|pgRouting-Release-Process-Checklist]]
 
-### Algorithms
+## Algorithms
 * [[Turn Restricted Shortest Path (TRSP)|Turn-Restricted-Shortest-Path-(TRSP)]]
 * [[All Pairs Shorest Path (APSP)|APSP]]
 * [[Bidirectional Shortest Path|Bidirectional-Shortest-Path]]
@@ -27,13 +25,14 @@
     * [[TDSP Tutorial and Example|TDSP-Tutorial-and-Example]]
 * [[Two Queue Algorithm|Two-Queue-Algorithm]]
 
-### Google Summer of Code
+## Google Summer of Code
 
 * [[GSoC-Ideas]]
 
-**Previous GSoC students:**
+### GSoC students
 
-* [[Jinfu Leng|GSOC2012-Jinfu-Leng]]
-* [[Razequl Islam|GSOC2012-Razequl-Islam]]
-* Jay Mahadeokar
-* Kishore Kumar
+* Mukul Priya ([[GSoC 2013|GSOC2013-Mukul-Priya]])
+* Razequl Islam ([[GSoC 2012|GSOC2012-Razequl-Islam]], [[GSoC 2013|GSOC2013-Razequl-Islam]])
+* Jinfu Leng ([[GSoC 2012|GSOC2012-Jinfu-Leng]])
+* Jay Mahadeokar ([[GSoC 2011|GSOC2011-Jay-Mahadeokar]])
+* Kishore Kumar ([[GSoC 2011|GSOC2011-Kishore-Kumar]])
