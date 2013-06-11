@@ -1,15 +1,13 @@
-## Jinfu Leng
-
-### Biography
+## Biography
 * I am doing my master degree in Computer Science and Geography at University of Nebraska - Lincoln, USA.
 
-### GSoC project
+## GSoC project
 * Proposal
 [http://www.google-melange.com/gsoc/proposal/review/google/gsoc2012/jinfu/1](http://www.google-melange.com/gsoc/proposal/review/google/gsoc2012/jinfu/1)
 * Source Code
 [https://github.com/pgRouting/pgrouting/tree/gsoc-two_q](https://github.com/pgRouting/pgrouting/tree/gsoc-two_q)
 
-### My Status Reports
+## My Status Reports
 * [[Report 1, 2012-05-25|GSOC2012-Jinfu-Leng-R1]]
 * [[Report 2, 2012-06-01|GSOC2012-Jinfu-Leng-R2]]
 * [[Report 3, 2012-06-08|GSOC2012-Jinfu-Leng-R3]]
