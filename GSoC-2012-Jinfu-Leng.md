@@ -1,5 +1,6 @@
 ## Biography
-* I am doing my master degree in Computer Science and Geography at University of Nebraska - Lincoln, USA.
+* Name: Jinfu Leng
+* School: I am doing my master degree in Computer Science and Geography at University of Nebraska - Lincoln, USA.
 
 ## GSoC project
 * Proposal
