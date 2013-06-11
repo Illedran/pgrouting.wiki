@@ -33,6 +33,6 @@
 
 * Mukul Priya ([[GSoC 2013|GSOC2013-Mukul-Priya]])
 * Razequl Islam ([[GSoC 2012|GSOC2012-Razequl-Islam]], [[GSoC 2013|GSOC2013-Razequl-Islam]])
-* Jinfu Leng ([[GSoC 2012|GSOC2012-Jinfu-Leng]])
+* Jinfu Leng ([[GSoC 2012|GSoC-2012-Jinfu-Leng]])
 * Jay Mahadeokar ([[GSoC 2011|GSOC2011-Jay-Mahadeokar]])
 * Kishore Kumar ([[GSoC 2011|GSOC2011-Kishore-Kumar]])
