@@ -3,7 +3,7 @@
 To give you an idea about possible pgRouting GSoC topics:
 
 * Flow Algorithms
-* VRP Algorithms
+* VRP Algorithms (GSoC 2013)
   * TABU search for depot with multiple vehicle scheduling
   * TABU search for depot with multiple vehicle scheduling with time windows
   * Truck & Trailer routing problem
@@ -11,7 +11,7 @@ To give you an idea about possible pgRouting GSoC topics:
   * Capacitated location routing problem
   * Orienteering routing problem
 * "Chinese Postman Problem"
-* Network Partitioning
+* Network Partitioning (GSoC 2013)
 * "Contraction Hierarchies"
 * Asymmetric TSP
 * ...
