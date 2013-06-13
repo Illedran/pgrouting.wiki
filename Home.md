@@ -8,7 +8,6 @@
 * [[Automated Testing (Unit Tests)|Automated-Testing-(Unit-Tests)]]
 * [[2.0 Development Plan|2.0-Development-Plan]]
 * [[2.0 Development Guidelines and Standards]]
-* [[Revision of core function|Revision-of-core-function]]
 * [[Revision of return results|Revision-of-return-results]]
 * [[pgRouting Release Process Checklist|pgRouting-Release-Process-Checklist]]
 
