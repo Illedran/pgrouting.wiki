@@ -1,8 +1,8 @@
 ## Biography
 * Name: Mukul Priya
-* Country: Bangladesh
-* School and degree: University of Dhaka & Bachelor of Science 
-* [...]
+* Country: India
+* School and degree: International Institute Of Information Technology- Hyderabad, B.Tech(Hons) + Masters 
+
 
 ## GSoC project
 * [Link to project in Google Melange]
