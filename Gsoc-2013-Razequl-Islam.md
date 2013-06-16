@@ -8,6 +8,7 @@
 ## GSoC project
 * [Link to project in Google Melange]
 * Repository [branch "gsoc-vrp"](https://github.com/pgRouting/pgrouting/tree/gsoc-vrp)
+* [[Getting-Started|GSoC-2013-Getting-Started]]
 * [Links to Wiki pages]
 * [...]
 
