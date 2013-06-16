@@ -7,7 +7,6 @@
 ## GSoC project
 * [Link to project in Google Melange]
 * Repository [branch "gsoc-partition"](https://github.com/pgRouting/pgrouting/tree/gsoc-partition)
-* [[Getting-Started|GSoC-2013-Getting-Started]]
 * [Wiki pages]
 * [...]
 
