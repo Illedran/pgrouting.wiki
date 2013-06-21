@@ -7,8 +7,7 @@
 ## GSoC project
 * [Project Proposal](http://www.google-melange.com/gsoc/proposal/review/google/gsoc2013/mukul_priya/1)
 * Repository [branch "gsoc-partition"](https://github.com/pgRouting/pgrouting/tree/gsoc-partition)
-* [Wiki pages]
-* [...]
+
 
 ## My Status Reports
 
