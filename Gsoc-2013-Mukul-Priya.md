@@ -2,6 +2,7 @@
 * Name: Mukul Priya
 * Country: India
 * School and degree: International Institute Of Information Technology- Hyderabad, B.Tech(Hons) + Masters 
+* Email : mukul2047@gmail.com , mukul.priya@students.iiit.ac.in ,mukul.priya@research.iiit.ac.in
 
 
 ## GSoC project
