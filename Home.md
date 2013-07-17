@@ -10,6 +10,7 @@
 * [[2.0 Development Guidelines and Standards]]
 * [[Revision of return results|Revision-of-return-results]]
 * [[pgRouting Release Process Checklist|pgRouting-Release-Process-Checklist]]
+* [[Package Maintainers]]
 
 ## Algorithms
 * [[Turn Restricted Shortest Path (TRSP)|Turn-Restricted-Shortest-Path-(TRSP)]]
