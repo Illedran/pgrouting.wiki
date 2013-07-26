@@ -3,7 +3,7 @@
 - Test the implementation taking input from files
 
 ## Tasks Done
-- I am still coding the main algorithm. This is a Tabu search based algorithm for VRP solution. There are more works than I have initially thought, so it will need some more time to finish to code the main algorithm. I aimed to complete it within mid term evaluation so that it can be tested using input from file. I am working hard to achieve that
+- I am still coding the main algorithm. Specially I am implementing the Tabu search portion. There are more works than I have initially thought, so it will need some more time to finish to code the main algorithm. I aimed to complete it within mid term evaluation so that it can be tested using input from file. I am working hard to achieve that
 
 ## Next Week Plan
 - Complete coding on main algorithm.
