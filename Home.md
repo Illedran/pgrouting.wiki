@@ -1,6 +1,6 @@
 ## Learning pgRouting
 
-* [[Writing Functions|writing-functions]]
+* [[Writing Functions and user contributed functions|writing-functions]]
 
 ## Development
 * [[Developer - Getting Started|Developer---Getting-Started]]
