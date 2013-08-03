@@ -6,7 +6,7 @@
 * Email: ziboncsedu@gmail.com
 
 ## GSoC project
-* [Link to project in Google Melange][http://www.google-melange.com/gsoc/proposal/review/google/gsoc2013/zibon_cse_du/12001]
+* [Link to project in Google Melange](http://www.google-melange.com/gsoc/proposal/review/google/gsoc2013/zibon_cse_du/12001)
 * Repository [branch "gsoc-vrp"](https://github.com/pgRouting/pgrouting/tree/gsoc-vrp)
 * [[Getting-Started|GSoC-2013-Getting-Started]]
 * [[VRP Algorithms|VRP]]
