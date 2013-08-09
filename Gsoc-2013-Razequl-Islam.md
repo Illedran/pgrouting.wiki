@@ -24,3 +24,4 @@ OSGeo Wiki notes: http://wiki.osgeo.org/wiki/Google_Summer_of_Code_2013_Ideas#Wh
 * [[Report 5, 19-07-2013|GSoC-2013-Razequl-Islam-R5]]
 * [[Report 6, 26-07-2013|GSoC-2013-Razequl-Islam-R6]]
 * [[Report 7, 02-08-2013|GSoC-2013-Razequl-Islam-R7]]
+* [[Report 8, 09-08-2013|GSoC-2013-Razequl-Islam-R8]]
