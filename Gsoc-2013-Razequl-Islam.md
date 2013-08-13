@@ -1,7 +1,7 @@
 ## Biography
 * Name: Khondoker Md. Razequl Islam
 * Country: Bangladesh
-* School and degree: University of Dhaka & Bachelor of Science 
+* School and degree: University of Dhaka & Master of Science 
 * Major: Computer Science & Engineering
 * Email: ziboncsedu@gmail.com
 
