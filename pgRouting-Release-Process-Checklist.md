@@ -10,10 +10,18 @@ More ideas: https://github.com/postgis/postgis/blob/svn-trunk/HOWTO_RELEASE
 - [ ] Update or create release notes
 - [ ] We have run through appropriate alpha, beta, RCn steps, gotten feedback and resolved issues
 - [ ] CMakeLists.txt has been updated with the correct version number
-- [ ] An appropriate tag has been created for this release and pushed to github
+- [ ] An appropriate tag has been created for this release
+- [ ] Edit VERSION to be "v2.0.0-0-<hash> master"
+- [ ] Edit doc/test/utilities-any.rest and update version numbers
+- [ ] Build and run final tests and verify version numbers
+- [ ] Edit doc/index.html.in and add new release to it, remove obsolete stuff
+- [ ] Merge stable release into master and build and test here
+- [ ] Push code and tag to github
 - [ ] Documentation has been build and pushed to gh-pages (also ``index.html`` has been modified)
-- [ ] Merge stable release into master and create a release tag
 - [ ] The source tarball link from Github has been updated in the docs and on the download page
 - [ ] Project website has been updated
 - [ ] Upstream Linux distribution packagers have been notified
+  - who ...
+- [ ] Upstream Windows distribution packagers have been notified
+  - Regina <lr (at) pcorp (dot) us>
 - [ ] An announcement has been written, reviewed sent to -users, -dev, postgis-users, OSGeo-discuss, OSGeo-Announce mailing list.
