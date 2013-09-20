@@ -42,42 +42,43 @@ pgRouting 2.0 is *not* backwards compatible with the 1.x version. This is a sign
 
 ## Source Code Download
 
-See online documentation: http://docs.pgrouting.org/
+See website: http://pgrouting.org/download.html
 
 ### REQUIREMENTS
 
 * C and C++ compilers
 * Postgresql version >= 8.4 (9.1 or higher recommended)
 * PostGIS version >= 1.5 (2.0 or higher recommended)
-* The Boost Graph Library (BGL). Version >= [TBD]
+* The Boost Graph Library (BGL). 
 * CMake >= 2.8.8
-* (optional, for Driving Distance) CGAL >= [TBD] 
-* (optional, for Documentation) Sphinx >= [TBD] 
+* (optional, for Driving Distance) CGAL 
+* (optional, for Documentation) Sphinx  
 
 You can download a zipfile from github via:
 https://github.com/pgRouting/pgrouting/archive/master.zip
 
 Or you can clone the git repository and build it with:
 ```
-git clone https://github.com/pgRouting/pgrouting.git
+git clone -b master https://github.com/pgRouting/pgrouting.git
 cd pgrouting
-mkdir build
-cd build
-cmake -DWITH_DOC=NO ..
+mkdir build && cd build
+cmake -DWITH_DOC=NO .
 make
 sudo make install
 cd ..
 tools/test-runner.pl
 ```
 
+## More Resources:
 
-## Binary Distribution
-
-TBD
+* The pgRouting project website: http://pgrouting.org
+* The new pgRouting documentation: http://docs.pgrouting.org
+* An updated pgRouting workshop: http://workshop.pgrouting.org
+* pgRouting support: http://pgrouting.org/support.html
 
 ## Thanks
 
-Thank you to all of the users, developers, supporter of pgRouting. We would like to call out special things Tokyo University, Georepublic, Paragon Corp, iMaptools.com and to Vicky Vergara for their time and support that really made this release possible. We also had a lot of support from our users testing releases, submitting patches, reporting issues and our apologies for not being able to list everyone by name but we do appreciate everyone's efforts.
+Thank you to all of the users, developers, supporter of pgRouting. We would like to call out special things CSIS (University of Tokyo), Georepublic, Paragon Corporation, iMaptools.com and to Vicky Vergara for their time and support that really made this release possible. We also had a lot of support from our users testing releases, submitting patches, reporting issues and our apologies for not being able to list everyone by name but we do appreciate everyone's efforts.
 Enjoy.
 
 The pgRouting Team
