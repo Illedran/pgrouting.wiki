@@ -51,10 +51,10 @@ psql -U postgres -h localhost mytest_vrp
 ## How do I setup the tables?
 Three tables need to be passed as input parameter. They are vehicles table, orders table and distance table. More specification follows:
 
-Vehicle table:
+### Vehicle table:
 This is a relatively simple table consisting vehicle information. There should be two columns. One is Vehicle_Id which is a unique id of a vehicle, the other column is the capacity of that particular vehicle in number of units. The total load of the vehicle cannot be over its specified capacity.
 
-Orders table:
+### Orders table:
 This table contains the order information and also the information of the single depot from where the vehicle will start and return to. This table should contain 7 columns. They are:
 
 	- Id: A unique identifier of the order.
@@ -71,7 +71,7 @@ This table contains the order information and also the information of the single
 
 	- Service_Time: Estimated time to serve the order. It may be proportional to order_unit but the user should put this in. The vehicle must stay this time in that particular order location.
 
-Distance table:
+### Distance table:
 This table contains the point to point cost/ distance and traveltime information. This table can be generated using the other functions available in pgrouting. This table should have five columns.
 
 	- Src_Id: The id of the source.
@@ -107,6 +107,7 @@ Here is an example of a sample result:
 
 Order Order_ Vehic Arrival_Ti Depart_
 _id   Pos    le_id me         Time
+
    1 |    0 |  15 |       -1 |       0
   63 |    1 |  15 |       52 |      62
   68 |    2 |  15 |       70 |      80
@@ -118,6 +119,7 @@ _id   Pos    le_id me         Time
   24 |    1 |   8 |       65 |      75
   27 |    2 |   8 |      137 |     147
    1 |    3 |   8 |      205 |      -1
+
 
 This means there are two routes. Vehicle with id 15 starts from depot at time 0 starts service at order with id 63 at time 52, leaves from there at time 62, starts service at order 68 at time 70, leaves from there at time 80 and so on and finally returns depot at time 202. The other vehicle also leaves depot at time 0 serves order 24 and 27 and returns depot at time 205. For this example the depot close time was set to 240. For actual driving direction information from this table may be used with pgrouting functions for generating path and driving directions.
 
