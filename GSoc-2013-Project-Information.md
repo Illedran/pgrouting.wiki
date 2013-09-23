@@ -93,6 +93,7 @@ As mentioned earlier, the time windows are given with respect to the open time o
 There are several options to compute the distance matrix. apsp_johnson or apsp_warshall can be used. Please refer to pgrouting documentation for further details on using these.
 
 ## How do I solve the problem?
+**This should explain the SQL to run the solution!**
 Tabu search approach has been adopted to find the solution. For this, an initial greedy random solution is generated. Then it is optimized with several moves to the neighborhood of the current solution like exchanging vehicles between routes, put orders in a different route, exchange between orders position etc. A Tabu list is kept so that move to a previous state is prevented. A best solution is kept and is updated whenever one is found.
 
 ## How do I interpret the problem results?
