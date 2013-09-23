@@ -84,10 +84,10 @@ This table contains the point to point cost/ distance and traveltime information
 
 	- TravelTime: The time to travel from the source to destination.
 
-Note that sometimes cost and distance or traveltime may be the same value, but still the user need to put all these three values.
+Note that sometimes cost and distance or travel time may be the same value, but still the user need to put all these three values.
 
 ### How are the time windows defined?
-As mentioned earlier, the time windows are given with respect to the open time of the depot. The open time of the depot should be considered 0. There should also be a close time for the depot. All the vehicles are expected to return depot by this time. The orders time window should be in between. The user should convert the time to this format before passing it to the solver for a real scenario. For example, if a depot opens at 8:00 am and closes at 7:00 pm and a customer is willing to get delvery within 10:00 am and 10:40 am then the depot open time and close time will be 0 and 660 respectively while the customer open and close time will be 120 and 160 respectively.
+As mentioned earlier, the time windows are given with respect to the open time of the depot. For example you can think of these times as minutes from the depot open time. The open time of the depot should be considered 0. There should also be a close time for the depot. All the vehicles are expected to return depot by this time. The orders time window should be in between. The user should convert the time to this format before passing it to the solver for a real scenario. For example, if a depot opens at 8:00 am and closes at 7:00 pm and a customer is willing to get delivery within 10:00 am and 10:40 am then the depot open time and close time will be 0 and 660 minutes respectively while the customer open and close time will be 120 and 160 minutes, respectively, from the depot open time of 0 minutes.
 
 ### How can I compute the distance matrix?
 There are several options to compute the distance matrix. apsp_johnson or apsp_warshall can be used. Please refer to pgrouting documentation for further details on using these.
