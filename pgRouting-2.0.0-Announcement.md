@@ -44,6 +44,8 @@ pgRouting 2.0 is **not** backwards compatible with the 1.x version. This is a si
 
 See website: http://pgrouting.org/download.html
 
+Packages for Ubuntu can be installed from the Launchpad repository: https://launchpad.net/~georepublic/+archive/pgrouting
+
 ### REQUIREMENTS
 
 * C and C++ compilers
