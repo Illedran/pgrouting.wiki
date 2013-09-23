@@ -10,8 +10,8 @@
 * Repository [branch "gsoc-vrp"](https://github.com/pgRouting/pgrouting/tree/gsoc-vrp)
 * [[Getting-Started|GSoC-2013-Getting-Started]]
 * [[VRP Algorithms|VRP-Algorithms]]
-* [Links to Wiki pages]
-* [...]
+* [[Project Details|GSoc-2013-Project-Information]]
+
 
 ## My Status Reports
 
