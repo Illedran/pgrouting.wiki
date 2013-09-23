@@ -56,21 +56,34 @@ This is a relatively simple table consisting vehicle information. There should b
 
 Orders table:
 This table contains the order information and also the information of the single depot from where the vehicle will start and return to. This table should contain 7 columns. They are:
+
 	- Id: A unique identifier of the order.
+
 	- x: The x or longitude of the order location.
+
 	- y: The y or latitude value of the order location.
+
 	- Order_unit: Number of unit the customer has ordered.
-	- Open_Time: Earliest time the customer is willing to receive the order. The delivery to the cosutmer will start on or after this time even if it is reached 		earlier. The time should be in minutes from a reference time which is the open time of the depot. So, the open time of the depot should be 0 and all the time 		should be given with respect to it. It is user's responsibility to convert the time.
+
+	- Open_Time: Earliest time the customer is willing to receive the order. The delivery to the cosutmer will start on or after this time even if it is reached earlier. The time should be in minutes from a reference time which is the open time of the depot. So, the open time of the depot should be 0 and all the time should be given with respect to it. It is user's responsibility to convert the time.
+
 	- Close_Time: Latest time teh customer is willing to receive the order. The delivery must start on or before this time.
-	- Service_Time: Estimated time to serve the order. It may be proportional to order_unit but the user should put this in. The vehicle must stay this time in that 		particular order location.
+
+	- Service_Time: Estimated time to serve the order. It may be proportional to order_unit but the user should put this in. The vehicle must stay this time in that particular order location.
 
 Distance table:
 This table contains the point to point cost/ distance and traveltime information. This table can be generated using the other functions available in pgrouting. This table should have five columns.
+
 	- Src_Id: The id of the source.
+
 	- Dest_id: The id of the destination.
+
 	- Cost: The cost of traveling from the given source to the given destination.
+
 	- Distance: The distance from the source to the destination.
+
 	- TravelTime: The time to travel from the source to destination.
+
 Note that sometimes cost and distance or traveltime may be the same value, but still the user need to put all these three values.
 
 ### How are the time windows defined?
@@ -80,15 +93,15 @@ As mentioned earlier, the time windows are given with respect to the open time o
 There are several options to compute the distance matrix. apsp_johnson or apsp_warshall can be used. Please refer to pgrouting documentation for further details on using these.
 
 ## How do I solve the problem?
-Tabu search approach has been adopted to find the solution. For this, an initial greedy random solution is generated. Then it is optimized with several moves to the neighbourhood of the current solution like exchanging vehicles between routes, put orders in a different route, exchange between orders position etc. A Tabu list is kept so that move to a previous state is prevented. A best solution is kept and is updated whenever one is found.
+Tabu search approach has been adopted to find the solution. For this, an initial greedy random solution is generated. Then it is optimized with several moves to the neighborhood of the current solution like exchanging vehicles between routes, put orders in a different route, exchange between orders position etc. A Tabu list is kept so that move to a previous state is prevented. A best solution is kept and is updated whenever one is found.
 
 ## How do I interpret the problem results?
 The result table should have 5 columns. They are:
 	- Vehicle_Id: The id of the vehicle for the current route. 	
 	- Order_id: The id of order that is served.
-	- Order_pos: The serial of the order in the current route. For example if order_pos is 3 that means this order is the 3rd order to be served by this vehicle. 		The order_pos the depot will be either 0 or n + 1 depending on whether the vehicle is leaving or arriving to the depot.
+	- Order_pos: The serial of the order in the current route. For example if order_pos is 3 that means this order is the 3rd order to be served by this vehicle. The order_pos the depot will be either 0 or n + 1 depending on whether the vehicle is leaving or arriving to the depot.
 	- Depart_time: When the vehicle is leaveing the customer. The time is given in minute with reference to the open time of the depot.
-	- Arrival_Time: When the vehicle starts serving the customer. Note that even if the vehicle reaches the	customer before the open_time it can only start serving 	at the open time for that customer.
+	- Arrival_Time: When the vehicle starts serving the customer. Note that even if the vehicle reaches the customer before the open_time it can only start serving at the open time for that customer.
 
 Here is an example of a sample result:
 
