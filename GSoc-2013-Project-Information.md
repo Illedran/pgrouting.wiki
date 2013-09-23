@@ -97,13 +97,17 @@ Tabu search approach has been adopted to find the solution. For this, an initial
 
 ## How do I interpret the problem results?
 The result table should have 5 columns. They are:
-```
+
 	- Vehicle_Id: The id of the vehicle for the current route. 	
+
 	- Order_id: The id of order that is served.
+
 	- Order_pos: The serial of the order in the current route. For example if order_pos is 3 that means this order is the 3rd order to be served by this vehicle. The order_pos the depot will be either 0 or n + 1 depending on whether the vehicle is leaving or arriving to the depot.
+
 	- Depart_time: When the vehicle is leaveing the customer. The time is given in minute with reference to the open time of the depot.
+
 	- Arrival_Time: When the vehicle starts serving the customer. Note that even if the vehicle reaches the customer before the open_time it can only start serving at the open time for that customer.
-```
+
 
 Here is an example of a sample result:
 ```
