@@ -93,8 +93,22 @@ As mentioned earlier, the time windows are given with respect to the open time o
 There are several options to compute the distance matrix. apsp_johnson or apsp_warshall can be used. Please refer to pgrouting documentation for further details on using these.
 
 ## How do I solve the problem?
-**This should explain the SQL to run the solution!**
-Tabu search approach has been adopted to find the solution. For this, an initial greedy random solution is generated. Then it is optimized with several moves to the neighborhood of the current solution like exchanging vehicles between routes, put orders in a different route, exchange between orders position etc. A Tabu list is kept so that move to a previous state is prevented. A best solution is kept and is updated whenever one is found.
+Once the tables are set one can solve the problem by calling the pg function pgr_vrpOneDepot with the following input parameters:
+```
+	order_sql text,
+        vehicle_sql text,
+        cost_sql text,
+        depot_id integer,
+```
+Here order_sql is a text containing the sql for generating the order table. vehicle_sql contains the sql for generating the vehicle table and cost_sql contains the sql for generating the cost table. The fourth parameter depot_id is an integer denoting which from the order table actually represents the depot. If the tables are already in the database then simple select over them will work. Here is a simple example of calling the function:
+```
+select * from pgr_vrpOneDepot(
+    'select * from vrp_orders'::text,
+    'select * from vrp_vehicles'::text,
+    'select * from vrp_distance'::text,
+    1 );
+```
+To use this one must first create tables vrp_orders, vrp_vehicles and vrp_distance in the respective database. VRP-any-00.data under the test directory contains sql to create such tables and sample data.
 
 ## How do I interpret the problem results?
 The result table should have 5 columns. They are:
