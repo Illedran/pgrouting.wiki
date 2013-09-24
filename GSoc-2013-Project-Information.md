@@ -95,7 +95,7 @@ There are several options to compute the distance matrix. apsp_johnson or apsp_w
 ## How do I solve the problem?
 Once the tables are set one can solve the problem by calling the pg function pgr_vrpOneDepot with the following input parameters:
 ```
-	order_sql text,
+        order_sql text,
         vehicle_sql text,
         cost_sql text,
         depot_id integer,
