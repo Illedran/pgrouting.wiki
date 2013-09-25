@@ -1,3 +1,5 @@
+* [[pgRouting 2.0 Release Announcement|pgRouting-2.0.0-Announcement]]
+
 ## Learning pgRouting
 
 * [[Writing Functions and user contributed functions - GISTS|writing-functions]]
