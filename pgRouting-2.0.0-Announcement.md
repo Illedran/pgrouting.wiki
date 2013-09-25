@@ -1,6 +1,5 @@
-# DRAFT  DRAFT  DRAFT DRAFT
 Authors: Project Steering Committee
-Release 2013-09-19
+Release 2013-09-24
 
 The pgRouting Team is pleased to announce the release of pgRouting 2.0.0
 
