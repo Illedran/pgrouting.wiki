@@ -15,6 +15,11 @@
 * [[pgRouting Release Process Checklist|pgRouting-Release-Process-Checklist]]
 * [[Package Maintainers]]
 
+## Documentation
+* [[Writing a good wiki page]]
+* [[Get latest translation]]
+* [[Translation Process]]
+
 ## Algorithms
 * [[Turn Restricted Shortest Path (TRSP)|Turn-Restricted-Shortest-Path-(TRSP)]]
 * [[All Pairs Shorest Path (APSP)|APSP]]
@@ -30,12 +35,6 @@
 * [[VRP Algorithms|VRP-Algorithms]]
 
 ## Other topics
-
-### Documentation
-* [[Writing a good wiki page]]
-* [[Get latest translation]]
-* [[Translation Process]]
-
 
 ### Google Summer of Code
 
