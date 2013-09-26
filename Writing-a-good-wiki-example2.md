@@ -3,5 +3,5 @@
 Also [example 1](Writing a good wiki example1) has a link to the next topic
 
 Links
-* [example 3](Writing a good wiki example2)
+* [example 3](Writing a good wiki example3)
 * [back](Writing a good wiki page)
