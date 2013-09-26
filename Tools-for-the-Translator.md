@@ -42,3 +42,4 @@ The main index.html of the documentation will be located at:
     build/doc/html/[es|ja|fr|de]/doc/index.html
 
 [Before you start] (Translation Before you start)
+[Troubleshooting](Translation troubleshooting)
