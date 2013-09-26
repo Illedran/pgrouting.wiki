@@ -1,4 +1,4 @@
-## The general process pgRouting use for documentation:
+## The general process pgRouting used for documentation:
 * The developer use [ReStructuredText](http://docutils.sourceforge.net/docs/user/rst/quickstart.html) syntax to write the documentation. These are the ``*.rst`` files are located in the ``doc`` directories located in the source tree and at the top level ``doc`` tree.
 * That documentation is then used with [Sphinx](http://sphinx-doc.org/contents.html) to generate the html, man, pdf, 
 * Also using [Sphinx-intl](http://sphinx-doc.org/latest/intl.html) the ``*.pot`` files are generated.
