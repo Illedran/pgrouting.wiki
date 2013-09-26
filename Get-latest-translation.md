@@ -1,6 +1,6 @@
 ## Overview
 
-Documentating in other languages, is a complex process that involves a team of translators and reviewers. Not all the time, for whatever reason, they can complete a translation  by the time of the realese of a software, But they continue the hard work of translating until they are done.
+Documenting in other languages, is a complex process that involves a team of translators and reviewers. Not all the time, for whatever reason, they can complete a translation  by the time of the realese of a software, but they continue the hard work of translating until they are done.
 
 The current release has uncompleted translations, found in the [documentation](http://docs.pgrouting.org) pages. We offer 4 languages, besides english, here is a list with codes that represent them and their status
 
