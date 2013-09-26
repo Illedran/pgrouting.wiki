@@ -9,7 +9,7 @@
     make doc
     cd .. 
 
-## When more than une person is colaborating with the translation
+## When more than one person is colaborating with the translation
 Download the latest translated *.po files of your language.
 
     tools/transifex/download_translation.sh ja
