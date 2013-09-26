@@ -39,13 +39,14 @@ The fastest way is to copy/paste the link and check the spacing before and after
 
 # WARNING: Inline literal start-string without end-string.
 
-This error is generated when using  *tools/transifex/create_translations.sh*. Languages like Japanese that don't use spaces to separate words are more likely to have this error. 
+This error is generated when using  *tools/transifex/create_translations.sh*. Languages like Japanese that don't use spaces to separate words are more likely to have this error. Unfortunately the error is shown only in line 1.
+
 Inline literas [specs] (http://docutils.sourceforge.net/docs/ref/rst/restructuredtext.html#inline-markup) require a space before and after. The inline literals we use the most are of the  type \`\`inlineliteral`` like in:
 
     ``int4`` id of the end point
     ``int4``型の始点ノードのID         <--- this will generate the error
     ``int4 `` 型の始点ノードのID       <--- this will also generate the error (a space is after the 4)
-    ``int4`` 型の始点ノードのID        <--- a space is (before) and after the inline literal
+    ``int4`` 型の始点ノードのID        <--- a space is (before as a new line) and after the inline literal
 
 
 
