@@ -37,3 +37,4 @@ To create the translation of a particular language:
 
     tools/transifex/create_translations.sh [es|ja|fr|de]
 
+[Before you start] (Translation Before you start)
