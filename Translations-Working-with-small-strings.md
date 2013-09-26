@@ -15,12 +15,8 @@ Copy the strings are just references like
 ## Type a translation
 You can just type your translation.
 
-## Check your work before going to the next file
-This step is needed, ReStructuredText formatting is in the middle of the sentences and something might be wrong, an extra space, a missing space a missing character "\`" .
-If the file you modified in transifex is **doc--src--changelog--index**  and want to check the French translation
+## Go to the next string
+When you finished translating the string press "tab", that way it get's saved, if you click to a different string, maybe because the next string is already translated, then it won't be saved (green/white stripes).
 
-    tools/transifex/download_translation.sh fr pgrouting.doc--src--changelog--index
-    tools/transifex/create_translations.sh fr
-
-the translated file would be
-    build/doc/html/fr/doc/src/changelog/index.html
+## Save your translation
+Make sure all strings using the "Save all unsaved translations" button.
