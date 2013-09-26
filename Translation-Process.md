@@ -7,12 +7,12 @@
 * When all the *.pot files have been translated into a language, the mantainers proceed to download the generated *.po files that contain the translated strings
 * A little bit of process and we ale able to generate the html, man, pdf for the language downloaded.
 
-[[Translation Before you start]]
+## The Translators Process
 
-[[Translations Working with small strings]]
+* [Before you start] ([Translation Before you start])
+* [Working with small strings]([Translations Working with small strings])
+* [Check your work]([Translation Check your work])
 
-## Check your work
-The translated strings sometimes contain ReStructuredText commands.
 
 
 
