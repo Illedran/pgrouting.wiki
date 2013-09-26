@@ -38,13 +38,6 @@ and click on the file
 # I want to help with the translations.
 
 * You need an account in [Transifex](http://www.transifex.com/)
-* Goto [pgRouting](https://www.transifex.com/projects/p/pgrouting/)
+* Goto [pgRouting in Transifex](https://www.transifex.com/projects/p/pgrouting/)
 * Apply as a translator in the language of your expertice
-
-## The Translators Process
-* [[Tools for the Translator]]
-* [Before you start] (Translation Before you start)
-* [Working with small strings](Translations Working with small strings)
-* [Check your work](Translation Check your work)
-* [Which file is next?] (Translations Which file is next?)
-* [Troubleshooting](Translation troubleshooting)
+* Dont forget to read [[Translation Process]]
