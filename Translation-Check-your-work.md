@@ -19,12 +19,17 @@ And visualy compare the "looks" with the [English version] (http://docs.pgroutin
 
 ## Use the "Approve translation" button
 
-When the file is fully translated (except the navigation bar), you can approve the translation, but check the links firs, example: there is a link to sample data 
+When the file is fully translated (except the navigation bar), you can are about to approve the translation, 
+* Check the links first, example: there is a link to sample data 
 
     html:    上記クエリは サンプルデータ のネットワークを使用しています。   <-- sample data is translated
       or:    上記クエリは Sample Data のネットワークを使用しています。   <--- sample data needs translation
 
-If you can navigate the links, and the inline string didn't generate an error, see ([Troubleshooting](Translation troubleshooting), then choose a string and click the "Approve translation" button.
+If you can navigate the links, you are ok
+
+* When using create_translation script there was no "inline" error (see [Troubleshooting](Translation troubleshooting) ), you are ok
+
+If you are ok, then choose a string and click the "Approve translation" button.
 
 * [Troubleshooting](Translation troubleshooting)
 
