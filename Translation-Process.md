@@ -9,9 +9,9 @@
 
 ## The Translators Process
 
-* [Before you start] ([Translation Before you start])
-* [Working with small strings]([Translations Working with small strings])
-* [Check your work]([Translation Check your work])
+* [Before you start] (Translation Before you start)
+* [Working with small strings](Translations Working with small strings)
+* [Check your work](Translation Check your work)
 
 
 
