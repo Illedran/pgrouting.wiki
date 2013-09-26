@@ -1,5 +1,4 @@
 * [[pgRouting 2.0 Release Announcement|pgRouting-2.0.0-Announcement]]
-* [[Get latest translation]]
 
 ## Learning pgRouting
 
@@ -14,7 +13,6 @@
 * [[Revision of return results|Revision-of-return-results]]
 * [[pgRouting Release Process Checklist|pgRouting-Release-Process-Checklist]]
 * [[Package Maintainers]]
-* [[Translation Process]]
 
 ## Algorithms
 * [[Turn Restricted Shortest Path (TRSP)|Turn-Restricted-Shortest-Path-(TRSP)]]
@@ -32,9 +30,13 @@
 
 ## Other topics
 
-[[Writing a good wiki page]]
+### Documentation
+* [[Writing a good wiki page]]
+* [[Get latest translation]]
+* [[Translation Process]]
 
-## Google Summer of Code
+
+### Google Summer of Code
 
 * [[GSoC-Ideas]]
 
