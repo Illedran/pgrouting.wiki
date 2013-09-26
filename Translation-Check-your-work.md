@@ -23,7 +23,7 @@ When the file is fully translated (except the navigation bar), you can are about
 * Check the links first, example: there is a link to sample data 
 
     html:    上記クエリは サンプルデータ のネットワークを使用しています。   <-- sample data is translated
-      or:    上記クエリは Sample Data のネットワークを使用しています。   <--- sample data needs translation
+    or:      上記クエリは Sample Data のネットワークを使用しています。   <--- sample data needs translation
 
 If you can navigate the links, you are ok
 
