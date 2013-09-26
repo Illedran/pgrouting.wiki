@@ -7,6 +7,8 @@
 * When all the *.pot files have been translated into a language, the mantainers proceed to download the generated *.po files that contain the translated strings
 * A little bit of process and we ale able to generate the html, man, pdf for the language downloaded.
 
+Translations to japanese are going to be used as examples along this wiki, I chose that japanese because  that way you can focus on what is being translated and what is not.
+
 ## The Translators Process
 * [[Tools for the Translator]]
 * [Before you start] (Translation Before you start)
