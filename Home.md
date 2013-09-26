@@ -1,4 +1,5 @@
 * [[pgRouting 2.0 Release Announcement|pgRouting-2.0.0-Announcement]]
+* [[Get latest translation]]
 
 ## Learning pgRouting
 
