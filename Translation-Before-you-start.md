@@ -6,7 +6,7 @@
     cd .. 
 
 ## When more than une person is colaborating with the translation
-Download the latest translated *.po files of your language. (I an going to use japanese as an example along this wiki)
+Download the latest translated *.po files of your language.
 
     tools/transifex/download_translation.sh ja
 
