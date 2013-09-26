@@ -11,6 +11,7 @@ Navigate to the the translated file, for this example it would be
     build/doc/html/fr/doc/src/changelog/index.html
 
 Notice the relation between names:
+
     Transifex name:              pgrouting.doc--src--changelog--index
     Html Generated File: build/doc/html/ja/doc/src/changelog/index.html
 
