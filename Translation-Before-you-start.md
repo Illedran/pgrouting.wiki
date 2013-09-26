@@ -1,4 +1,8 @@
 ## Prepare your clone for documentation
+
+    git clone https://github.com/pgRouing/pgrouting docClone
+    cd docClone
+    git checkout master
     mkdir build
     cd build
     cmake -DWITH_DOC=ON ..
