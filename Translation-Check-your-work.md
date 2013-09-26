@@ -31,6 +31,7 @@ If you can navigate the links, you are ok
 
 If you are ok, then choose a string and click the "Approve translation" button.
 
+* [Which file is next?] (Translations Which file is next?)
 * [Troubleshooting](Translation troubleshooting)
 
 
