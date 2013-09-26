@@ -14,6 +14,8 @@ And visualy compare the "looks" with the [english version] (http://docs.pgroutin
 
 # Trouble shooting
 
+Please post any question in [issue 200](https://github.com/pgRouting/pgrouting/issues/200)
+
 ## The :ref: link is not translated
 If you copied the link, and you haven't translated the referenced page, you will still see the link in English but you can navigate to the page.
 
