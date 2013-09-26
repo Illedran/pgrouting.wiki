@@ -2,22 +2,21 @@
     mkdir build
     cd build
     cmake -DWITH_DOC=ON ..
+    make doc
     cd .. 
+
+## When more than une person is colaborating with the translation, downolad the latest translation of your language. (I an going to use japanese as an example along this wiki)
+
+    tools/transifex/download_translation.sh ja
 
 ## Have your language documentation html open.
 Viewing your language html will help to put strings in context and/or check the translation.
  
-    tools/transifex/create_translations.sh fr
+    tools/transifex/create_translations.sh ja
 
-available options are 
-* fr
-* es
-* de
-* ja
+The Japanese documentation would be in
 
-The French documentation would be in
-
-    build/doc/html/fr/doc/index.html
+    build/doc/html/ja/doc/index.html
 
 
 ## Transifex files that are not accepting translations.
