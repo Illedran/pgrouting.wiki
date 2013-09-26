@@ -31,6 +31,6 @@ Essentially, just like this document! You present information using this simple 
 ## Recomendations
 
 Don't use, long paragraphs. [example1] (Writing a good wiki example1)
-
+Allways have a link to the main topic unlike [example2] (Writing a good wiki example2)
 
 
