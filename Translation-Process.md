@@ -9,7 +9,7 @@
 
 [[Translation Before you start]]
 
-[[Translations - Working with small strings]]
+[[Translations Working with small strings]]
 
 ## Check your work
 The translated strings sometimes contain ReStructuredText commands.
