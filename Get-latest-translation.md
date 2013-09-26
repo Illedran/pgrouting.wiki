@@ -27,7 +27,7 @@ We have the following instructions
 
 ## Where is my translation?
 
-Using dolphing navigate to 
+Using dolphin navigate to 
 
     docClone/build/doc/html/[code of your language]/doc/
 
