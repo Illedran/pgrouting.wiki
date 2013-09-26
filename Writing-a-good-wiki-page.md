@@ -33,6 +33,17 @@ Essentially, just like this document! You present information using this simple 
 1. Don't use, long paragraphs. [example1] (Writing a good wiki example1)
 2. Allways have a link to the next topic like [example2] (Writing a good wiki example2)
 3. Allways have a link to the main topic unlike [example3] (Writing a good wiki example3)
+4. Allways start your sub-files with the same name. 
 
+     Writing a good wiki page
+     Writing a good wiki example1
+     Writing a good wiki example2
+     Writing a good wiki example3
+
+# Link to pgrouting
+
+    [pgRouting Wiki](https://github.com/pgRouting/pgrouting/wiki)
+
+ * [pgRouting Wiki](https://github.com/pgRouting/pgrouting/wiki)
 
 
