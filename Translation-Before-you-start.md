@@ -5,7 +5,8 @@
     make doc
     cd .. 
 
-## When more than une person is colaborating with the translation, downolad the latest translation of your language. (I an going to use japanese as an example along this wiki)
+## When more than une person is colaborating with the translation
+Download the latest translated *.po files of your language. (I an going to use japanese as an example along this wiki)
 
     tools/transifex/download_translation.sh ja
 
