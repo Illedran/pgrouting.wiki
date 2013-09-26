@@ -1,7 +1,20 @@
 Please post any question in [issue 200](https://github.com/pgRouting/pgrouting/issues/200)
 
-## The :ref: link is not translated
-If you copied the link, and you haven't translated the referenced page, you will still see the link in English but you can navigate to the page.
+## The :ref:\`nameoflink\` link is not translated
+Example
+  en:    The queries use the :ref:`sampledata` network.
+  ja:    上記クエリは :ref:`sampledata` のネットワークを使用しています。  
+html:    上記クエリは Sample Data  のネットワークを使用しています。
+
+Thats and indication that the referenced page for Sample Data, isn't fully translated. If you can click on the link and navigate you are ok.
+
+## The :ref:\`nameoflink\` link is the only thing that is translated
+Example
+  en:    The queries use the :ref:`sampledata` network.
+  ja:    The queries use the :ref:`sampledata` network. 
+html:    The queries use the サンプルデータ  network.
+
+Maybe you navigated into an untranslated page that has a reference to a translated page.
 
 ## I don't see the link but I can read :ref: in the html page
 This is a common problem when using the translation button.
