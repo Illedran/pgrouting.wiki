@@ -8,7 +8,7 @@ If the file you modified in transifex is doc--src--changelog--index and want to 
 
 Navigate to the the translated file, for this example it would be
 
-    build/doc/html/fr/doc/src/changelog/index.html
+    build/doc/html/ja/doc/src/changelog/index.html
 
 Notice the relation between names:
 
