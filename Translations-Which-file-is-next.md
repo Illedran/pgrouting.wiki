@@ -43,7 +43,9 @@ Maybe you started working with doc--src--changelog--index, so the next step woul
 
 So you finished a section, go check your work.
 
+* [Troubleshooting](Translation troubleshooting)
 * [[Translation Process]]
+
 
 
 
