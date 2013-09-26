@@ -20,3 +20,5 @@ When you finished translating the string press "tab", that way it get's saved, i
 
 ## Save your translation
 Make sure all strings using the "Save all unsaved translations" button.
+
+[Check your work](Translation Check your work)
