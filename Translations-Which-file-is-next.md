@@ -3,7 +3,7 @@
 That way you can use the "Use suggestion" in this file.
 
 ## Work "important" files first
-All files are important, but the following files are the core of the project. Most of them have repeated strings, so the "Use Suggestion" tactic is prefect.
+All files are important, but the following files are the core of the project. Most of them have repeated strings, so the "Use Suggestion" tactic is prefect, and you can use the search box to find them.
 
 * src--dijkstra--doc--index 	                 ... 	239 words (30 strings) 
 * src--driving_distance--doc--dd_alphashape 	 ... 	192 words (22 strings) 
