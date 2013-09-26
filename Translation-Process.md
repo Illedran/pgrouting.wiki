@@ -14,6 +14,7 @@ Translations to japanese are going to be used as examples along this wiki, I cho
 * [Before you start] (Translation Before you start)
 * [Working with small strings](Translations Working with small strings)
 * [Check your work](Translation Check your work)
+* [Troubleshooting](Translation troubleshooting)
 
 
 
