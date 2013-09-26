@@ -5,9 +5,9 @@ When presenting information in this wiki, we need to think on how information sh
 ## Who should read this? or Why do I care?
 
 * If you are a developer writing about a function, and need to write a wiki page about your function. 
-* If you are a documentation writer, and you missed some crucial concepts in the last releas.
+* If you are a documentation writer, and you missed some crucial concepts in the last release.
 * If you are a tutorial developer, and you need a wiki to propose another tutorial
-* If you are a , you make keep your weekly reports in the wiki
+* If you are a  GSoC (Google Summer of Code) Students, you want to keep your weekly reports in the wiki
 
 ## How does this work?
 
@@ -32,6 +32,7 @@ Essentially, just like this document! You present information using this simple 
 
 1. Don't use, long paragraphs. [example1] (Writing a good wiki example1)
 2. Allways have a link to the next topic like [example2] (Writing a good wiki example2)
-2. Allways have a link to the main topic unlike [example3] (Writing a good wiki example3)
+3. Allways have a link to the main topic unlike [example3] (Writing a good wiki example3)
+
 
 
