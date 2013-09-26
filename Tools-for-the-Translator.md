@@ -7,7 +7,7 @@ Languages available:
 * ja  - Japanese
 * de  - German
 
-tools/transifex/download_translation.sh [es|ja|fr|de] [pgrouting.<filename>]
+tools/transifex/download_translation.sh [es|ja|fr|de] [pgrouting.\<filename>]
 
 To download all language translations:
 
