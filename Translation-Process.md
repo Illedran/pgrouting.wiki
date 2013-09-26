@@ -3,9 +3,11 @@
 * That documentation is then used with [Sphinx](http://sphinx-doc.org/contents.html) to generate the html, man, pdf, 
 * Also using [Sphinx-intl](http://sphinx-doc.org/latest/intl.html) the ``*.pot`` files are generated.
 * Those ``*.pot`` files are used by [Transifex](https://www.transifex.com/projects/p/pgrouting/) and they contain only the strings that need to be translated.
-* Translator works with those strings.
-* When all the ``*.pot`` files have been translated into a language, the mantainers proceed to download the generated ``*.po`` files that contain the translated strings
-* A little bit of process and we ale able to generate the html, man, pdf for the language downloaded.
+* Translator works with those strings using the process bellow.
+* When the translator finishes a language,the git hub mantainers proceed to download the generated ``*.po`` files that contain the translated strings and commit them in git hub and update the documentation page.
+* Users can create their translation using:
+
+  tools/transifex/create_translation.sh jp
 
 Translations to japanese are going to be used as examples along this wiki, I decided on japanese because  that way you can focus on what is being translated and what is not.
 
