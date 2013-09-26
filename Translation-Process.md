@@ -20,7 +20,7 @@ Translations to japanese are going to be used as examples along this wiki, I dec
 * [Troubleshooting](Translation troubleshooting)
 
 # Links
- * [Pgrouting Wiki](https://github.com/pgRouting/pgrouting/wiki)
+ * [pgRouting Wiki](https://github.com/pgRouting/pgrouting/wiki)
 
 
 
