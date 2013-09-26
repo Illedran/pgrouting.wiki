@@ -1,7 +1,7 @@
 This step is needed not to check the translation but to check that ReStructuredText in the translated strings is correct. Many things might be wrong, an extra space, a missing space a missing character "`" . 
 
 ## Download the translated file and recreate the translation
-If the file you modified in transifex is doc--src--changelog--index and want to check the French translation
+If the file you modified in transifex is doc--src--changelog--index and want to check the Japanese translation
 
     tools/transifex/download_translation.sh ja pgrouting.doc--src--changelog--index
     tools/transifex/create_translations.sh ja
