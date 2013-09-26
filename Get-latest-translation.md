@@ -40,4 +40,4 @@ and click on the file
 * You need an account in [Transifex](http://www.transifex.com/)
 * Goto [pgRouting in Transifex](https://www.transifex.com/projects/p/pgrouting/)
 * Apply as a translator in the language of your expertice
-* Dont forget to read [[Translation Process]]
+* Dont forget to read the [[Translation Process]]
