@@ -32,3 +32,4 @@ Sometimes the developers and the reviewers have typos in the english version, yo
 
 * [Working with small strings](Translations Working with small strings)
 * [Troubleshooting](Translation troubleshooting)
+* [[Translation Process]]
