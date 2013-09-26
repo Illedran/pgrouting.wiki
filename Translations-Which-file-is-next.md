@@ -19,7 +19,15 @@ All files are important, but the following files are the core of the project. Mo
 * src--bd_astar--doc--index 	                 ... 	296 words (37 strings) 
 * src--bd_dijkstra--doc--index 	                 ... 	241 words (32 strings) 	
 
+## Work the "almost finished" files
 
+After you finish a file, you can choose a file that is "almost done". I found pretty unconfortable the list placed at the left, so to choose an almost done file I recomend:
+
+* Click Documentation
+* Click on your language
+* click on the sorting button (sorts by % of termination)
+
+this is very usefull when you have a lot of files already translated
 
 ## Work files that belong to a directory
 
