@@ -20,7 +20,9 @@ And visualy compare the "looks" with the [English version] (http://docs.pgroutin
 ## Use the "Approve translation" button
 
 When the file is fully translated (except the navigation bar), you can are about to approve the translation, 
-* Check the links first, example: there is a link to sample data 
+* Check the links first, example: there is a link to sample data. 
+
+Example:
 
     html:    上記クエリは サンプルデータ のネットワークを使用しています。   <-- sample data is translated
     or:      上記クエリは Sample Data のネットワークを使用しています。   <--- sample data needs translation
