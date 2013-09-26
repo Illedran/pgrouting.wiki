@@ -30,7 +30,8 @@ Essentially, just like this document! You present information using this simple 
 
 ## Recomendations
 
-Don't use, long paragraphs. [example1] (Writing a good wiki example1)
-Allways have a link to the main topic unlike [example2] (Writing a good wiki example2)
+1. Don't use, long paragraphs. [example1] (Writing a good wiki example1)
+2. Allways have a link to the next topic like [example2] (Writing a good wiki example2)
+2. Allways have a link to the main topic unlike [example3] (Writing a good wiki example3)
 
 
