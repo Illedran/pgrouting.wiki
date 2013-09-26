@@ -30,6 +30,10 @@
 * [[Two Queue Algorithm|Two-Queue-Algorithm]]
 * [[VRP Algorithms|VRP-Algorithms]]
 
+## Other topics
+
+[[Writing a good wiki page]]
+
 ## Google Summer of Code
 
 * [[GSoC-Ideas]]
