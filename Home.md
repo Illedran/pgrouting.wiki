@@ -13,6 +13,7 @@
 * [[Revision of return results|Revision-of-return-results]]
 * [[pgRouting Release Process Checklist|pgRouting-Release-Process-Checklist]]
 * [[Package Maintainers]]
+* [[Translation Process]]
 
 ## Algorithms
 * [[Turn Restricted Shortest Path (TRSP)|Turn-Restricted-Shortest-Path-(TRSP)]]
