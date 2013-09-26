@@ -17,6 +17,14 @@ Notice the relation between names:
 
 And visualy compare the "looks" with the [English version] (http://docs.pgrouting.org/2.0/en/doc/index.html)
 
+## Use the "Approve translation" button
+
+When the file is fully translated (except the navigation bar), you can approve the translation, but check the links firs, example: there is a link to sample data 
+
+html:    上記クエリは サンプルデータ のネットワークを使用しています。   <-- sample data is translated
+  or:    上記クエリは Sample Data のネットワークを使用しています。   <--- sample data needs translation
+
+If you can navigate the links, and the inline string didn't generate an error, see ([Troubleshooting](Translation troubleshooting), then choose a string and click the "Approve translation" button.
 
 * [Troubleshooting](Translation troubleshooting)
 
