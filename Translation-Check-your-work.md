@@ -15,7 +15,7 @@ Notice the relation between names:
     Transifex name:              pgrouting.doc--src--changelog--index
     Html Generated File: build/doc/html/ja/doc/src/changelog/index.html
 
-And visualy compare the "looks" with the [english version] (http://docs.pgrouting.org/2.0/en/doc/index.html)
+And visualy compare the "looks" with the [English version] (http://docs.pgrouting.org/2.0/en/doc/index.html)
 
 
 * [Troubleshooting](Translation troubleshooting)
