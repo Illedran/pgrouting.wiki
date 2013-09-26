@@ -1,0 +1,7 @@
+# Allways have a link to the next topic
+
+Also [example 1](Writing a good wiki example1) has a link to the next topic
+
+Links
+* [example 2](Writing a good wiki example2)
+* [back](Writing a good wiki page)
