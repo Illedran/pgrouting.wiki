@@ -43,3 +43,4 @@ The main index.html of the documentation will be located at:
 
 * [Before you start] (Translation Before you start)
 * [Troubleshooting](Translation troubleshooting)
+* [[Translation Process]]
