@@ -29,12 +29,16 @@ Use to create: html, man, pdf  documentation of the languages based on the *.po 
 * ja  - Japanese
 * de  - German
 
-To create the translation of all the languages
+To create the documentation of all the languages
 
     tools/transifex/create_translations.sh
 
-To create the translation of a particular language:
+To create the documentation of a particular language:
 
     tools/transifex/create_translations.sh [es|ja|fr|de]
+
+The main index.html of the documentation will be located at:
+
+    build/doc/html/[es|ja|fr|de]/doc/index.html
 
 [Before you start] (Translation Before you start)
