@@ -8,7 +8,7 @@
 * A little bit of process and we ale able to generate the html, man, pdf for the language downloaded.
 
 ## The Translators Process
-
+* [[Tools for the Translator]]
 * [Before you start] (Translation Before you start)
 * [Working with small strings](Translations Working with small strings)
 * [Check your work](Translation Check your work)
