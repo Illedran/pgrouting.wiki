@@ -45,3 +45,4 @@ Inline literas [specs] (http://docutils.sourceforge.net/docs/ref/rst/restructure
     ``int4 `` 型の始点ノードのID       <--- this will also generate the error (a space is after the 4)
     ``int4`` 型の始点ノードのID        <--- a space is (before as a new line and) after the inline literal
 
+* [[Translation Process]]
