@@ -98,7 +98,7 @@ These are the coordinates of source vertex and target vertex.
             - y2 : y coordinate of target vertex.
 
 
-the following command add a attribute to the table.
+the following command adds an attribute to the table.
 ```
 alter table edge_table_name add column x1 float8;
   \\ we need to add other attributes similarly.
