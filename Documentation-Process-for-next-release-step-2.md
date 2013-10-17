@@ -18,7 +18,7 @@ The following is a guideline of the structure for the index.rst files.
 
     .. _\<section\>_functions:
 
-    <section> Functions
+    \<section\> Functions
     ===============================================================================
 
     [General description of the section, may include:]
