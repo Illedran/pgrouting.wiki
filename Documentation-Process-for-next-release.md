@@ -2,6 +2,7 @@
 + [Transifex](https://www.transifex.com/projects/p/pgrouting/) has the current release of the documentation.
 
   * The "Current Release Documentation" remain on Transifex until the new release candidate is ready.
+  * See details in [[Documentation Process for next release step 1]]
 
 + Developers work on the documentation for the next release using [ReStructuredText](http://docutils.sourceforge.net/docs/user/rst/quickstart.html):
 
@@ -33,6 +34,14 @@
 + "New Release" is announced
   * Github managers perform the process for the release.
   * [[pgRouting Release Process Checklist|pgRouting-Release-Process-Checklist]]
+
+* [[Documentation Process for next release step 1]]
+* [[Documentation Process for next release step 2]]
+* [[Documentation Process for next release step 3]]
+* [[Documentation Process for next release step 4]]
+* [[Documentation Process for next release step 5]]
+
+
 
 # Links
 * [[pgRouting Release Process Checklist|pgRouting-Release-Process-Checklist]]
