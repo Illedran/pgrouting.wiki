@@ -1,11 +1,15 @@
-## Translations on [Transifex](https://www.transifex.com/projects/p/pgrouting/)
+## Current Translations [Transifex](https://www.transifex.com/projects/p/pgrouting/)
 
 +  Transifex has the current release of the documentation.
 
     The "Current Release Documentation" remain on Transifex until the new release candidate is ready.
 
-* [[Documentation Process for next release]]
-* [[Documentation Process for next release step 2]]
+## Steps Details
+* Current Translations [[Documentation Process for next release step 1]]
+* English Documentation [[Documentation Process for next release step 2]]
+* Preparing for Next release candidate [[Documentation Process for next release step 3]]
+* [[Translation Process]]
+* Preparing for Next release  [[Documentation Process for next release step 4]]
 
 # Links
 * [[Documentation Process for next release]]
