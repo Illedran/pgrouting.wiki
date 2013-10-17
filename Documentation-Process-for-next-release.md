@@ -35,6 +35,7 @@
   * Github managers perform the process for the release.
   * [[pgRouting Release Process Checklist|pgRouting-Release-Process-Checklist]]
 
+## Steps Details
 * [[Documentation Process for next release step 1]]
 * [[Documentation Process for next release step 2]]
 * [[Documentation Process for next release step 3]]
