@@ -25,7 +25,7 @@
 
 + Translators time for translating.
   * Translation is performed while the release candidates are reviewed
-  * [[Translation Process]]
+  * See details in [[Translation Process]]
 
 
 + Preparing Transifex for the "next release":
@@ -44,6 +44,7 @@
 * Current Translations [[Documentation Process for next release step 1]]
 * English Documentation [[Documentation Process for next release step 2]]
 * Preparing for Next release candidate [[Documentation Process for next release step 3]]
+* [[Translation Process]]
 * Preparing for Next release  [[Documentation Process for next release step 4]]
 
 
