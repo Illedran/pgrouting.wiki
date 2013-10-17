@@ -16,9 +16,9 @@ Things marked between brackets are to be changed acordingly
     Alike 3.0 License: http://creativecommons.org/licenses/by-sa/3.0/
     ****************************************************************************
 
-    .. _\<section\>_functions:
+    .. _<section>_functions:
 
-    \<section\> Functions
+    <section> Functions
     ===============================================================================
 
     \[General description of the section, may include:\]
