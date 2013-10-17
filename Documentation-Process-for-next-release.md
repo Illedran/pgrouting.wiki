@@ -7,7 +7,8 @@
 
   * A Developer will create documentation of a "new function"
   * A Developer will modify documentation of a "modified function" maybe because of changes in the functionality
-  * A English reviewer will modify documentation for typos or grammar.
+  * An English reviewer will modify documentation for typos or grammar.
+  * User's and translators findings of typos and grammar are posted on [Issue 200] (https://github.com/pgRouting/pgrouting/issues/200)
 
 + Preparing Transifex and github for the "next release candidate":
 
