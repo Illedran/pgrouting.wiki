@@ -1,7 +1,7 @@
 ## The general process pgRouting used for documentation for the "next" release of pg routing:
 1. [Transifex](https://www.transifex.com/projects/p/pgrouting/) has the current release of the documentation.
 
-* The "Current Release Documentation" remain on Transifex until the new release candidate is ready.
+  * The "Current Release Documentation" remain on Transifex until the new release candidate is ready.
 
 2. Developers work on the documentation for the next release:
 
