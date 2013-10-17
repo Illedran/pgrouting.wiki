@@ -1,4 +1,6 @@
-## [Transifex](https://www.transifex.com/projects/p/pgrouting/) has the current release of the documentation.
+## Translations on [Transifex](https://www.transifex.com/projects/p/pgrouting/)
+
++  Transifex has the current release of the documentation.
 
     The "Current Release Documentation" remain on Transifex until the new release candidate is ready.
 
