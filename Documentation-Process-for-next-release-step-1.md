@@ -2,7 +2,7 @@
 
     The "Current Release Documentation" remain on Transifex until the new release candidate is ready.
 
-* [Documentation Process for next release]]
+* [[Documentation Process for next release]]
 * [[Documentation Process for next release step 2]]
 
 # Links
