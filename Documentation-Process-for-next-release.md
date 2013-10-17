@@ -5,9 +5,9 @@
 
 + Developers work on the documentation for the next release:
 
-* A Developer will create documentation of a "new function" using [ReStructuredText](http://docutils.sourceforge.net/docs/user/rst/quickstart.html)
-* A Developer will modify documentation of a "modified function" using [ReStructuredText](http://docutils.sourceforge.net/docs/user/rst/quickstart.html)
-* A English reviewer will modify documentation for typos or grammar using [ReStructuredText](http://docutils.sourceforge.net/docs/user/rst/quickstart.html)
+  * A Developer will create documentation of a "new function" using [ReStructuredText](http://docutils.sourceforge.net/docs/user/rst/quickstart.html)
+  * A Developer will modify documentation of a "modified function" using [ReStructuredText](http://docutils.sourceforge.net/docs/user/rst/quickstart.html)
+  * A English reviewer will modify documentation for typos or grammar using [ReStructuredText](http://docutils.sourceforge.net/docs/user/rst/quickstart.html)
 
 
 
