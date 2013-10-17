@@ -5,7 +5,7 @@
 ## src/\<section\>/doc/index.rst
 
 The following is a guideline of the structure for the index.rst files.
-* Things marked between brackets are to be changed acordingly
+Things marked between brackets are to be changed acordingly
 
     ..
     ****************************************************************************
