@@ -35,8 +35,8 @@ Things are to be changed acordingly. This  includes an example fro the links
     .. toctree::
          :hidden:
 
-    pgr_function name - <Same One line description>. <rst file name>
-    pgr_textToPoints - convert a string of ``x,y;x,y;...`` locations into point geometries. <text_to_points>
+        pgr_function name - <Same One line description>. <rst file name>
+        pgr_textToPoints - convert a string of ``x,y;x,y;...`` locations into point geometries. <text_to_points>
 
 
 ## New function's Documentation files.
