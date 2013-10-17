@@ -19,6 +19,7 @@
 * [[Writing a good wiki page]]
 * [[Get latest translation]]
 * [[Translation Process]]
+* [[Documentation Process for next release]]
 
 ## Algorithms
 * [[Turn Restricted Shortest Path (TRSP)|Turn-Restricted-Shortest-Path-(TRSP)]]
