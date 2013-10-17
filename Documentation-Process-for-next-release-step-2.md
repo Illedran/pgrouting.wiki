@@ -21,9 +21,9 @@ The following is a guideline of the structure for the index.rst files.
     \<section\> Functions
     ===============================================================================
 
-    [General description of the section, may include:]
-    [short overview or description of the algorithm]
-    [A brief description of what are the feature and benefits of this algorithm.]
+    \[General description of the section, may include:\]
+    \[short overview or description of the algorithm\]
+    \[A brief description of what are the feature and benefits of this algorithm.\]
     [Why I might want to use it over one of the other ones.]
     [High level of how the algorithm works]
     [what are the inputs (high-level concepts)]
