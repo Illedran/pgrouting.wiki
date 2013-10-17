@@ -1,7 +1,7 @@
-## The general process pgRouting used for documentation:
+## The general process pgRouting uses for documentation:
 + [Transifex](https://www.transifex.com/projects/p/pgrouting/) has the current release of the documentation.
 
-  * The "Current Release Documentation" remain on Transifex until the new release candidate is ready.
+  * The "Current Release Documentation" (master) remains on Transifex until the new release candidate is ready.
   * See details in [[Documentation Process for next release step 1]]
 
 + Developers work on the documentation for the next release using [ReStructuredText](http://docutils.sourceforge.net/docs/user/rst/quickstart.html):
@@ -16,7 +16,7 @@
 
   * [Transifex](https://www.transifex.com/projects/p/pgrouting/) managers download the "current release translations".
   * Update github of the "current release" (master) with the latest translation.
-  * Documentation for the "next release" is uploaded into [Transifex](https://www.transifex.com/projects/p/pgrouting/)
+  * Documentation for the "next release" (develop) is uploaded into [Transifex](https://www.transifex.com/projects/p/pgrouting/)
   * [Transifex](https://www.transifex.com/projects/p/pgrouting/) managers download the "next release translations".
   * Update github of the "next release candidate" (develop?) with the latest translation.
 
