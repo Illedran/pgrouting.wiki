@@ -5,7 +5,7 @@
 ## src/\<section\>/doc/index.rst
 
 The following is a guideline of the structure for the index.rst files (including an example for the links).
-Things are to be changed acordingly. This  includes an example fro the links
+Things are to be changed acordingly.
 
     ..
     ****************************************************************************
