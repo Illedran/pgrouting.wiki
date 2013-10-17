@@ -4,8 +4,8 @@
 
 ## src/\<section\>/doc/index.rst
 
-The following is a guideline of the structure for the index.rst files.
-Things marked between brackets are to be changed acordingly
+The following is a guideline of the structure for the index.rst files (including an example for the links).
+Things are to be changed acordingly. This  includes an example fro the links
 
     ..
     ****************************************************************************
@@ -16,29 +16,26 @@ Things marked between brackets are to be changed acordingly
     Alike 3.0 License: http://creativecommons.org/licenses/by-sa/3.0/
     ****************************************************************************
 
-    .. _<section>_functions:
+    .. _section_functions:
 
-    <section> Functions
+    section Functions
     ===============================================================================
 
-    <General description of the section, may include:
+    General description of the section, may include:
     short overview or description of the algorithm
     A brief description of what are the feature and benefits of this algorithm.
     Why I might want to use it over one of the other ones.
     High level of how the algorithm works
     what are the inputs (high-level concepts)
-    what can be expected as results.(high-level concepts)>
+    what can be expected as results.(high-level concepts)
  
-    -  :ref:`pgr_point_to_edgenode` - convert a point geometry to a ``vertex_id`` based on closest edge.
-    -  :ref:`pgr_flip_edges` - flip the edges in an array of geometries so the connect end to end.
-    -  :ref:`pgr_text_to_points` - convert a string of ``x,y;x,y;...`` locations into point geometries.
-    -  :ref:`pgr_points_to_vids` - convert an array of point geometries into vertex ids.
+    -  :ref:`pgr_function` - <One line description>.
+    -  :ref:`pgr_textToPoints` - convert a string of ``x,y;x,y;...`` locations into point geometries. 
 
-   .. toctree::
-   :hidden:
+    .. toctree::
+         :hidden:
 
-   pgr_pointToEdgeNode - convert a point geometry to a ``vertex_id`` based on closest edge. <point_to_edgenode>
-    pgr_flipEdges - flip the edges in an array of geometries so the connect end to end. <flip_edges>
+    pgr_function name - <Same One line description>. <rst file name>
     pgr_textToPoints - convert a string of ``x,y;x,y;...`` locations into point geometries. <text_to_points>
 
 
