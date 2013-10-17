@@ -37,3 +37,6 @@ You can copy/paste an change things acordingly.
         pgr_function name - <Same One line description>. <rst file name>
         pgr_textToPoints - convert a string of ``x,y;x,y;...`` locations into point geometries. <text_to_points>
 
+## Links
+* [[Documentation Process for next release step 2]]
+* [[2.0 Development Guidelines and Standards]]
