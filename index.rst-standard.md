@@ -1,3 +1,7 @@
+index.rst for the pgRouting functions are located on
+* src/<section>/doc/index.rst
+* src/<section>/doc/<subdivision>/index.rst  (when applicable)
+
 The following is the standard of the structure for the index.rst files specially when a section has more than 1 function to be included. (including an example for the links).
 
 You can copy/paste an change things acordingly.
