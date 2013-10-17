@@ -19,7 +19,9 @@
   * [Transifex](https://www.transifex.com/projects/p/pgrouting/) managers download the "next release translations".
   * Update github of the "next release candidate" (develop?) with the latest translation.
 
-+ Translators time for translating [[Translation Process]]
++ Translators time for translating.
+  * Translation is performed while the release candidates are reviewed
+  * [[Translation Process]]
 
 
 + Preparing Transifex for the "next release":
@@ -30,6 +32,7 @@
 
 + "New Release" is announced
   * Github managers perform the process for the release.
+  * [[pgRouting Release Process Checklist|pgRouting-Release-Process-Checklist]]
 
 # Links
 * [[pgRouting Release Process Checklist|pgRouting-Release-Process-Checklist]]
