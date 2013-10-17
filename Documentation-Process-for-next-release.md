@@ -9,7 +9,7 @@
   * A Developer will modify documentation of a "modified function" maybe because of changes in the functionality
   * A English reviewer will modify documentation for typos or grammar.
 
-+ Preparing Transifex for the "next release candidate":
++ Preparing Transifex and github for the "next release candidate":
 
   * [Transifex](https://www.transifex.com/projects/p/pgrouting/) managers download the "current release translations".
   * Update github of the "current release" (master) with the latest translation.
