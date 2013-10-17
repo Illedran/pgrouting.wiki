@@ -36,11 +36,11 @@
   * [[pgRouting Release Process Checklist|pgRouting-Release-Process-Checklist]]
 
 ## Steps Details
-* [[Documentation Process for next release step 1]]
-* [[Documentation Process for next release step 2]]
-* [[Documentation Process for next release step 3]]
-* [[Documentation Process for next release step 4]]
-* [[Documentation Process for next release step 5]]
+* Current Translations [[Documentation Process for next release step 1]]
+* English Documentation [[Documentation Process for next release step 2]]
+* Preparing for Next release candidate [[Documentation Process for next release step 3]]
+* Translating [[Documentation Process for next release step 4]]
+* Preparing for Next release [[Documentation Process for next release step 5]]
 
 
 
