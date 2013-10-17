@@ -14,12 +14,16 @@
   * [Transifex](https://www.transifex.com/projects/p/pgrouting/) managers download the "current release translations".
   * Update github of the "current release" (master) with the latest translation.
   * Documentation for the "next release" is uploaded into [Transifex](https://www.transifex.com/projects/p/pgrouting/)
+  * [Transifex](https://www.transifex.com/projects/p/pgrouting/) managers download the "next release translations".
+  * Update github of the "next release candidate" (develop?) with the latest translation.
 
-+ "Release Candidate" is announced
- 
-+ Translators work on the translation
++ Preparing Transifex for the "next release":
+
+  * [Transifex](https://www.transifex.com/projects/p/pgrouting/) managers download the "next release translations".
+  * Update github of the "next release candidate" (develop?) with the latest translation.
 
 
++ "New Release" is announced
 * The developer use [ReStructuredText](http://docutils.sourceforge.net/docs/user/rst/quickstart.html) syntax to write the documentation.
 * That documentation is then used with [Sphinx](http://sphinx-doc.org/contents.html) to generate the html, man, pdf, 
 * Also using [Sphinx-intl](http://sphinx-doc.org/latest/intl.html) the ``*.pot`` files are generated.
