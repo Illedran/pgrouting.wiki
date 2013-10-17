@@ -4,8 +4,9 @@
 
 ## src/\<section\>/doc/index.rst
 
-The following is a guideline of the structure for the index.rst files (including an example for the links).
-Things are to be changed acordingly.
+The following is a guideline of the structure for the index.rst files specially when a section has more than 1 function to be included. (including an example for the links).
+
+You can copy/paste an change things acordingly.
 
     ..
     ****************************************************************************
