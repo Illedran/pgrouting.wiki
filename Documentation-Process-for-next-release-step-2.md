@@ -21,13 +21,13 @@ Things marked between brackets are to be changed acordingly
     <section> Functions
     ===============================================================================
 
-    \[General description of the section, may include:\]
-    \[short overview or description of the algorithm\]
-    \[A brief description of what are the feature and benefits of this algorithm.\]
-    [Why I might want to use it over one of the other ones.]
-    [High level of how the algorithm works]
-    [what are the inputs (high-level concepts)]
-    [what can be expected as results.(high-level concepts)]
+    <General description of the section, may include:
+    short overview or description of the algorithm
+    A brief description of what are the feature and benefits of this algorithm.
+    Why I might want to use it over one of the other ones.
+    High level of how the algorithm works
+    what are the inputs (high-level concepts)
+    what can be expected as results.(high-level concepts)>
  
     -  :ref:`pgr_point_to_edgenode` - convert a point geometry to a ``vertex_id`` based on closest edge.
     -  :ref:`pgr_flip_edges` - flip the edges in an array of geometries so the connect end to end.
