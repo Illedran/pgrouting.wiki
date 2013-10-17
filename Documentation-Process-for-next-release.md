@@ -19,6 +19,8 @@
   * [Transifex](https://www.transifex.com/projects/p/pgrouting/) managers download the "next release translations".
   * Update github of the "next release candidate" (develop?) with the latest translation.
 
++ Translators time for translating
+
 + Preparing Transifex for the "next release":
 
   * [Transifex](https://www.transifex.com/projects/p/pgrouting/) managers download the "next release translations".
