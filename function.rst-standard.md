@@ -53,13 +53,27 @@ The first line is separated with underscores, the second line is the actual name
     Description
     -----------------------------------------------------------------------------
 
-    Description of the Function which may include:
-    how to setup data for the inputs
+    Sentence(s) with the description of the Function which may include:
+    the use of the data inputs
     expected results
 
+
 ### Parameters
-####  Input
-####  Output
+    .. rubric:: Parameters
+
+    The function accepts the following parameters:
+
+    :parameter: ``type`` <One line description as in the example bellow>.
+    :tol: ``float8`` The maximum search distance for an edge.
+
+    Comments on the preparation of the input data may go here.
+
+    The function returns:
+
+    :parameterName: ``type`` <One/two line description as in the example above>.
+
+     Comments on the interpretation of the results may go here.
+
 # Prerequisites
 # Examples
 # See Also
