@@ -80,8 +80,24 @@ The \<One line description\> is the same as in src/\<section\>/doc/index.rst
 
 # Prerequisites
 # Examples
+    Examples
+    -----------------------------------------------------------------------------
+
+    .. code-block:: sql
+
+        select pgr_pointtoedgenode('edge_table', 'POINT(2 0)'::geometry, 0.02);
+        pgr_pointtoedgenode
+        -------------------
+                         1
+        (1 row)
 # See Also
+    * :ref:`pgr_name_of_other_function` - <same one line comment as in the index.rst of the other function>
+
 # History
+    .. rubric:: History
+
+    * New in version 2.1.0
+
 # Indexing data for sphinix
     .. index::
         single: pgr_functionName( list of [parameter type])
@@ -137,10 +153,6 @@ You can copy/paste an change things acordingly.
     :parameterName: ``type`` <One/two line description as in the example above>.
 
      Comments on the interpretation of the results may go here.
-* As many lines as the function requieres.
-* The list of parameters separated by commas ",".
-* Use the [[Parameters naming standard]].
-* Each parameter has the following structure:
 
     type name[:=default]
 
