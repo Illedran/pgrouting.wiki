@@ -2,7 +2,7 @@
 * src/\<section\>/doc/\<function\>.rst
 * src/\<section\>/doc/\<subdivision\>/\<function\>.rst  (when applicable)
 
-The following is the standard of the structure for the \<function\>.rst files  (including examples for the links and or code).
+The following is the standard of the structure for the \<function\>.rst files.
 
 The general structure of the file is:
 
