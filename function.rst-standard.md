@@ -30,7 +30,9 @@ The first line is separated with underscores, the second line is the actual name
     Name
     ------------------------------------------------------------------------------
 
-    ``pgr_functionName`` - <Same One line description as in index.rst>
+    ``pgr_functionName`` - <One line description>
+
+The <One line description> is the same as in src/\<section\>/doc/\<index\>.rst
 
 ## Synopsis
 
@@ -42,11 +44,9 @@ The first line is separated with underscores, the second line is the actual name
         type pgr_functionName([list of parameters])
 
 * As many lines as the function requieres.
-* The list of parameters separated by commas "," 
+* The list of parameters separated by commas ",".
 * Each parameter has the following structure:
-
     type name[:=default]
-
 * Use the [[Parameters naming standard]]
 
 ## Description
