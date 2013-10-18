@@ -6,7 +6,7 @@ The following is the standard of the structure for the \<function\>.rst files. N
 
 The last section of this file has the standard to copy/paste. Or you can copy/paste a suitable file from the documentation for your new function.
 
-** Not all the documentation for V2.0 complies with this standard **
+The order of the sections are part of the standard
 
 The general structure of the file is:
 
