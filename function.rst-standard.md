@@ -90,7 +90,8 @@ The \<One line description\> is the same as in src/\<section\>/doc/index.rst
 + The Prerequisites may include:
   -  Other pgr functions that help prepare the data
   -  Column naming of the input table
-
+* If in the future the paragraph changes (like adding a puctiation mark) the whole translation is lost so by keeping the comments 2/3 sentences long will facilitate the work for the translators
+* Use as many paragraph as needed.
 
 # Examples
     Examples
@@ -100,8 +101,8 @@ The \<One line description\> is the same as in src/\<section\>/doc/index.rst
 
     .. code-block:: sql
 
-        select pgr_pointtoedgenode('edge_table', 'POINT(2 0)'::geometry, 0.02);
-        pgr_pointtoedgenode
+        select pgr_FunctionName('edge_table', 'POINT(2 0)'::geometry, 0.02);
+        pgr_FunctionName
         -------------------
                          1
         (1 row)
@@ -117,13 +118,19 @@ The \<One line description\> is the same as in src/\<section\>/doc/index.rst
     The example(s) use the :ref:`sampledata` network.
     
 + If the example(s) use other data, the code for generating the data should be placed in the example.
++ If the pgr_function use pgr_otherFunction as a prerequisite, include an example of the prerequisite
    
 # See Also
 
     See Also
     -----------------------------------------------------------------------------
 
-    * :ref:`pgr_name_of_other_function` - <same one line comment as in the index.rst of the other function>
+    * :ref:`pgr_name_of_other_function` - <One line description>
+    * :ref:`pgr_information_pages`- <One line description>
+    * external link
+
+* The \<One line description\> of the corresponding index.rst of the file referenced.
+* The external link as usual:  http://etc
 
 # History
     .. rubric:: History
@@ -134,6 +141,11 @@ The \<One line description\> is the same as in src/\<section\>/doc/index.rst
     .. index::
         single: pgr_functionName( list of [parameter type])
         module: <module name>
+
+    .. rubric:: Indices and tables
+
+    * :ref:`genindex`
+    * :ref:`search`
 
 
 You can copy/paste an change things acordingly.
