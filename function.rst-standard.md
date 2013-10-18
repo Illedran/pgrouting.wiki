@@ -76,7 +76,7 @@ The \<One line description\> is the same as in src/\<section\>/doc/index.rst
 
     :parameterName: ``type`` <One/two line description as in the example above>.
 
-     Comments on the interpretation of the results may go here.
+    Comments on the interpretation of the results may go here.
 
 # Prerequisites
 # Examples
@@ -137,6 +137,12 @@ You can copy/paste an change things acordingly.
     :parameterName: ``type`` <One/two line description as in the example above>.
 
      Comments on the interpretation of the results may go here.
+* As many lines as the function requieres.
+* The list of parameters separated by commas ",".
+* Use the [[Parameters naming standard]].
+* Each parameter has the following structure:
+
+    type name[:=default]
 
 
     Prerequisites
