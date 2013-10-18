@@ -41,9 +41,13 @@ The first line is separated with underscores, the second line is the actual name
 
         type pgr_functionName([list of parameters])
 
-The list of parameters separated by commas "," and each parameter has the following structure:
+* As many lines as the function requieres.
+* The list of parameters separated by commas "," 
+* Each parameter has the following structure:
+
     type name[:=default]
 
+* Use the [[Parameters naming standard]]
 
 ## Description
 ### Parameters
