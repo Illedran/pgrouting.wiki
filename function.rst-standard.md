@@ -34,7 +34,6 @@ You can copy/paste an change things acordingly.
 
     Description of the Function which may include:
     how to setup data for the inputs
-    queries and variations
     expected results
 
     Synopsis
