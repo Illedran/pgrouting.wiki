@@ -4,6 +4,22 @@
 
 The following is the standard of the structure for the \<function\>.rst files  (including examples for the links and or code).
 
+The general structure of the file is:
+
++ Licence
++ Title is the function name
++ Name
++ Synopsis
++ Description
+  * Parameters
+     -  Input
+     -  Output
++ Prerequisites
++ Examples
++ See Also
++ History
+
+
 You can copy/paste an change things acordingly.
 
     ..
@@ -29,23 +45,19 @@ You can copy/paste an change things acordingly.
 
     ``pgr_functionName`` - <Same One line description as in index.rst>
 
-    Description
-    -----------------------------------------------------------------------------
-
-    Description of the Function which may include:
-    how to setup data for the inputs
-    expected results
-
-    .. warning::
-
-    Notes and warnings may go where appropiate if needed
-
     Synopsis
     ------------------------------------------------------------------------------
 
     .. code-block:: sql
 
         type pgr_functionName( list of: [parameter type])
+
+    Description
+    -----------------------------------------------------------------------------
+
+    Description of the Function which may include:
+    how to setup data for the inputs
+    expected results
 
     .. rubric:: Parameters
 
@@ -70,7 +82,6 @@ You can copy/paste an change things acordingly.
     Other pgr functions that help prepare the data
     Column naming of the input table
 
-
     Examples
     -----------------------------------------------------------------------------
 
@@ -89,10 +100,13 @@ You can copy/paste an change things acordingly.
 
     * :ref:`pgr_name_of_other_function` - <same one line comment as in the index.rst of the other function>
     
-
     .. rubric:: History
 
     * New in version 2.1.0
+
+    .. index::
+        single: pgr_functionName( list of [parameter type])
+        module: <module name>
 
 
 ## Links
