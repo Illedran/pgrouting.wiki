@@ -58,7 +58,7 @@ The <One line description> is the same as in src/\<section\>/doc/index.rst
     the use of the data inputs
     expected results
 
-* This description is what I call medium level: Use the parameter names to describe the functionality of the function. Not being too low (describing how its done) nor being too high (describing the theory behind it)
+* This description is what I call medium level: Use the parameter names to describe the functionality of the function. Not being too low (describing how its done) nor being too high (describing the theory behind it) The high level description can be placed on the corresponding index.rst
 * If in the future the paragraph changes (like adding a puctiation mark) the whole translation is lost so by keeping the description 2/3 sentences long will facilitate the work for the translators
 * Use as many paragraphs as needed.
 
