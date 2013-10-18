@@ -93,6 +93,20 @@ The \<One line description\> is the same as in src/\<section\>/doc/index.rst
 * If in the future the paragraph changes (like adding a puctiation mark) the whole translation is lost so by keeping the comments 2/3 sentences long will facilitate the work for the translators
 * Use as many paragraph as needed.
 
+# Usage
+    Usage
+    -----------------------------------------------------------------------------
+
+    Coment of the usage may go here
+
+    .. code-block:: sql
+
+        select pgr_FunctionName('edge_table', 'POINT(2 0)'::geometry, 0.02);
+
++ Inline comments on the code block don't get translated so try to place comments before or after the code block.
++ Have as many usages as you need.
++ No results in this section.
+
 # Examples
     Examples
     -----------------------------------------------------------------------------
@@ -111,11 +125,10 @@ The \<One line description\> is the same as in src/\<section\>/doc/index.rst
     
     The example(s) use the :ref:`sampledata` network.
 
++ The Example section must include results.
 + Inline comments on the code block don't get translated so try to place comments before or after the code block
 + Have as many examples as you need.
-+ Usually the example(s) use the sample data network, if that is the case, the following line goes after the last example
-
-    The example(s) use the :ref:`sampledata` network.
++ Usually the example(s) use the sample data network, if that is the case, the following line goes after the last example:  The example(s) use the :ref:\`sampledata\` network.
     
 + If the example(s) use other data, the code for generating the data should be placed in the example.
 + If the pgr_function use pgr_otherFunction as a prerequisite, include an example of the prerequisite
