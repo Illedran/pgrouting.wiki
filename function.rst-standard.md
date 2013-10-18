@@ -45,11 +45,11 @@ The <One line description> is the same as in src/\<section\>/doc/index.rst
 
 * As many lines as the function requieres.
 * The list of parameters separated by commas ",".
+* Use the [[Parameters naming standard]]
 * Each parameter has the following structure:
 
     type name[:=default]
 
-* Use the [[Parameters naming standard]]
 
 ## Description
     Description
