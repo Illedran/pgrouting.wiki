@@ -2,7 +2,7 @@
 * src/\<section\>/doc/\<function\>.rst
 * src/\<section\>/doc/\<subdivision\>/\<function\>.rst  (when applicable)
 
-The following is the standard of the structure for the \<function\>.rst files.
+The following is the standard of the structure for the \<function\>.rst files. Not all sections are needed in all functions, so when it is compulsory to be included it will be indicated.
 
 The general structure of the file is:
 
@@ -16,13 +16,17 @@ The general structure of the file is:
     Alike 3.0 License: http://creativecommons.org/licenses/by-sa/3.0/
     ****************************************************************************
 
+* Must be included
+
 ## Title
     .. _pgr_function_name:
 
     pgr_functionName
     ===============================================================================
 
-The first line is separated with underscores, the second line is the actual name capitalizing for clarity
+
+* Must be included
+* The first line is separated with underscores, the second line is the actual name capitalizing for clarity
 
 ## Name
 
@@ -31,7 +35,8 @@ The first line is separated with underscores, the second line is the actual name
 
     ``pgr_functionName`` - <One line description>
 
-The \<One line description\> is the same as in src/\<section\>/doc/index.rst
+* Must be included
+* The \<One line description\> is the same as in src/\<section\>/doc/index.rst
 
 ## Synopsis
 
@@ -42,6 +47,8 @@ The \<One line description\> is the same as in src/\<section\>/doc/index.rst
 
         type pgr_functionName([list of parameters])
 
+
+* Must be included
 * As many lines as the function requieres.
 * The list of parameters separated by commas ",".
 * Use the [[Parameters naming standard]].
@@ -58,6 +65,8 @@ The \<One line description\> is the same as in src/\<section\>/doc/index.rst
     the use of the data inputs
     expected results
 
+
+* Must be included
 * This description is what I call medium level: Use the parameter names to describe the functionality of the function. Not being too low (describing how its done) nor being too high (describing the theory behind it) The high level description can be placed on the corresponding index.rst
 * If in the future the paragraph changes (like adding a puctiation mark) the whole translation is lost so by keeping the description 2/3 sentences long will facilitate the work for the translators
 * Use as many paragraphs as needed.
@@ -77,6 +86,7 @@ The \<One line description\> is the same as in src/\<section\>/doc/index.rst
 
     Comments on the results may go here.
 
+* Must be included
 * Use the [[Parameters naming standard]].
 * If in the future the paragraph changes (like adding a puctiation mark) the whole translation is lost so by keeping the comments 2/3 sentences long will facilitate the work for the translators
 * Use as many comments as needed.
@@ -87,7 +97,8 @@ The \<One line description\> is the same as in src/\<section\>/doc/index.rst
     
     Preparation of the input data may go here
 
-+ The Prerequisites may include:
+* Optional
+* The Prerequisites may include:
   -  Other pgr functions that help prepare the data
   -  Column naming of the input table
 * If in the future the paragraph changes (like adding a puctiation mark) the whole translation is lost so by keeping the comments 2/3 sentences long will facilitate the work for the translators
@@ -103,6 +114,7 @@ The \<One line description\> is the same as in src/\<section\>/doc/index.rst
 
         select pgr_FunctionName('edge_table', 'POINT(2 0)'::geometry, 0.02);
 
++ Optional
 + Inline comments on the code block don't get translated so try to place comments before or after the code block.
 + Have as many usages as you need.
 + No results in this section.
@@ -125,6 +137,7 @@ The \<One line description\> is the same as in src/\<section\>/doc/index.rst
     
     The example(s) use the :ref:`sampledata` network.
 
+* Must be included
 + The Example section must include results.
 + Inline comments on the code block don't get translated so try to place comments before or after the code block
 + Have as many examples as you need.
@@ -142,15 +155,20 @@ The \<One line description\> is the same as in src/\<section\>/doc/index.rst
     * :ref:`pgr_information_pages`- <One line description>
     * external link
 
+
+* Must be included (at least one link)
 * The \<One line description\> of the corresponding index.rst of the file referenced.
 * The external link as usual:  http://etc
 
 # History
     .. rubric:: History
 
-    * New in version 2.1.0
+    * Modified in version xx
+    * New in version xx
 
-# Indexing data for sphinix
+* Must be included
+
+## Indexing data for sphinix
     .. index::
         single: pgr_functionName( list of [parameter type])
         module: <module name>
@@ -161,8 +179,9 @@ The \<One line description\> is the same as in src/\<section\>/doc/index.rst
     * :ref:`search`
 
 
-You can copy/paste an change things acordingly.
+* Must be included
 
+## Copy/Paste standard
     ..
     ****************************************************************************
     pgRouting Manual
@@ -180,28 +199,28 @@ You can copy/paste an change things acordingly.
     Name
     ------------------------------------------------------------------------------
 
-    ``pgr_functionName`` - <Same One line description as in index.rst>
+    ``pgr_functionName`` - <One line description>
 
     Synopsis
     ------------------------------------------------------------------------------
 
     .. code-block:: sql
 
-        type pgr_functionName( list of: [parameter type])
+        type pgr_functionName([list of parameters])
+
 
     Description
     -----------------------------------------------------------------------------
 
-    Description of the Function which may include:
-    how to setup data for the inputs
+    Sentence(s) with the description of the Function which may include:
+    the use of the data inputs
     expected results
 
     .. rubric:: Parameters
 
     The function accepts the following parameters:
 
-    :parameter: ``type`` <One line description as in the example bellow>.
-    :tol: ``float8`` The maximum search distance for an edge.
+    :parameter: ``type`` <One line description>
 
     Comments on the preparation of the input data may go here.
 
@@ -209,43 +228,65 @@ You can copy/paste an change things acordingly.
 
     :parameterName: ``type`` <One/two line description as in the example above>.
 
-     Comments on the interpretation of the results may go here.
-
-    type name[:=default]
+    Comments on the results may go here.
 
 
+# Prerequisites
     Prerequisites
     ------------------------------------------------------------------------------
     
-    Preparation of the input data may go here and may include:
-    Other pgr functions that help prepare the data
-    Column naming of the input table
+    Preparation of the input data may go here
 
-    Examples
+# Usage
+    Usage
     -----------------------------------------------------------------------------
+
+    Coment of the usage may go here
 
     .. code-block:: sql
 
-        select pgr_pointtoedgenode('edge_table', 'POINT(2 0)'::geometry, 0.02);
-        pgr_pointtoedgenode
+        select pgr_FunctionName('edge_table', 'POINT(2 0)'::geometry, 0.02);
+
+
+# Examples
+    Examples
+    -----------------------------------------------------------------------------
+
+    Coment of the example may go here
+
+    .. code-block:: sql
+
+        select pgr_FunctionName('edge_table', 'POINT(2 0)'::geometry, 0.02);
+        pgr_FunctionName
         -------------------
                          1
         (1 row)
 
-    The example uses the :ref:`sampledata` network.
+    Comment about the results may go here
+    
+    The example(s) use the :ref:`sampledata` network.
 
     See Also
     -----------------------------------------------------------------------------
 
-    * :ref:`pgr_name_of_other_function` - <same one line comment as in the index.rst of the other function>
-    
+    * :ref:`pgr_name_of_other_function` - <One line description>
+    * :ref:`pgr_information_pages`- <One line description>
+    * external link
+
     .. rubric:: History
 
-    * New in version 2.1.0
+    * Modified in version xx
+    * New in version xx
 
     .. index::
         single: pgr_functionName( list of [parameter type])
         module: <module name>
+
+    .. rubric:: Indices and tables
+
+    * :ref:`genindex`
+    * :ref:`search`
+
 
 
 ## Links
