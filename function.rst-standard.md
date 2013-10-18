@@ -14,10 +14,11 @@ The general structure of the file is:
 ### Parameters
 ####  Input
 ####  Output
-+ Prerequisites
-+ Examples
-+ See Also
-+ History
+# Prerequisites
+# Examples
+# See Also
+# History
+# Indexing data for sphinix
 
 
 You can copy/paste an change things acordingly.
