@@ -6,14 +6,14 @@ The following is the standard of the structure for the \<function\>.rst files  (
 
 The general structure of the file is:
 
-+ Licence
-+ Title is the function name
-+ Name
-+ Synopsis
-+ Description
-  * Parameters
-     -  Input
-     -  Output
+## Licence
+## Title is the function name
+## Name
+## Synopsis
+## Description
+  ### Parameters
+     ####  Input
+     ####  Output
 + Prerequisites
 + Examples
 + See Also
