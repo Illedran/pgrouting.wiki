@@ -16,8 +16,22 @@ The general structure of the file is:
     Alike 3.0 License: http://creativecommons.org/licenses/by-sa/3.0/
     ****************************************************************************
 
-## Title is the function name
+## Title
+
+The first line is separated with underscores, the second line is the actual name capitalizing for clarity
+
+    .. _pgr_function_name:
+
+    pgr_functionName
+    ===============================================================================
+
 ## Name
+
+    Name
+    ------------------------------------------------------------------------------
+
+    ``pgr_functionName`` - <Same One line description as in index.rst>
+
 ## Synopsis
 ## Description
 ### Parameters
@@ -28,6 +42,9 @@ The general structure of the file is:
 # See Also
 # History
 # Indexing data for sphinix
+    .. index::
+        single: pgr_functionName( list of [parameter type])
+        module: <module name>
 
 
 You can copy/paste an change things acordingly.
@@ -45,10 +62,6 @@ You can copy/paste an change things acordingly.
 
     pgr_functionName
     ===============================================================================
-
-    .. index::
-        single: pgr_functionName( list of [parameter type])
-        module: <module name>
 
     Name
     ------------------------------------------------------------------------------
