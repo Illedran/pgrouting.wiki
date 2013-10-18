@@ -33,6 +33,18 @@ The first line is separated with underscores, the second line is the actual name
     ``pgr_functionName`` - <Same One line description as in index.rst>
 
 ## Synopsis
+
+    Synopsis
+    ------------------------------------------------------------------------------
+
+    .. code-block:: sql
+
+        type pgr_functionName([list of parameters])
+
+The list of parameters separated by commas "," and each parameter has the following structure:
+    type name[:=default]
+
+
 ## Description
 ### Parameters
 ####  Input
