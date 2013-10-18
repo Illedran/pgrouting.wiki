@@ -36,6 +36,10 @@ You can copy/paste an change things acordingly.
     how to setup data for the inputs
     expected results
 
+    .. warning::
+
+    Notes and warnings may go where appropiate if needed
+
     Synopsis
     ------------------------------------------------------------------------------
 
@@ -47,27 +51,24 @@ You can copy/paste an change things acordingly.
 
     The function accepts the following parameters:
 
-    :parameter: ``type`` <One line description as in the examples bellow>.
-    :point: ``geometry`` A point geometry object in the same SRID as ``edges``.
+    :parameter: ``type`` <One line description as in the example bellow>.
     :tol: ``float8`` The maximum search distance for an edge.
+
+    Comments on the preparation of the input data may go here.
 
     The function returns:
 
-      - ``type`` Description of the return value.
+    :parameterName: ``type`` <One/two line description as in the example above>.
 
-    :parameterName: ``type`` <One line description as in the examples bellow>.
-    :point: ``geometry`` A point geometry object in the same SRID as ``edges``.
-    :tol: ``float8`` The maximum search distance for an edge.
+     Comments on the interpretation of the results may go here.
 
-    .. warning::
 
-    If no edge is within tol distance then return -1
-
-    The ``edges`` table must have the following columns:
-
-        * ``source``
-        * ``target``
-        * ``the_geom``
+    Prerequisites
+    ------------------------------------------------------------------------------
+    
+    Preparation of the input data may go here and may include:
+    Other pgr functions that help prepare the data
+    Column naming of the input table
 
     .. rubric:: History
 
@@ -90,7 +91,7 @@ You can copy/paste an change things acordingly.
     See Also
     -----------------------------------------------------------------------------
 
-    * :ref:`pgr_points_to_vids` - convert an array of point geometries into vertex ids.
+    * :ref:`pgr_name_of_other_function` - <same one line comment as in the index.rst of the other function>
     
 
 
