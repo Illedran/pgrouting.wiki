@@ -17,13 +17,12 @@ The general structure of the file is:
     ****************************************************************************
 
 ## Title
-
-The first line is separated with underscores, the second line is the actual name capitalizing for clarity
-
     .. _pgr_function_name:
 
     pgr_functionName
     ===============================================================================
+
+The first line is separated with underscores, the second line is the actual name capitalizing for clarity
 
 ## Name
 
@@ -45,7 +44,7 @@ The <One line description> is the same as in src/\<section\>/doc/index.rst
 
 * As many lines as the function requieres.
 * The list of parameters separated by commas ",".
-* Use the [[Parameters naming standard]]
+* Use the [[Parameters naming standard]].
 * Each parameter has the following structure:
 
     type name[:=default]
@@ -59,6 +58,9 @@ The <One line description> is the same as in src/\<section\>/doc/index.rst
     the use of the data inputs
     expected results
 
+* This description is what I call medium level: Use the parameter names to describe the functionality of the function. Not being too low (describing how its done) nor being too high (describing the theory behind it)
+* If in the future the paragraph changes (like adding a puctiation mark) the whole translation is lost so by keeping the description 2/3 sentences long will facilitate the work for the translators
+* Use as many paragraphs as needed.
 
 ### Parameters
     .. rubric:: Parameters
