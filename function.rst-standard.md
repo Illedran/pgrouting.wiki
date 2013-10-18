@@ -185,7 +185,7 @@ The general structure of the file is:
 
 * Must be included
 
-## Copy/Paste standard
+# Copy/Paste standard
     ..
     ****************************************************************************
     pgRouting Manual
@@ -216,9 +216,7 @@ The general structure of the file is:
     Description
     -----------------------------------------------------------------------------
 
-    Sentence(s) with the description of the Function which may include:
-    the use of the data inputs
-    expected results
+    Description goes here
 
     .. rubric:: Parameters
 
@@ -234,14 +232,11 @@ The general structure of the file is:
 
     Comments on the results may go here.
 
-
-# Prerequisites
     Prerequisites
     ------------------------------------------------------------------------------
     
     Preparation of the input data may go here
 
-# Usage
     Usage
     -----------------------------------------------------------------------------
 
@@ -251,8 +246,6 @@ The general structure of the file is:
 
         select pgr_FunctionName('edge_table', 'POINT(2 0)'::geometry, 0.02);
 
-
-# Examples
     Examples
     -----------------------------------------------------------------------------
 
@@ -273,14 +266,11 @@ The general structure of the file is:
     See Also
     -----------------------------------------------------------------------------
 
-    * :ref:`pgr_name_of_other_function` - <One line description>
-    * :ref:`pgr_information_pages`- <One line description>
-    * external link
+    * bullet list of links
 
     .. rubric:: History
 
-    * Modified in version xx
-    * New in version xx
+    * bullet list of history
 
     .. index::
         single: pgr_functionName( list of [parameter type])
