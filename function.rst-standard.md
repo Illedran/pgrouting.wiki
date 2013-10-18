@@ -50,6 +50,13 @@ The first line is separated with underscores, the second line is the actual name
 * Use the [[Parameters naming standard]]
 
 ## Description
+    Description
+    -----------------------------------------------------------------------------
+
+    Description of the Function which may include:
+    how to setup data for the inputs
+    expected results
+
 ### Parameters
 ####  Input
 ####  Output
