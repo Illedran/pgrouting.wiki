@@ -11,9 +11,9 @@ The general structure of the file is:
 ## Name
 ## Synopsis
 ## Description
-  ### Parameters
-     ####  Input
-     ####  Output
+### Parameters
+####  Input
+####  Output
 + Prerequisites
 + Examples
 + See Also
