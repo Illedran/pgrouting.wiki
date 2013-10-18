@@ -7,6 +7,15 @@ The following is the standard of the structure for the \<function\>.rst files  (
 The general structure of the file is:
 
 ## Licence
+    ..
+    ****************************************************************************
+    pgRouting Manual
+    Copyright(c) pgRouting Contributors
+
+    This documentation is licensed under a Creative Commons Attribution-Share
+    Alike 3.0 License: http://creativecommons.org/licenses/by-sa/3.0/
+    ****************************************************************************
+
 ## Title is the function name
 ## Name
 ## Synopsis
