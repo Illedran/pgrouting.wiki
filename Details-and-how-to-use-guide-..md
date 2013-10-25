@@ -1,4 +1,4 @@
-# Astar algorithm with Network partitioning 
+# pgr_pastar Users guide 
 
 ## Overview
 
