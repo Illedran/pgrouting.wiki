@@ -2,7 +2,7 @@
 
 [Highway Hierarchies](http://algo2.iti.kit.edu/schultes/hwy/esaHwyHierarchies.pdf) is a technique of preprocessing the graph that allows for extremely fast (2-3 orders of magnitude faster) extraction of routes. This is being used by Google, OSRM and other projects. This model does not fit well with the general structure and philosophy of pgRouting, so this is a proposal for how we could integrate it. Second key point is that the source has been released under an AGPL license which is generally incompatible with our needs, but OSRM has create a new implementation under a BSD license.
 
-This is one mans proposal for tackling this. The goal is to start a discussion and put more content and design behind it to move it forward into reality, whatever that may be.
+This is one man's proposal for tackling this. The goal is to start a discussion and put more content and design behind it to move it forward into reality, whatever that may be.
 
 ## Request for Funding
 
@@ -26,14 +26,15 @@ There are a lot of use cases where we do not need to dynamically define the grap
 There are probably a few different architectures that would allow this to be integrate. This technology requires two separate components:
 
   1. Build Graph - This will be the graph preparation step. It will read the edges data and prepare the data for use.
-    * reads data from postgresql database
+    * reads data from postgresql database, other reads may be added later. The goal here is to be data neutral, ie: load any data.
     * writes prepared data to a filesystem file
-    * maybe adds a record to a metadata table about the file, coverage area, etc
+    * maybe adds a record to a metadata table about the file, coverage area, data source, min/max node ids, edge ids, etc. Might not be needed.
   2. Route extraction tools - these will query the prepared data and extract routes, driving directions, distance matrices, etc.
     * this is a standalone service that accesses the required file and runs the appropriate query on that file
     * we write a C wrapper function for postgresql that can connect to the service and run appropriate queries and then format the results back to SQL
+    * optional, wrappers to access service directly from PHP, Perl, Python, .NET, etc.
 
-We could store the prepared data in blobs in the database, but detoasting them is time consuming and would slow down performance. There is little intrinsic value in this approach that offsets the performance hit. The proposed approach also has the benefit that the service could easily be accessed through other wrappers, like Perl, Python, PHP, etc for ajax handlers or to integrate it into another application.
+We could store the prepared data in blobs in the database, but detoasting them is time consuming and would slow down performance. There is little intrinsic value in this approach that offsets the performance hit.
 
 # What needs to be done?
 
