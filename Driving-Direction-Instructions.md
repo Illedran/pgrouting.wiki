@@ -33,6 +33,22 @@ Leave Against Allowed Direction
 Access Restriction Flag
 Inverse Access Restriction Flag
 ```
+One could define a maneuver as a Postgresql Type. The following is an extension of the OSRM maneuver:
+```
+create type maneuver (
+        rid integer,        -- route id inscase there are multiple routes
+        seq integer,        -- seq number for maneuver to force order by
+        direction integer,  -- maneuver identifier
+        name text,          -- name of street
+        meters integer,     -- distance to next maneuver
+        "position" integer, -- index into array of points indicating the lat/long position of the maneuver
+        "time" integer,     -- time in seconds to next maneuver
+        length text,        -- distance with "m" or "km" appended
+        dir text,           -- direction abbreviation (N|S|E|W|NW|...)
+        azimuth float       -- compass heading in degrees (north as zero)
+);
+```
+
 
 ## How do we convert segments into maneuvers?
 There are a bunch of things that need to be done to convert segments into maneuvers. Here is a list that I came up with:
