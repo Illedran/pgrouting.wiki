@@ -1,4 +1,4 @@
-The questions of natural language driving directions gets raised on a regular basis regarding pgRouting. I have done some work in this area and explained it on the list few times so I thought is would be useful to put my thoughts here in the wiki.  -Stephen Woodbridge
+The question of natural language driving directions gets raised on a regular basis regarding pgRouting. I have done some work in this area and explained it on the list few times so I thought is would be useful to put my thoughts here in the wiki.  -Stephen Woodbridge
 
 ## Why don't we have driving directions?
 In general this is a hard problem to solve in a generic way that will support random user data sets and the need for multiple languages on output. Many of the ideas here have evolved to deal with some of those problems.
