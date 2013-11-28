@@ -37,6 +37,8 @@
 
 ## Other topics
 
+* [[Driving Direction Instructions|Driving-Direction-Instructions]]
+
 ### Google Summer of Code
 
 * [[GSoC-Ideas]]
