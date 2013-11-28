@@ -5,9 +5,9 @@ In general this is a hard problem to solve in a generic way that will support ra
 
 ## How can we approach this problem?
 Lets start with a big picture view of the problem.
-1. we get a list of edges as output from the routing code
-2. we need to analyze this list and transform it into a list of maneuvers
-3. we need to turn the maneuvers into natural language instructions
+ 1. we get a list of edges as output from the routing code
+ 2. we need to analyze this list and transform it into a list of maneuvers
+ 3. we need to turn the maneuvers into natural language instructions
 
 ## What is a maneuver?
 If you go to OSRM maps or google maps and generate a bunch of maps and abstract the instructions you will see that they can be grouped into N number of common phrases. Any single instruction is informing the reader that something is changing on their route path, like: a turn, a street name, departing or arriving, etc. The following are a list of maneuvers used by OSRM, you have have more or less for your needs:
@@ -52,12 +52,12 @@ create type maneuver (
 
 ## How do we convert segments into maneuvers?
 There are a bunch of things that need to be done to convert segments into maneuvers. Here is a list that I came up with:
-1. reorder the direction of edge geometry so it flows from start to end
-2. compare segment names so we can aggregate multiple adjacent segments with the same name into a single maneuver.
-3. compute the turn angles between segments when we are making a turn
-4. counting roundabout exits from our entrance point
-5. identify a via point
-6. check for some degenerate cases like the whole route is on a single segment
+ 1. reorder the direction of edge geometry so it flows from start to end
+ 2. compare segment names so we can aggregate multiple adjacent segments with the same name into a single maneuver.
+ 3. compute the turn angles between segments when we are making a turn
+ 4. counting roundabout exits from our entrance point
+ 5. identify a via point
+ 6. check for some degenerate cases like the whole route is on a single segment
 
 Here is some pseudo-code that might help for items 1-3:
 ```
