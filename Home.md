@@ -38,6 +38,7 @@
 ## Other topics
 
 * [[Driving Direction Instructions|Driving-Direction-Instructions]]
+* [[Working with OSM Data|Working-with-OSM-Data]]
 
 ### Google Summer of Code
 
