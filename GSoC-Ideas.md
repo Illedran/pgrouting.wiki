@@ -3,7 +3,8 @@
 To give you an idea about possible pgRouting GSoC topics:
 
 * Flow Algorithms
-* VRP Algorithms (GSoC 2013)
+* VRP Algorithms
+  * Basic Single depot implemented in GSoC 2013.
   * TABU search for depot with multiple vehicle scheduling
   * TABU search for depot with multiple vehicle scheduling with time windows
   * Truck & Trailer routing problem
@@ -11,10 +12,12 @@ To give you an idea about possible pgRouting GSoC topics:
   * Capacitated location routing problem
   * Orienteering routing problem
 * "Chinese Postman Problem"
-* Network Partitioning (GSoC 2013)
-* "Contraction Hierarchies"
+* Network Partitioning implemented in GSoC 2013.
+* Contraction Hierarchies
+  * See [OSRM-Tools](https://github.com/woodbri/osrm-tools)
+  * Consider better integration or collaboration with OSRM
 * Asymmetric TSP
-* ...
+* Implement generic driving directions add-on to pgRouting
 
 If you're interested, best you introduce yourself and your project idea on the [pgRouting Developer mailing list](http://lists.osgeo.org/mailman/listinfo/pgrouting-dev). 
 
