@@ -18,3 +18,7 @@ Contact the following people when new pgRouting versions are released.
 
 * Devrim GÜNDÜZ: http://wiki.pgrpms.org
 * https://apps.fedoraproject.org/packages/pgRouting/
+
+## FreeBSD
+
+* Loďc BARTOLETTI: http://www.freshports.org/databases/pgrouting/
