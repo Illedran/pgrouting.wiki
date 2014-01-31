@@ -19,7 +19,7 @@ http://lists.osgeo.org/mailman/listinfo/pgrouting-dev
 
 We welcome students and developer that want to get involved with pgRouting. Most of us work on this because we love the project and devote a lot of free time to support it.
 
-
+READ: [Developer How to debug](Developer---How-to-debug)
 
 
 Ok, lets get down to the real stuff the brought you to this page ...
