@@ -97,7 +97,7 @@ OSRM returns a set of maneuvers, that the client is responsible for explicating.
 
 I have implemented an in database explicator, that selects a schema for a language, and uses a template to convert maneuvers into instructions. One can easily add a new language be creating a new schema and and have the instruction templates converted to that language.
 
-If someone want to work on this of fund this please let us know.
+If someone wants to work on this or fund this, please let us know.
 
 Thanks,
   -Stephen Woodbridge
