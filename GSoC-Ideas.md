@@ -19,7 +19,7 @@ To give you an idea about possible pgRouting GSoC topics:
   * Consider better integration or collaboration with OSRM
 * Other ideas? We are always interested in other ideas that potential students want to present. So please don't be shy, contact the pgrouting-dev mailing list and introduce yourself and your idea.
 
-## Competed in prior years
+## Completed in prior years
 * Network Partitioning implemented in GSoC 2013.
 * VRP Algorithms
   * Basic Single depot implemented in GSoC 2013.
