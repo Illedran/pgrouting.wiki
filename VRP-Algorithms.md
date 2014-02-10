@@ -1,37 +1,37 @@
 List of VRP algorithms with basic information, links, etc.
 
-## TSP
+## TSP - Traveling Salesman Problem
 
 * [...]
 
-## DARP
+## DARP - Dial A Ride Problem
+Also see VRPPD below.
 
 * [...]
 
-## VRP
+## VRP - Vehicle Routing Problem
 
 * [...]
 
-## VRPPD (TABU Search)
+## VRPH - Vehicle Routing Problem with Heuristic
+
+* [...]
+
+## CVRP - Capacitated Vehicle Routing Problem
+
+* [...]
+
+## VRPTW - Vehicle Routing Problem with Time Windows
+
+* [...]
+
+## CVRPTW - Capacitated Vehicle Routing Problem with Time Windows
+
+* [...]
+
+## VRPPD - Vehicle Routing Problem, Pickup and Delivery
 
 * http://www.dim.uchile.cl/~tcapelle/TESIS/NanryPDPTW.pdf
 
-## VRPH
 
-* [...]
 
-## CVRP
-
-* [...]
-
-## VRPTW
-
-* [...]
-
-## CVRPTW
-
-* [...]
-
-## VRPPDTWs
-
-* [...]
