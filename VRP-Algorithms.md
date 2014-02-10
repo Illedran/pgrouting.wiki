@@ -12,6 +12,10 @@ List of VRP algorithms with basic information, links, etc.
 
 * [...]
 
+## VRPPD (TABU Search)
+
+* http://www.dim.uchile.cl/~tcapelle/TESIS/NanryPDPTW.pdf
+
 ## VRPH
 
 * [...]
