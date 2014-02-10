@@ -30,7 +30,7 @@ Also see VRPPD below.
 * [...]
 
 ## VRPPD - Vehicle Routing Problem, Pickup and Delivery
-
+Also see [VRP Pickup Delivery Problem](VRP Pickup Delivery Problem)
 * http://www.dim.uchile.cl/~tcapelle/TESIS/NanryPDPTW.pdf
 
 
