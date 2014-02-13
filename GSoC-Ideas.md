@@ -21,7 +21,7 @@ To give you an idea about possible pgRouting GSoC topics:
 
 ### pgRouting's GSoC Mentors for 2014
 
-* Stephen Woodbridge: https://github.com/woodbri
+* Stephen Woodbridge: https://github.com/woodbri Mentor/co-mentored in 2009, 2010, 2011, 2012, 2013
 * Daniel Kastl: https://github.com/dkastl
 * (more if needed)
 
