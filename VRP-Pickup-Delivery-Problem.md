@@ -1,4 +1,5 @@
 VRP-PDPTW using TABU search.
+The pickup and Delivery problem with Time Windows requires that a group of vehicles satisfy a collection of customer requests. Each customer request requires the use of a single vehicle both to load a specified amount of goods at one location and to deliver them to another location. 
 
 http://www.dim.uchile.cl/~tcapelle/TESIS/NanryPDPTW.pdf
 
