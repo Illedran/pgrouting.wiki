@@ -15,5 +15,7 @@ It uses a local or neighborhood search procedure to iteratively move from one po
 1. The feasible initial solution 
 2. Move neighbourhoods (Total-3)
     (1) SPI - Single paired Insertions.
+    
     (2) SBR - Swapping between routes. 
+    
     (3) WRI - Within Route insertion.
