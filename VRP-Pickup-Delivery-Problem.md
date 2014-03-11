@@ -19,4 +19,4 @@ It uses a local or neighborhood search procedure to iteratively move from one po
     
     (3) WRI - Within Route insertion.
 
-Read about TABU Search and you will be able to understand and get the feel of using tabu search.
+
