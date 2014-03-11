@@ -35,6 +35,11 @@
 * [[Two Queue Algorithm|Two-Queue-Algorithm]]
 * [[VRP Algorithms|VRP-Algorithms]]
 
+## Friends of pgRouting
+
+* [[OSRM-Tools|https://github.com/woodbri/osrm-tools]] - Wrapper functions and tools to bridge pgRouting and Project-OSRM.
+* [[RbRouting|https://github.com/jordanderson/rb_routing]] - Ruby wrapper for accessing pgRouting and more.
+
 ## Other topics
 
 * [[Driving Direction Instructions|Driving-Direction-Instructions]]
