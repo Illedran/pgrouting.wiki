@@ -20,3 +20,5 @@ It uses a local or neighborhood search procedure to iteratively move from one po
     (2) SBR - Swapping between routes. 
     
     (3) WRI - Within Route insertion.
+
+Get the feel of TABU Search. Read about TABU Search and you will understand the other topics easily.
