@@ -11,7 +11,7 @@ It uses a local or neighborhood search procedure to iteratively move from one po
 ### Algorithm : 
 
 1. The feasible initial solution 
-2. Move neighbourhoods (Total-3)
+2. Move neighborhoods (Total-3)
 
     (1) SPI - Single paired Insertions.
     
