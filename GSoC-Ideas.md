@@ -13,6 +13,7 @@ To give you an idea about possible pgRouting GSoC topics:
   * Capacitated location routing problem
   * Orienteering routing problem
   * Support for multiple capacities
+  * Support for variable priorities (order, vehicle)
 * "Chinese Postman Problem"
 * Flow Algorithms
 * Contraction Hierarchies
