@@ -1,6 +1,6 @@
 ## VRP-PDPTW : (Pickup and Delivery Problem with Time Windows)
 ### Basic Idea :
-The pickup and Delivery problem with Time Windows requires that a group of vehicles satisfy a collecton of customer requests. Each customer request requires the use of a single vehicle both to load a specified amount of goods at one location and to deliver them to another location. All requests must be performed without violating either the vehicle capacity or the customer time window stipulated at each location.
+VRP is an important problem in the fields of transportation, distribution and logistics. Often the context is that of delivering goods located at a central depot to customers who have placed orders for such goods. The pickup and delivery problem with time windows (PDPTW) is a generalization of the VRP which is concerned with the construction of optimal routes to satisfy transportation requests, each requiring both pickup and delivery under capacity, time window and precedence constraints. 
 
 http://www.dim.uchile.cl/~tcapelle/TESIS/NanryPDPTW.pdf
 
