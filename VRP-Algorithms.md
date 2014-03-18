@@ -1,5 +1,30 @@
 List of VRP algorithms with basic information, links, etc. All of these problems are NP-hard and exact solutions are not worth the effort to implement. They are only interesting from an academic point of view. In the real world there are many iterative solutions the give good results in reasonable run-times. Our current TSP solution uses simulated annealing, our single depot with time windows uses a TABU search. If you are interested in working on these I strongly recommend that you read up on TABU search and plan to implement it using a TABU search algorithm. We are open to others solvers but I would be good to discuss that on the dev list and explain the benefits of another algorithm so we can all learn from the discussion.
 
+Here are a collection of links to papers that I found interesting. There are tons of papers on the web just google for the terms you are interested in:
+
+* [Overview of VRP Types and Algorithms](http://logvrp.com/staticcontent/html/NetAkil.Logistics.Vrp/en/VRPTypesAndAlgorithms.html)
+* [Heuristic algorithms for the vehicle routing problem with simultaneous pick-up and delivery](http://www.crema.unimi.it/Biblioteca/Note_pdf/62.pdf)
+* [Large neighborhood search](http://www.diku.dk/~sropke/Papers/lns.pdf)
+* [An Adaptive Large Neighborhood Search Heuristic for the Cumulative Capacitated Vehicle Routing Problem](https://www.cirrelt.ca/DocumentsTravail/CIRRELT-2011-02.pdf)
+* [An Adaptive Large Neighborhood Search Heuristic for the Pickup and Delivery Problem with Time Windows](http://orbit.dtu.dk/fedora/objects/orbit:8676/datastreams/file_3154899/content)
+* [Heuristics for Service Technician Routing and Scheduling Problems](http://othes.univie.ac.at/7906/1/2009-12-18_0300375.pdf)
+* [An Adaptive VNS Algorithm for Vehicle Routing Problems with Intermediate Stops](http://www.logistikplanung.tu-darmstadt.de/media/logplanung/schneider_vrpis_tr_1_2014.pdf)
+* [Heuristic Techniques for Solving the Vehicle Routing Problem with Time Windows ](http://www.ipcsit.com/vol13/5-ICFIT2011-F010.pdf)
+* [A Classification Scheme for Vehicle Routing and Scheduling Problems](http://oai.cwi.nl/oai/asset/6056/6056A.pdf)
+* [Towards a model and algorithm management system for vehicle routing and scheduling problems](http://oai.cwi.nl/oai/asset/77/0077A.pdf)
+* [A Library of Vehicle Routing Problems](http://www.cs.nott.ac.uk/~exo/docs/publications/library.pdf)
+* [A Fast Tabu Search Implementation for Large Asymmetric Traveling Salesman Problems Defined on Sparse Graphs ](http://facultylive.iimcal.ac.in/sites/facultylive.iimcal.ac.in/files/WPS-668.pdf)
+* [Tabu Search Implementation on Traveling Salesman Problem and Its Variations: A Literature Survey](http://www.scirp.org/journal/PaperDownload.aspx?paperID=19930)
+* [A Tabu Search Heuristic for the Generalized Traveling Salesman Problem](http://www.fsa.ulaval.ca/personnel/renaudj/pdf/Recherche/Congres/ASAC2004/GTSP%20ASAC%202004.pdf)
+* [Pickup and Delivery with Time Windows : Algorithms and Test Case Generation](http://www.mysmu.edu/faculty/hclau/ICTAI2001.pdf)
+* [Vehicle Routing in Practice](http://www.sintef.no/upload/IKT/9011/Optimering/Hasle_EWGLA2010.pdf)
+* [Pickup and Delivery Problem with Time Windows: A Survey](http://www.etapa.net.ec/Documentos%20Varios/Cursos/Pick%20up%20and%20delivery%20problem.pdf)
+* [Benchmark Test Cases for VRPTW and PDPTW](http://www.sintef.no/top)
+* [Benchmark Test Cases for VRPTW](http://web.cba.neu.edu/~msolomon/problems.htm)
+* [Using Column Generation for the Pickup and Delivery Problem with Disturbances](https://www.sintef.no/uploadpages/25890/report.pdf)
+* [Models and Algorithms for the Heterogeneous Dial-a-Ride Problem with Driver Related Constraints](https://www.cirrelt.ca/DocumentsTravail/CIRRELT-2010-13.pdf)
+
+
 ## TSP - Traveling Salesman Problem
 
 * [...]
