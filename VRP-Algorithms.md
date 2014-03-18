@@ -25,7 +25,8 @@ Here are a collection of links to papers that I found interesting. There are ton
 * [Models and Algorithms for the Heterogeneous Dial-a-Ride Problem with Driver Related Constraints](https://www.cirrelt.ca/DocumentsTravail/CIRRELT-2010-13.pdf)
 
 TABU search related :
-https://class.coursera.org/optimization-002/lecture/57   @12:48
+https://class.coursera.org/optimization-002/lecture/57 @12:48
+
 https://class.coursera.org/optimization-002/lecture/59
 
 
