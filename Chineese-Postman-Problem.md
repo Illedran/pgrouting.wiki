@@ -7,3 +7,5 @@ The Chinese postman problem is a mathematical problem of Graph theory. It is als
     He needs to go through every street at least once.
 
 If the graph traveled has an Eulerian Circuit, this circuit is the ideal solution.
+
+Best explained: http://www.youtube.com/watch?v=fke5x0rmhpA 
