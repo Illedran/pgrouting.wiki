@@ -9,3 +9,10 @@ pgRouting [Gist](https://gist.github.com/) code examples - list your pgRouting f
 * [pgr_analyzegraph, modifications by cvvergara](https://gist.github.com/cvvergara/6246202) Modified pgr_analizepraph for handling schemas, also pgr_isColumnInTable and pgr_isColumnInTable were modified to handle schemas.
 
 * [TSP based on Dijkstra](http://hardwarefetish.com/513-pgrouting-dijksta-travelling-salesman-problem-tsp-with-openstreetmap). This is an interesting post with example code I found on the web.
+
+## Friends of pgRouting
+
+This section list links to other sites that provide tools that work with pgRouting or provide enhancements to pgRouting that others have developed and are not part of the core product.
+
+* [OSRM-Tools](https://github.com/woodbri/osrm-tools) is a set of tools that allow you to connect pgRouting with the OSMM routing engine. OSRM is a high performance routing engine the focuses on speed over configurability. OSRM-Tools provides tools to migrate data from pgRouting to OSRM and wrapper functions to access an OSRM route server from postgresql.
+
