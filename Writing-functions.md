@@ -16,3 +16,5 @@ This section list links to other sites that provide tools that work with pgRouti
 
 * [OSRM-Tools](https://github.com/woodbri/osrm-tools) is a set of tools that allow you to connect pgRouting with the OSMM routing engine. OSRM is a high performance routing engine the focuses on speed over configurability. OSRM-Tools provides tools to migrate data from pgRouting to OSRM and wrapper functions to access an OSRM route server from postgresql.
 
+* [networkReach](https://github.com/GregersP/networkReach) is a function using the core pgr_drivingDistance() function that will return all edges within a cost distance, along with partial edges where the cost goes beyond a node but not all the way to the next node.
+
