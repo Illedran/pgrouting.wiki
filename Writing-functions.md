@@ -10,6 +10,8 @@ pgRouting [Gist](https://gist.github.com/) code examples - list your pgRouting f
 
 * [TSP based on Dijkstra](http://hardwarefetish.com/513-pgrouting-dijksta-travelling-salesman-problem-tsp-with-openstreetmap). This is an interesting post with example code I found on the web.
 
+* [pgr_graphviz.sql](https://gist.github.com/woodbri/6401471) is a function that will read an edge table and generate output suitable as input to graphviz that can generate graphical plots of you graph.
+
 ## Friends of pgRouting
 
 This section list links to other sites that provide tools that work with pgRouting or provide enhancements to pgRouting that others have developed and are not part of the core product.
