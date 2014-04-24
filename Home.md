@@ -1,5 +1,6 @@
 * [pgRouting Home Page](http://pgrouting.org/)
 * [[pgRouting 2.0 Release Announcement|pgRouting-2.0.0-Announcement]]
+* [pgRouting Workshop - Tutorial](http://workshop.pgrouting.org/)
 
 ## Learning pgRouting
 
@@ -51,7 +52,8 @@
 
 ### GSoC students
 
-* Mukul Priya ([[GSoC 2013|GSoC-2013-Mukul-Priya]])
+* Manikanta Kondeti ([[GSoc-2014|GSoc-2014-Manikanta-Kondeti]])
+* Mukul Priya ([[GSoC 2014|GSoc-2014-Mukul-Priya]], [[GSoC 2013|GSoC-2013-Mukul-Priya]])
 * Razequl Islam ([[GSoC 2012|GSoC-2012-Razequl-Islam]], [[GSoC 2013|GSoC-2013-Razequl-Islam]])
 * Jinfu Leng ([[GSoC 2012|GSoC-2012-Jinfu-Leng]])
 * Jay Mahadeokar ([[GSoC 2011|GSoC-2011-Jay-Mahadeokar]])
