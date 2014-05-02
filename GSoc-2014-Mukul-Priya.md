@@ -8,7 +8,7 @@
 ## GSoC project
 * [Project Proposal](https://google-melange.appspot.com/gsoc/proposal/review/student/google/gsoc2014/mukul_priya/5662278724616192)
 * Repository [branch "gsoc-cvrptw"]()
-* [[Details and how to use Guide .]]
+* [[Details]]
 
 
 ## My Status Reports
