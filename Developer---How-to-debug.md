@@ -1,26 +1,37 @@
 ## Debug Output
 
-For C code you can use look in most all of our wrapper C code and see how to add 11#define DEBUG`` blocks to get access to ``DBG(...):`` macro that will output messages to as postgresql NOTICE messages. I C++ code it is a little trickier. You can get access to the elog function that is used in the C ``DBG()`` function but you have to ``#include <postgres.h>`` and it might cause other issues in the C++ code. So I added a similar block for C++:
+For C code you can use look in most all of our wrapper C code and see how to add ``#define DEBUG`` blocks to get access to ``DBG(...):`` macro that will output messages to as postgresql NOTICE messages. 
+
+If you want to log messages to a log file we have a simple mechanism that works in C or C++ as follows. Assuming you code is in ``src/<feature>/src/{code.c, code.cpp}`` then you can include the follow in your source file:
 
 ```
-#undef DEBUG
-//#define DEBUG
+#define PGR_LOGGERR_ON
+#undef PGR_LOGGER_ON  // turn off logging for production
 
-#ifdef DEBUG
-#include <stdio.h>
-static FILE *dbg;
-#define DBG(format, arg...) \
-    dbg = fopen("/tmp/sew-debug", "a"); \
-    fprintf(dbg, format,  ## arg); \
-    fclose(dbg);
-#else
-#define DBG(format, arg...) do { ; } while (0)
-#endif
+// override the default log file "/tmp/pgr_logger.log"
+#define PGR_LOGGER_FILE "mylogger.log"
+
+#undef PGR_LOGGER_LOC  // dont log filename and line number
+#define PGR_LOGGER_LOC  // log filename and line number with log message
+
+// include the logger macros and configure based on defines above
+// this is assuming your code is in the tree like: src/<feature>/src/{code.c,code.cpp}
+#include "../../common/src/pgr_logger.h"
+
+// log a message to the log file
+// PGR_LOGF(format, args);
+PGR_LOGF("%s at %d\n", "this is a message", time());
+
+// PGR_LOG(str)
+PGR_LOG("just print a string to the log");
 ```
 
-You can add this in each C++ function you want to debug. To activate it uncomment the ``#define DEBUG`` in both the C and C++ code. Then add more ``DBG('I got here message\n")``. 
-
-In the C++ code these messages get written to a file ``'/tmp/sew-debug'`` and you can do a ``tail -f`` on that in another window to see your progress.
+This will log something like:
+```
+myfile.cpp:123: this is a message at 1399216875
+myfile.cpp:124: just print a string to the log
+```
+This should work in c or C++ and you can do a ``tail -f`` on the log file in another window (on Linux) to see your progress.
 
 ## Rebuild PostgreSQL
 
