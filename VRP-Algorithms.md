@@ -31,6 +31,7 @@ Here are a collection of links to papers that I found interesting. There are ton
 * [Using Column Generation for the Pickup and Delivery Problem with Disturbances](https://www.sintef.no/uploadpages/25890/report.pdf)
 * [Models and Algorithms for the Heterogeneous Dial-a-Ride Problem with Driver Related Constraints](https://www.cirrelt.ca/DocumentsTravail/CIRRELT-2010-13.pdf)
 * [A Tabu Search Heuristic for the Vehicle Routing Problem](http://www.researchgate.net/publication/227446596_A_Tabu_Search_Heuristic_for_the_Vehicle_Routing_Problem/file/6a85e52e66756ebe17.pdf)
+* [A Survey on the Vehicle Routing Problem and Its Variants](http://www.scirp.org/journal/PaperDownload.aspx?PaperID=19355)
 
 ### TABU search related :
 https://class.coursera.org/optimization-002/lecture/57 @12:48
