@@ -40,6 +40,7 @@ Here are a collection of links to papers that I found interesting. There are ton
 * [Survey and Overview of VRP](http://disi.unal.edu.co/~gjhernandezp/TOS/ROUTING/VRP1.pdf)
 * [Class Note/Lecture on VRP](http://www.discovery.dist.unige.it/didattica/LS/VRP.pdf)
 * [Rich Vehicle Routing Problems and Applications, Min Wen, PhD Thesis](http://orbit.dtu.dk/fedora/objects/orbit:83400/datastreams/file_5280227/content)
+* [A Two-Stage Hybrid Local Search for the Vehicle Routing Problem with Time Windows](http://cs.brown.edu/research/pubs/pdfs/2004/Bent-2004-TSH.pdf)
 
 ### TABU search related :
 https://class.coursera.org/optimization-002/lecture/57 @12:48
