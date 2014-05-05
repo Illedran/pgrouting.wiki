@@ -35,6 +35,7 @@ Here are a collection of links to papers that I found interesting. There are ton
 * [A general heuristic for vehicle routing problems](http://www.diku.dk/users/sropke/Papers/GeneralVRP_TechRep.pdf)
 * [Survey and Overview of VRP](http://disi.unal.edu.co/~gjhernandezp/TOS/ROUTING/VRP1.pdf)
 * [Class Note/Lecture on VRP](http://www.discovery.dist.unige.it/didattica/LS/VRP.pdf)
+* [Rich Vehicle Routing Problems and Applications, Min Wen, PhD Thesis](http://orbit.dtu.dk/fedora/objects/orbit:83400/datastreams/file_5280227/content)
 
 ### TABU search related :
 https://class.coursera.org/optimization-002/lecture/57 @12:48
