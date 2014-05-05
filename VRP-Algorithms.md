@@ -4,6 +4,9 @@ List of VRP algorithms with basic information, links, etc. All of these problems
 
 * http://neo.lcc.uma.es/vrp/ Good description of various VRP problems and how to solve them. Also has some benchmark data for testing.
 
+### Test Cases
+
+* http://dev.heuristiclab.com/trac/hl/core/wiki/Vehicle%20Routing%20Problem
 
 ### Papers
 
