@@ -33,6 +33,8 @@ Here are a collection of links to papers that I found interesting. There are ton
 * [A Tabu Search Heuristic for the Vehicle Routing Problem](http://www.researchgate.net/publication/227446596_A_Tabu_Search_Heuristic_for_the_Vehicle_Routing_Problem/file/6a85e52e66756ebe17.pdf)
 * [A Survey on the Vehicle Routing Problem and Its Variants](http://www.scirp.org/journal/PaperDownload.aspx?PaperID=19355)
 * [A general heuristic for vehicle routing problems](http://www.diku.dk/users/sropke/Papers/GeneralVRP_TechRep.pdf)
+* [Survey and Overview of VRP](http://disi.unal.edu.co/~gjhernandezp/TOS/ROUTING/VRP1.pdf)
+* [Class Note/Lecture on VRP](http://www.discovery.dist.unige.it/didattica/LS/VRP.pdf)
 
 ### TABU search related :
 https://class.coursera.org/optimization-002/lecture/57 @12:48
