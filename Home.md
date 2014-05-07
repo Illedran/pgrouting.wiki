@@ -52,7 +52,7 @@
 
 ### GSoC students
 
-* Manikanta Kondeti ([[GSoc-2014|GSoc-2014-Manikanta-Kondeti]])
+* Manikanta Kondeti ([[GSoC-2014|GSoC-2014-Manikanta-Kondeti]])
 * Mukul Priya ([[GSoC 2014|GSoc-2014-Mukul-Priya]], [[GSoC 2013|GSoC-2013-Mukul-Priya]])
 * Razequl Islam ([[GSoC 2012|GSoC-2012-Razequl-Islam]], [[GSoC 2013|GSoC-2013-Razequl-Islam]])
 * Jinfu Leng ([[GSoC 2012|GSoC-2012-Jinfu-Leng]])
