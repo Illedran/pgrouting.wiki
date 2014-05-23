@@ -18,5 +18,5 @@
 * By next week my main goal is to clearly understand all of these & choose the appropriate optimization for solving VRP-Pickup and Delivery Problem and also to set some basic goals for my project. 
 
 ## Did I meet with any stumbling blocks?
-* I had some doubts regarding git and compilation. My mentors helped me to solve those.   
+* I had some doubts regarding git errors and compiling pgRouting. My mentors helped me to solve those.   
 * At the moment I’m not blocked.
