@@ -15,7 +15,7 @@
 
 ## What will I be working on next week? 
 *   I will spend a week more on these algorithms and discuss with my mentors and start designing as per plan in the report.
-* By next week my main goal is to clearly understand all of these & choose the appropriate optimization for solving VRP-Pickup and Delivery Problem.
+* By next week my main goal is to clearly understand all of these & choose the appropriate optimization for solving VRP-Pickup and Delivery Problem and also to set some basic goals for my project. 
 
 ## Did I meet with any stumbling blocks?
 * I had some doubts regarding git and compilation. My mentors helped me to solve those.   
