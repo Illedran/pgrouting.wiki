@@ -11,7 +11,7 @@
        1. Genetic Algorithm 
        2. Simulated Annealing 
 * Reading the paper provided by Steve sir. 
-`http://users.cs.cf.ac.uk/C.L.Mumford/Research%20Topics/PDPTW/papers/M_Hosny.pdf`
+[Paper on PDPTW](http://users.cs.cf.ac.uk/C.L.Mumford/Research%20Topics/PDPTW/papers/M_Hosny.pdf)
 
 ## What will I be working on next week? 
 *   I will spend a week more on these algorithms and discuss with my mentors and start designing as per plan in the report.
