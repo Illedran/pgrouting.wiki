@@ -14,7 +14,7 @@
 `http://users.cs.cf.ac.uk/C.L.Mumford/Research%20Topics/PDPTW/papers/M_Hosny.pdf`
 
 ## What will I be working on next week? 
-*   I will spend a week more on these algorithms and discuss with my mentors and start coding on the algorithm.
+*   I will spend a week more on these algorithms and discuss with my mentors and start designing as per plan in the report.
 * By next week my main goal is to clearly understand all of these & choose the appropriate optimization for solving VRP-Pickup and Delivery Problem.
 
 ## Did I meet with any stumbling blocks?
