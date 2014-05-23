@@ -4,7 +4,7 @@
   *   To Study the problem carefully. 
   *   Understanding the pgRouting architecture. 
 
-## What did i do this week ?
+## What did i do this week?
 
 * Reading a lot more on different optimization techniques.
 * Initially I started with TABU search and want to get more clarity. So I decided to understand these algorithms as well.
@@ -12,3 +12,7 @@
        2. Simulated Annealing 
 * Reading the paper provided by Steve sir. 
 `http://users.cs.cf.ac.uk/C.L.Mumford/Research%20Topics/PDPTW/papers/M_Hosny.pdf`
+
+## What will I be working on next week? 
+*   I will spend a week more on these algorithms and discuss with my mentors and start coding on the algorithm.
+* By next week my main goal is to clearly understand all of these & choose the appropriate optimization for solving VRP-Pickup and Delivery Problem.
