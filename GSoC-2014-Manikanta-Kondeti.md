@@ -15,3 +15,4 @@
 ### Status Reports:
 ***  
  * [Report-1 23-05-2014](https://github.com/pgRouting/pgrouting/wiki/GSoC-2014-Manikanta-Kondeti-R1)
+ * [Report-1 30-05-2014](https://github.com/pgRouting/pgrouting/wiki/GSoC-2014-Manikanta-Kondeti-R2)
