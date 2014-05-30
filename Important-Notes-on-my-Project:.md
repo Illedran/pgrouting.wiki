@@ -1,1 +1,2 @@
-## Basic plan to proceed :
+## Basic plan to proceed :+1: 
+    Will update it ASAP ! :)
