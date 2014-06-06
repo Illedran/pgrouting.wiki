@@ -15,6 +15,7 @@ List of VRP algorithms with basic information, links, etc. All of these problems
 
 Here are a collection of links to papers that I found interesting. There are tons of papers on the web just google for the terms you are interested in:
 
+* [Pickup and Delivery with Time Windows : Algorithms and Test Case Generation](http://www.mysmu.edu/faculty/hclau/ICTAI2001.pdf)
 * [Overview of VRP Types and Algorithms](http://logvrp.com/staticcontent/html/NetAkil.Logistics.Vrp/en/VRPTypesAndAlgorithms.html)
 * [Heuristic algorithms for the vehicle routing problem with simultaneous pick-up and delivery](http://www.crema.unimi.it/Biblioteca/Note_pdf/62.pdf)
 * [Large neighborhood search](http://www.diku.dk/~sropke/Papers/lns.pdf)
