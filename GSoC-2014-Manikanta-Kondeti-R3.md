@@ -13,7 +13,7 @@
 * Discussing with my mentors about heuristics and also regarding test data. 
 
 ## What will I be working on next week? 
-* So initial plan is set i.e.. To get initial solution we need to apply some heuristic. Next step will be to  discuss with my mentors and decide what optimization technique I need to use.
+* By now initial plan is set i.e.. we need to apply some heuristic to get a basic feasible solution. Next step is to discuss with my mentors and see what optimization technique is appropriate and easy to implement. 
 * Design the data structures and collect all the test data into separate folder.
 
 ## Did I meet with any stumbling blocks?  
