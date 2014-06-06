@@ -10,7 +10,7 @@
            [Resource-2](http://youtu.be/A1wsIFDKqBk?t=44m53s)
 * After reading these resources got to know some more heuristics. Read Clarke and Wright algorithm and Implemented it. Tested it with some data and it worked fine. Ofcourse there are some bugs in it. Will try to solve it.  
             [Source code - Clarke and Wright Algorithm ](https://github.com/pgRouting/pgrouting/tree/gsoc-vrppdtw/src/vrppdtw/src)
-* Discussing with my mentors regarding plan and about test data. 
+* Discussing with my mentors about heuristics and also regarding test data. 
 
 ## What will I be working on next week? 
 * So initial plan is set i.e.. To get initial solution we need to apply some heuristic. Next step will be to  discuss with my mentors and decide what optimization technique I need to use.
