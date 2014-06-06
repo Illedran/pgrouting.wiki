@@ -1,7 +1,7 @@
 ## My initial plan: 
 
-  *  To understand the different optimization techniques.
-  *  Understand Simulated Annealing code.
+* I will spend few more days on understanding simulated annealing code.
+* After that will start designing data structures and proceed according to the plan mentioned in proposal.
 
 ## What did i do this week?
 
