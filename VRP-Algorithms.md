@@ -9,6 +9,7 @@ List of VRP algorithms with basic information, links, etc. All of these problems
 ### Test Cases
 
 * http://dev.heuristiclab.com/trac/hl/core/wiki/Vehicle%20Routing%20Problem
+* http://www.sintef.no/Projectweb/TOP/PDPTW/Li--Lim-benchmark/  (VRPDPTW cases)
 
 ### Papers
 
