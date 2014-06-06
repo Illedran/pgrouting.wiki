@@ -5,15 +5,16 @@
 
 ## What did i do this week?
 
-* Completed reading the paper provided by Steve sir. 
-[Paper on PDPTW](http://users.cs.cf.ac.uk/C.L.Mumford/Research%20Topics/PDPTW/papers/M_Hosny.pdf)
-* Reading more about local search methods(Hill Climbing, Simulated Annealing, Genetic Algorithm).
-* Started understanding Simulated Annealing code and put it in Github.
-* Refined project plan and will update it on my page (Notes link).  
+* Collected a few more resources which are useful for VRP & read them all. Watched some videos related to VRP. 
+           [Resource-1](http://neo.lcc.uma.es/vrp/solution-methods/metaheuristics/tabu-search/)
+           [Resource-2](http://youtu.be/A1wsIFDKqBk?t=44m53s)
+* After reading these resources got to know some more heuristics. Read Clarke and Wright algorithm and Implemented it. Tested it with some data and it worked fine. Ofcourse there are some bugs in it. Will try to solve it.  
+            [Source code - Clarke and Wright Algorithm ](https://github.com/pgRouting/pgrouting/tree/gsoc-vrppdtw/src/vrppdtw/src)
+* Discussing with my mentors regarding plan and about test data. 
 
 ## What will I be working on next week? 
-* I will spend few more days on understanding simulated annealing code.
-* After that will start designing data structures and proceed according to the plan mentioned in proposal.
+* So initial plan is set i.e.. To get initial solution we need to apply some heuristic. Next step will be to  discuss with my mentors and decide what optimization technique I need to use.
+* Design the data structures and collect all the test data into separate folder.
 
 ## Did I meet with any stumbling blocks?  
 * At the moment I’m not blocked.
