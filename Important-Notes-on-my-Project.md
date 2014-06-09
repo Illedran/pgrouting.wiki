@@ -1,6 +1,7 @@
-### Basic plan to proceed :
-       Generate Initial Solution 
-       Optimize it using local search, Meta heuristics
+### Basic plan to proceed 
+
+Generate Initial Solution 
+Optimize it using local search, Meta heuristics
 
 
 ### TestCases Collected till now:
