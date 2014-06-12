@@ -1,7 +1,7 @@
 ### Basic plan to proceed 
 
 * Generate Initial Solution
-  Reference: [Construction of initial solution ](http://ac.els-cdn.com/S131915781100036X/1-s2.0-S131915781100036X-main.pdf?_tid=9a95386c-f1fe-11e3-8190-00000aacb362&acdnat=1402556336_43b84418f0fbc635f68955067f5fe642) 
+        * Reference: [Construction of initial solution ](http://ac.els-cdn.com/S131915781100036X/1-s2.0-S131915781100036X-main.pdf?_tid=9a95386c-f1fe-11e3-8190-00000aacb362&acdnat=1402556336_43b84418f0fbc635f68955067f5fe642) 
 * Based on two algorithms:
   * Sequential Construction
   * Hill Climbing Method. (Also called as Neighborhood Move)
