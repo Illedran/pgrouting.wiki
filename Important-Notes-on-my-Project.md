@@ -10,7 +10,11 @@
 ### Conclusions:
 The experimental results on a large number of benchmark instances indicate that the sequential construction heuristic (SEQ) seems to be the most favourable solution construction method, which can be by easily embedded in a heuristic or a meta-heuristic technique to reach final good quality solutions. With just a few simple lines of code, and without a pre-determined number of vehicles or a solution evaluation mechanism, this algorithm produced good quality results, that are sometimes even better than the results obtained by the most sophisticated parallel algorithm tested in our research (the PBQ algorithm) 
 
-
+### Practical Applications of VRP-PDP:
+    * Transportation of raw materials from suppliers to factories. 
+    * Internet-based pickup from sellers and delivery to buyers
+    * Pickup and delivery of charitable donations from homes to different organizations
+    * Transport of medical samples from medical offices to laboratories
 
 ### TestCases Collected till now:
 1.  [Click here to download](http://www.sintef.no/project/TOP/VRPTW/Solomon/Solomon%20100.zip)
