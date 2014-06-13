@@ -197,6 +197,7 @@ BRSC(R1P, R2P) = PSC(R1, R2) + P/(N1/2) - P/((N2+2)/2)
 
 ## Neighborhood moves
 
+_"Solving the pickup and delivery problem with time windows using reactive tabu search"_ by Nanry and Barnes, 1999 has a good detailed description of how to implement SPI, SBR and WRI algorithms mentioned below.
 
 ### SPI - Single Pair Insertion
 
