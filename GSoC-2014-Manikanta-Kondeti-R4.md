@@ -1,13 +1,13 @@
 ## My initial plan: 
 
-* By now initial plan is set i.e.. we need to apply some heuristic to get a basic feasible solution. Next step is to discuss with my mentors and see what optimization technique is appropriate and easy to implement. 
+* To decide which algorithm to implement and start coding. Had some discussions with my mentors, which helped me a lot.   
 * Design the data structures and collect all the test data into separate folder.
 
 
 ## What did i do this week?
 
 * As per the plan I decided to start coding the solution. i.e.. to get the initial feasible solution. 
-* Read the paper and My mentors helped a lot in understanding each step clearly. 
+* Read the paper and My mentors helped me a lot in understanding each step clearly. 
 
 ## What will I be working on next week? 
 * I will try to complete the basic solution in a few days.
