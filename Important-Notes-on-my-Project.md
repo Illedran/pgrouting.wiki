@@ -21,6 +21,3 @@ The experimental results on a large number of benchmark instances indicate that 
 * Internet-based pickup from sellers and delivery to buyers
 * Pickup and delivery of charitable donations from homes to different organizations
 * Transport of medical samples from medical offices to laboratories
-
-### TestCases Collected till now:
-1.  [Click here to download](http://www.sintef.no/project/TOP/VRPTW/Solomon/Solomon%20100.zip)
