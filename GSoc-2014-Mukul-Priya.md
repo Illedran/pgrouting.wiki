@@ -20,4 +20,5 @@ OSGeo Wiki notes: http://wiki.osgeo.org/wiki/Google_Summer_of_Code_2014_Ideas#Wh
 * [[Report 3, 06-06-2014|GSoC-2014-Mukul-Priya-R3]]
 * [[Report 4, 13-06-2014|GSoC-2014-Mukul-Priya-R4]]
 * [[Report 5, 20-06-2014|GSoC-2014-Mukul-Priya-R5]]
+* [[Report 6, 27-06-2014|GSoC-2014-Mukul-Priya-R6]]
 
