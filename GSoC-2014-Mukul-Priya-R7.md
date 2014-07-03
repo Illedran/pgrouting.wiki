@@ -4,7 +4,7 @@
 
 * **week 8 :** Implement the 2-opt* (exchange/removal-insertion of orders between two routes ) , observe the initial results and see how it can be further improved . I have already implemented most of the portion of this method .
 
-* **week 9-10 : **More improvement(after modification )if possible and Integrate it with the code and test it for CVRPTW (build test suites if required).
+* **week 9-10 :** More improvement(after modification )if possible and Integrate it with the code and test it for CVRPTW (build test suites if required).
 
 * ** week 11-12 :** Tweak the optimizer for CVRP (without time windows)
 
