@@ -9,3 +9,5 @@
 * **week 11-12:** Tweak the optimizer for CVRP (without time windows)
 
 * **week 13-14:** Documentation and integration with pgRouting .
+
+* Regarding community discussions , as discussed with my mentors all the technical discussion involving the project will now be done on the developers mailing list.This will be helpful in eventually informing the community about the problems that i may face and in case of that they will also be able to give some suggestions.
