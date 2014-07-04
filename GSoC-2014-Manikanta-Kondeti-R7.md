@@ -1,5 +1,5 @@
 ## My initial plan: 
-* Need few more days to read about TABU and code it.
+*To read about TABU and start coding it.
 
 ## What did i do this week?
 * I was trying to resolve the bugs. 
