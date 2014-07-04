@@ -1,6 +1,6 @@
-### Plan For Second Half 
 
-# Week-7 && Week-8 
+
+## Week-7 && Week-8 
  *  I will try to implement TABU optimization on the initial solution. It is heart of my project(Very Important)
 
 ## Week-9 && Week-10  
