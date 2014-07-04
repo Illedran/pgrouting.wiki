@@ -20,3 +20,4 @@
  * [Report-4 13-06-2014](https://github.com/pgRouting/pgrouting/wiki/GSoC-2014-Manikanta-Kondeti-R4)
  * [Report-5 21-06-2014](https://github.com/pgRouting/pgrouting/wiki/GSoC-2014-Manikanta-Kondeti-R5)
  * [Report-6 27-06-2014](https://github.com/pgRouting/pgrouting/wiki/GSoC-2014-Manikanta-Kondeti-R6)
+ * [Report-7 03-07-2014](https://github.com/pgRouting/pgrouting/wiki/GSoC-2014-Manikanta-Kondeti-R7)
