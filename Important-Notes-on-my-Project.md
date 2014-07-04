@@ -17,12 +17,15 @@
    * You can find the code here [Code for initial solution](https://github.com/pgRouting/pgrouting/blob/gsoc-vrppdtw/src/vrppdtw/src/pdp.cpp)
    * The header file contains all the data structures required to solve the problem. 
 
-
 ### Work to be done :
    * To complete the second part i.e.. TABU search
    * Integrate into pgRouting.
 
-
+### What I learnt :
+   * Read different heuristics which are important for NP-hard problems.
+   * I was trying to implement everything in Object Oriented Programming. This is the first time I'm coding in oop, I'm learning many things regarding that. Any suggestions are welcome. 
+   * Trying to solve some errors using GDB. Steve helped me a lot in understanding it. 
+ 
 
 ### Conclusions:
 The experimental results on a large number of benchmark instances indicate that the sequential construction heuristic (SEQ) seems to be the most favourable solution construction method, which can be by easily embedded in a heuristic or a meta-heuristic technique to reach final good quality solutions. With just a few simple lines of code, and without a pre-determined number of vehicles or a solution evaluation mechanism, this algorithm produced good quality results, that are sometimes even better than the results obtained by the most sophisticated parallel algorithm tested in our research (the PBQ algorithm) 
