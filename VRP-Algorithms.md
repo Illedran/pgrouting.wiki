@@ -11,10 +11,20 @@ List of VRP algorithms with basic information, links, etc. All of these problems
 * http://dev.heuristiclab.com/trac/hl/core/wiki/Vehicle%20Routing%20Problem
 * http://www.sintef.no/Projectweb/TOP/PDPTW/Li--Lim-benchmark/  (VRPDPTW cases)
 
+### TABU Search
+
+One of the key optimiation algorithms used for solving VRP problems is based on the Tabu Search Algorithm. This was developed by Fred Glover and here are some critical papers that you will find referenced in most all VRP papers that use Tabu Search:
+
+* [Tabu Search - Part I](http://leeds-faculty.colorado.edu/glover/TS%20-%20Part%20I-ORSA-aw.pdf)
+* [Tabu Search - Part II](http://leeds-faculty.colorado.edu/glover/TS%20-%20Part%20II-ORSA-aw.pdf)
+* [Tabu Search: A Tutorial](http://www.cse.unt.edu/~garlick/teaching/4310/assign/TS%20-%20Tutorial.pdf)
+* [Fred Glover's Home Page ](http://leeds-faculty.colorado.edu/glover/)
+
 ### Papers
 
 Here are a collection of links to papers that I found interesting. There are tons of papers on the web just google for the terms you are interested in:
 
+* [Three Strategies Tabu Search for Vehicle Routing Problem with Time Windows](http://www.hrpub.org/download/20140105/CSIT8-13501666.pdf)
 * [Pickup and Delivery with Time Windows : Algorithms and Test Case Generation](http://www.mysmu.edu/faculty/hclau/ICTAI2001.pdf)
 * [Overview of VRP Types and Algorithms](http://logvrp.com/staticcontent/html/NetAkil.Logistics.Vrp/en/VRPTypesAndAlgorithms.html)
 * [Heuristic algorithms for the vehicle routing problem with simultaneous pick-up and delivery](http://www.crema.unimi.it/Biblioteca/Note_pdf/62.pdf)
