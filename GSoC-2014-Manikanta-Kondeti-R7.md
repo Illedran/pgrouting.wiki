@@ -1,15 +1,13 @@
 ## My initial plan: 
- *  To implement a TABU optimization on the initial solution. This will be the important task in my project. Will spend a few more days on reading the resources and discuss with my mentors & will start coding. 
+* Need few more days to read about TABU and code it.
 
 ## What did i do this week?
- * This week I did'nt concentrate on coding. I started with few resources and read them. 
- * Due to some unfortunate situations I was busy with some other work.
- * I will try to recover this tasks in the next week schedule. 
+* I was trying to resolve the bugs. 
+* I also read the paper (Reactive TABU search). I will discuss with my mentors and start coding. 
 
 ## What will I be working on next week? 
-* Need few more days to read about TABU and code it.
-* From now you can follow everything up to date. I started to write a wiki for live updates.
-    * [Live Updates ](https://github.com/pgRouting/pgrouting/wiki/Important-Notes-on-my-Project) 
+* I will be working on TABU and have to discuss with my mentors, optimization will be heart of my project. I will try my best to get it done.
 
 ## Did I meet with any stumbling blocks?  
-* At the moment I’m not blocked.
+* There are few bugs on the initial solution. I got struck there and I'm trying hard to resolve them. You can find that code in tester folder in brach gsoc-vrppdtw. Below is the link.
+ 
