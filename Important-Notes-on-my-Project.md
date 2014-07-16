@@ -26,6 +26,12 @@
    * To complete the second part i.e.. TABU search
    * Integrate into pgRouting.
 
+
+### Second Part Summary: 
+   * Need to store the solutions(Writing a solution class)
+   * Need to keep track of moves(SPI, SBR, WRI)
+   * TABU is like a memoization technique in Dynamic Programming which helps to keep track of best solutions so far.
+
 ### What I learnt :
    * Read different heuristics which are important for NP-hard problems.
    * I was trying to implement everything in Object Oriented Programming. This is the first time I'm coding in oop, I'm learning many things regarding that. Any suggestions are welcome. 
