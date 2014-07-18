@@ -3,7 +3,7 @@
 
 ## What did i do this week?
 *  Rewriting the data structures. Need to think more on object oriented. So I started reading a bit about OOP concepts. 
-* Getting a clear picture on Neighborhoods and the algorithm over there.
+* Getting a clear picture on Neighborhoods and the Reactive-TABU part. 
 * Got struck with the logic, and how to store the moves. I'm working on it. Will update it by next week. 
 
 ## What will I be working on next week? 
