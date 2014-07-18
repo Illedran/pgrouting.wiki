@@ -1,5 +1,5 @@
 ## My initial plan: 
-* To start TABU and do some optimization the solution.
+* To start writing TABU and optimizing  the solution.
 
 ## What did i do this week?
 *  Rewriting the data structures. Need to think more on object oriented. So I started reading a bit about OOP concepts. 
