@@ -3,6 +3,9 @@ List of VRP algorithms with basic information, links, etc. All of these problems
 ### Links
 
 * http://wiki4city.ieis.tue.nl/index.php?title=VRP An excellect overview.
+* http://wiki4city.ieis.tue.nl/index.php?title=VRPTW
+http://wiki4city.ieis.tue.nl/index.php?title=VRPPD
+http://wiki4city.ieis.tue.nl/index.php?title=VRPSPD
 * http://neo.lcc.uma.es/vrp/ Good description of various VRP problems and how to solve them. Also has some benchmark data for testing.
 * http://www.verolog.eu/ VeRoLog is the Working Group on Vehicle Routing and Logistics Optimization within EURO, the Association of the European Operational Research Societies.
 * https://code.google.com/p/or-tools/ Operations Research Tools developed at Google
