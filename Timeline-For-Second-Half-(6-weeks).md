@@ -12,6 +12,3 @@
 
 
 
-**My Progress is bit slow in last two weeks due to some unfortunate situations. Thanks for both mentors and Anne for understanding my situation and supporting me. I will try my best to cover up what I missed last few weeks.**
- 
-
