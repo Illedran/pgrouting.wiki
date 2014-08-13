@@ -10,7 +10,7 @@
 ***
   * Project Overview:: [Abstract](https://github.com/pgRouting/pgrouting/wiki/VRP%20Pickup%20Delivery%20Problem)
   * Repository:  [branch: gsoc-vrppdtw](https://github.com/pgRouting/pgrouting/tree/gsoc-vrppdtw/src/vrppdtw)
-  * Notes :: [Important Points](https://github.com/pgRouting/pgrouting/wiki/Important-Notes-on-my-Project)
+  * 3 months of awesome summer :: Overview of my work](https://github.com/pgRouting/pgrouting/wiki/Important-Notes-on-my-Project)
   * Plan for Next few weeks :: [Reviewed Timeline](https://github.com/pgRouting/pgrouting/wiki/Timeline-For-Second-Half-(6-weeks))
 
 ### Status Reports:
