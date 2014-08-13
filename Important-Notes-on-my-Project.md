@@ -21,21 +21,18 @@
    * Completed the first part of the problem i.e.., Getting the initial solution.
    * You can find the code here [Code for initial solution](https://github.com/pgRouting/pgrouting/blob/gsoc-vrppdtw/src/vrppdtw/src/pdp.cpp)
    * The header file contains all the data structures required to solve the problem. 
-
-### Work to be done :
    * To complete the second part i.e.. TABU search
    * Integrate into pgRouting.
+       (Partial Optimization is done)
 
-
-### Second Part Summary: 
-   * Need to store the solutions(Writing a solution class)
-   * Need to keep track of moves(SPI, SBR, WRI)
-   * TABU is like a memoization technique in Dynamic Programming which helps to keep track of best solutions so far.
+### Work done to be done : 
+   * Try to implement a few more and get better optimized results
 
 ### What I learnt :
    * Read different heuristics which are important for NP-hard problems.
    * I was trying to implement everything in Object Oriented Programming. This is the first time I'm coding in oop, I'm learning many things regarding that. Any suggestions are welcome. 
    * Trying to solve some errors using GDB. Steve helped me a lot in understanding it. 
+   * Integrating into pgRouting is not that much easy thing to do, need to understand the backend pgsql magic and debug a lot ;) 
  
 
 ### Conclusions:
