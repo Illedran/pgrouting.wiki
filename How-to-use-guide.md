@@ -1,7 +1,7 @@
 # Single Depot Vehicle Routing Problem with Time Windows
 
 
-## Everything remains same as in VRP developed by Razequl last year , except the procedure name which is cvrpOneDepot() for this version of VRP ,this user guide was developed by Razequl ,since all the process is same i did not find the need to develop a new one.
+Everything remains same as in VRP developed by Razequl last year , except the procedure name which is cvrpOneDepot() for this version of VRP ,this user guide was developed by Razequl ,since all the process is same i did not find the need to develop a new one.
 
 ## Overview
 
