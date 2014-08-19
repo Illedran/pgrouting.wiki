@@ -8,7 +8,7 @@
 ## GSoC project
 * [Project Proposal](http://www.google-melange.com/gsoc/proposal/public/google/gsoc2014/mukul_priya/5662278724616192)
 * Repository [branch "gsoc-cvrptw"](https://github.com/mukulpriya/pgrouting/tree/gsoc-cvrptw/src/cvrptw)
-* [[Details]]
+* [[How to use guide]]
 * [[Revised Goals And TimeLine]]
 
 
