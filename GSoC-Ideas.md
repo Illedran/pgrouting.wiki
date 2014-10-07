@@ -21,9 +21,9 @@ To give you an idea about possible pgRouting GSoC topics:
   * Consider better integration or collaboration with OSRM
 * Other ideas? We are always interested in other ideas that potential students want to present. So please don't be shy, contact the pgrouting-dev mailing list and introduce yourself and your idea.
 
-### pgRouting's GSoC Mentors for 2014
+### pgRouting's GSoC Mentors
 
-* Stephen Woodbridge: https://github.com/woodbri Mentor/co-mentored in 2009, 2010, 2011, 2012, 2013
+* Stephen Woodbridge: https://github.com/woodbri Mentor/co-mentored in 2009, 2010, 2011, 2012, 2013, 2014
 * Daniel Kastl: https://github.com/dkastl
 * (more if needed)
 
