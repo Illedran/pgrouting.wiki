@@ -1,0 +1,1 @@
+An alternative approach for optimal journey planner: http://research.microsoft.com/apps/pubs/default.aspx?id=156567
