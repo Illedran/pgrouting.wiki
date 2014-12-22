@@ -35,6 +35,7 @@
     * [[TDSP Tutorial and Example|TDSP-Tutorial-and-Example]]
 * [[Two Queue Algorithm|Two-Queue-Algorithm]]
 * [[VRP Algorithms|VRP-Algorithms]]
+* [[Round-Based Public Transit Routing]]
 
 ## Friends of pgRouting
 
