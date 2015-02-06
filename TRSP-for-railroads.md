@@ -58,8 +58,8 @@ INSERT INTO restrictions (to_cost,to_edge,from_edge) VALUES
 ```
 * Restrictions apply for the pointed angles at `Node 2` and `Node 3`.
 * Turn restrictions apply in both directions: 
-** `Edge 2 <-> Edge 7`
-** `Edge 2 <-> Edge 7`
+  * `Edge 2 <-> Edge 7`
+  * `Edge 2 <-> Edge 7`
 * The cost for restrictions is set to `100`, so the algorithm will avoid these turns if there is any other route possible.
 
 ## Sample Queries
