@@ -46,6 +46,7 @@ INSERT INTO network (x1,y1,x2,y2) VALUES
 
 UPDATE network SET the_geom = ST_makeline(ST_point(x1,y1),ST_point(x2,y2));
 UPDATE network SET cost = ST_length(the_geom), reverse_cost = ST_length(the_geom);
+SELECT pgr_createTopology('network',0.001);
 ```
 * Trains can move in both directions, so `cost` is the same as `reverse_cost`.
 * The `cost` of the links is their length.
