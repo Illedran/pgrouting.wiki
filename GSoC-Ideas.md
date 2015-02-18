@@ -3,6 +3,7 @@
 To give you an idea about possible pgRouting GSoC topics:
 
 * New osm2pgrouting import tool for OpenStreetMap data
+* Create a pgrouting2osm export tool so data can be moved to OSRM engine
 * Multi-modal path planning (see https://github.com/Ifsttar/Tempus)
 * Implement generic driving directions add-on to pgRouting
 * VRP Algorithms
