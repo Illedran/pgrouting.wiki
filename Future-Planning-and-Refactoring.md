@@ -31,7 +31,7 @@ Then to continue using the Vicky's areas of needed improvement:
    1. C code
    2. C++ code
    3. plpsql code
-3. Int vs BigInt usage within commands
+3. [[Int vs BigInt]] usage within commands
 4. Boost and exposing more functionality
 
 
