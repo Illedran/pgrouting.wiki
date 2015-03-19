@@ -21,7 +21,7 @@ The KEY to the above releases is that:
 
 * x.x.x release is just a placeholder for ideas that are nor scheduled for a release.
 
-Then to continue using the Vicky's areas of needed improvement:
+Then to continue using the Vicky's areas of *needed improvement*:
 
 1. Directed and has_reversecost flags in Dijkstra and other functions
    1. error checking and reporting
