@@ -43,5 +43,5 @@ Each of these items have aspects that can be done in the above pgRouting release
 
 * Removing the directed and has_reverse cost flags this is a 3.x.x if we wanted to remove the old commands, but if we left the old commands there and just added new versions then this could be done in 2.x.x.
 
-**NOTE**: yes we can add multiple versions of commands, BUT I'm a strong believer in keeping the the release as minimal as possible and insuring that those commands are well tested. That means removing unneeded redundancy. We worked hard to do this in 2.0 and I don't want to see that undone.
+**NOTE**: yes we can add multiple versions of commands, BUT I'm a strong believer in keeping the release as minimal as possible and insuring that those commands are well tested. That means removing unneeded redundancy. We worked hard to do this in 2.0 and I don't want to see that undone.
 
