@@ -6,10 +6,10 @@ We need to try and organize stuff in one place it can be a google doc or wiki pa
 
 So to move this discussion forward, I'm thinking we need a framework for organizing the ideas. I would like to do this based on product releases like:
 
-pgRouting 2.0.x - bug fixes against current release
-pgRouting 2.x.x - features that do not break compatibility with 2.0
-pgRouting 3.x.x - major changes that might break compatibility
-pgRouting x.x.x - ideas for the future that may/may not get done
+- pgRouting 2.0.x - bug fixes against current release
+- pgRouting 2.x.x - features that do not break compatibility with 2.0
+- pgRouting 3.x.x - major changes that might break compatibility
+- pgRouting x.x.x - ideas for the future that may/may not get done
 
 The KEY to the above releases is that:
 
