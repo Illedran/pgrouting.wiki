@@ -15,6 +15,7 @@
 * [[Revision of return results|Revision-of-return-results]]
 * [[pgRouting Release Process Checklist|pgRouting-Release-Process-Checklist]]
 * [[Package Maintainers]]
+* [[Future Planning and Refactoring]]
 
 ## Documentation
 * [[Writing a good wiki page]]
