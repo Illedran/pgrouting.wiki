@@ -1,6 +1,7 @@
 Vicky spent a lot of time looking into some of the details related to the work she has been doing with KSP and looking into differences with Dijkstra. She has a lot of good ideas and has identified a lot of issues with the code. Some are just bugs and some are areas where we can improve.
 
 **Add links to some examples**
+* [[Vicky's analysis of the Dijkstra et al and **directed** and **has_reversecost** flags|https://docs.google.com/document/d/1HagzIBHN-EV2S_n8_B3GaXC_O_IqiudKg-UMlBG_e-s/edit#]]
 
 We need to try and organize stuff in one place it can be a google doc or wiki pages, but right now we parts of the discussion in Skype logs, chatwork, video conferences which are not logged, and in private email, and list email, etc, etc, etc. So starting this page to collect ideas, links, etc. to help define the problem and hopefully solutions that we can move forward with.
 
