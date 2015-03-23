@@ -10,6 +10,9 @@ List of VRP algorithms with basic information, links, etc. All of these problems
 * http://neo.lcc.uma.es/vrp/ Good description of various VRP problems and how to solve them. Also has some benchmark data for testing.
 * http://www.verolog.eu/ VeRoLog is the Working Group on Vehicle Routing and Logistics Optimization within EURO, the Association of the European Operational Research Societies.
 * https://code.google.com/p/or-tools/ Operations Research Tools developed at Google
+* [RinSim](https://github.com/rinde/rinsim/) is a multi-agent system simulator written in Java. It supports problems in the fields of transportation and logistics, most notably pickup-and-delivery problems (PDP).
+* [Multi-agent Pickup and Delivery Planning with Transfers](https://www.ri.cmu.edu/publication_view.html?pub_id=7594)
+* https://github.com/jsprit/jsprit
 
 ### Test Cases
 
