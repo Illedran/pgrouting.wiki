@@ -77,11 +77,14 @@ select count(*) from planet_osm_line where name is NULL;
  599804
 ```
 
-Thinking on what I need and can do:
-so, queries with the name involved its out of the question.
+* Thinking on what I need and can do:
 
-If I want to route cars its directed graph, if I want to route pedestrians is undirected.
+  - queries with the name involved its out of the question.
+  - If I want to route cars its directed graph, if I want to route pedestrians is undirected.
 
-I want to follow the structure of 
-osm_id  source target cost reverse_cost   the geometry is there but with name way
+I want to follow the structure of http://docs.pgrouting.org/2.0/en/doc/src/developer/sampledata.html#sampledata because they use that in the majority of the functions, so it is wise thing to follow the structure:
+
+```osm_id  source target cost reverse_cost  way```
+
+ the geometry is there but with name way
 way
