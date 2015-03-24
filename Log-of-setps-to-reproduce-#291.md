@@ -41,12 +41,25 @@ select oneway,count(*) from planet_osm_roads group by oneway;
  yes    | 45272
  no;yes |     1
 (6 rows)
+explicitly there are more 1 way roads than 2 way roads
+
+select oneway,count(*) from planet_osm_line group by oneway;
+ oneway | count  
+--------+--------
+        | 737887
+ no     |  29602
+ 1      |     15
+ -1     |   3291
+ yes    |  89727
+ no;yes |      2
 ```
 http://wiki.openstreetmap.org/wiki/Key:oneway 
+737887 records dont have info about direction in lines
 
 * Also analysing with Qgis:
 
 I can see the street where I live, but has no name.
+
 ```
 Select count(*) from planet_osm_roads where name is NULL;
  count 
@@ -57,4 +70,18 @@ select count(*) from planet_osm_roads where name is not NULL;
  count 
 -------
  35096
+
+select count(*) from planet_osm_line where name is NULL;
+ count  
+--------
+ 599804
 ```
+
+Thinking on what I need and can do:
+so, queries with the name involved its out of the question.
+
+If I want to route cars its directed graph, if I want to route pedestrians is undirected.
+
+I want to follow the structure of 
+osm_id  source target cost reverse_cost   the geometry is there but with name way
+way
