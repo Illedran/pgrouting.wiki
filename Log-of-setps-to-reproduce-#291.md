@@ -15,16 +15,17 @@
 ```
 
 I have the osm data now, could view it using qgis, and:
+```
  \dS planet_osm_roads
 
                Table "public.planet_osm_roads"
        Column       |            Type             | Modifiers 
 --------------------+-----------------------------+-----------
  osm_id             | bigint                      | 
-
  oneway             | text                        | 
  way                | geometry(LineString,900913) | 
-
+```
+lots of columns!!!!
 I see this very interesting
 http://wiki.openstreetmap.org/wiki/Way
 
