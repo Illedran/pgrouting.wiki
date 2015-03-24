@@ -113,15 +113,15 @@ delete from  planet_osm_line
     - Tagged as one way with geometry reversed: "oneway" = '-1'
 
           ```
-          cost = length
-          reverse_cost = -1
+          cost = -1
+          reverse_cost = length
           ```
 
     - Tagged as two way: "oneway" = 'no' or "oneway" = '1'
 
           ```
           cost = length
-          reverse_cost = -1
+          reverse_cost = length
           ```
 
     - Not Tagged and contradictory tagging:   "oneway" is null or "oneway" = 'no;yes' , this is a problem,
