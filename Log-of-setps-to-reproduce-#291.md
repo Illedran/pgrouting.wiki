@@ -29,3 +29,21 @@ lots of columns!!!!
 I see this very interesting
 http://wiki.openstreetmap.org/wiki/Way
 
+I am analyzing the data I get:
+```
+select oneway,count(*) from planet_osm_roads group by oneway;
+ oneway | count 
+--------+-------
+        | 28491
+ no     |  3231
+ 1      |     8
+ -1     |   874
+ yes    | 45272
+ no;yes |     1
+(6 rows)
+```
+http://wiki.openstreetmap.org/wiki/Key:oneway 
+
+Also analysing with Qgis:
+I can see the street where I live, but has no name.
+
