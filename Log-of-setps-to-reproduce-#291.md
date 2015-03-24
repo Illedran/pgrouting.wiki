@@ -91,6 +91,49 @@ the geometry is there but with name way so to avoid doing ```way as the_geom ```
     2 options:
     * logically delete them with: using ```set cost = -1,   reverse cost = -1``` 
     * physically deleting them, (opting for this)
-  -    
+```
+create table deleted as select *  from planet_osm_line
+ where ("waterway" is not null or "aerialway"  is not null 
+     or "aeroway"  is not null or "railway" is not null
+     or "route" is not null or boundary is not null);
+delete from  planet_osm_line 
+ where ("waterway" is not null or "aerialway"  is not null 
+     or "aeroway"  is not null or "railway" is not null
+     or "route" is not null or boundary is not null);
+```
+  source and target columns are going o be filled up by pgRouting so I have to decide what cost, and reverse cost means. Based on the length of the geometry which is a distance, very practical, because in case I want to base the costs on time, an operation cost/speed and give that as cost.
+  * Have 4 cases:
+    - Tagged as one way: "oneway" = 'yes' or "oneway" = '1'
+
+          ```
+          cost = length
+          reverse_cost = -1
+          ```
+
+    - Tagged as one way with geometry reversed: "oneway" = '-1'
+
+          ```
+          cost = length
+          reverse_cost = -1
+          ```
+
+    - Tagged as two way: "oneway" = 'no' or "oneway" = '1'
+
+          ```
+          cost = length
+          reverse_cost = -1
+          ```
+
+    - Not Tagged and contradictory tagging:   "oneway" is null or "oneway" = 'no;yes' , this is a problem,
+```
+select count(*) from planet_osm_line where ("oneway" is null or  "oneway" = 'no;yes');
+ 708488
+select count(*) from planet_osm_line where not ("oneway" is null or  "oneway" = 'no;yes');
+ 122533
+```
+The mayority of the lines are not tagged, so the decision on how I am going to handle cost and reverse_cost I will make it by inspecting the data
+
+
+
   
 
