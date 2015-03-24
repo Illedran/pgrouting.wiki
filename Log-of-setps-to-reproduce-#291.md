@@ -128,6 +128,7 @@ delete from  planet_osm_line
 ```
 select count(*) from planet_osm_line where ("oneway" is null or  "oneway" = 'no;yes');
  708488
+
 select count(*) from planet_osm_line where not ("oneway" is null or  "oneway" = 'no;yes');
  122533
 ```
