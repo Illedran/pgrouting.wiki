@@ -14,3 +14,17 @@
       osm2pgsql --slim -a -d mexico mexico-latest.osm.pbf
 ```
 
+I have the osm data now, could view it using qgis, and:
+ \dS planet_osm_roads
+
+               Table "public.planet_osm_roads"
+       Column       |            Type             | Modifiers 
+--------------------+-----------------------------+-----------
+ osm_id             | bigint                      | 
+
+ oneway             | text                        | 
+ way                | geometry(LineString,900913) | 
+
+I see this very interesting
+http://wiki.openstreetmap.org/wiki/Way
+
