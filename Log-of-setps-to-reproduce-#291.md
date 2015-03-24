@@ -82,9 +82,12 @@ select count(*) from planet_osm_line where name is NULL;
   - queries with the name involved its out of the question.
   - If I want to route cars its directed graph, if I want to route pedestrians is undirected.
 
-I want to follow the structure of http://docs.pgrouting.org/2.0/en/doc/src/developer/sampledata.html#sampledata because they use that in the majority of the functions, so it is wise thing to follow the structure:
-
+  - I want to follow the structure of http://docs.pgrouting.org/2.0/en/doc/src/developer/sampledata.html#sampledata because they use that in the majority of the functions, so it is wise thing to follow the structure:
 ```osm_id  source target cost reverse_cost  way```
+the geometry is there but with name way so to avoid doing ```way as the_geom ``` I need to change the name
 
- the geometry is there but with name way
-way
+  - I will use only  planet_osm_line  has 860,524 records
+  - to simplify the problem Can I ignore the fact that there are railways, waterways, etc. andthink of them as roads?. (maybe its on those that the NULL applies, going to check this)
+
+  
+
