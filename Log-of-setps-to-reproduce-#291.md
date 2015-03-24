@@ -87,7 +87,10 @@ select count(*) from planet_osm_line where name is NULL;
 the geometry is there but with name way so to avoid doing ```way as the_geom ``` I need to change the name
 
   - I will use only  planet_osm_line  has 860,524 records
-  - to simplify the problem Can I ignore the fact that there are railways, waterways, etc. andthink of them as roads?. (maybe its on those that the NULL applies, going to check this)
-
+  - to simplify the problem (for issue purposes) Can I ignore the fact that there are railways, waterways, etc. and think of them as roads?. (maybe its on those that the NULL applies, going to check this) decided to get rid of them. 
+    2 options:
+    * logically delete them with: using ```set cost = -1,   reverse cost = -1``` 
+    * physically deleting them, (opting for this)
+  -    
   
 
