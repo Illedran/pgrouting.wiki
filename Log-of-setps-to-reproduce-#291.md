@@ -44,6 +44,17 @@ select oneway,count(*) from planet_osm_roads group by oneway;
 ```
 http://wiki.openstreetmap.org/wiki/Key:oneway 
 
-Also analysing with Qgis:
-I can see the street where I live, but has no name.
+* Also analysing with Qgis:
 
+I can see the street where I live, but has no name.
+```
+Select count(*) from planet_osm_roads where name is NULL;
+ count 
+-------
+ 42781
+
+select count(*) from planet_osm_roads where name is not NULL;
+ count 
+-------
+ 35096
+```
