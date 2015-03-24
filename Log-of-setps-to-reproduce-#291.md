@@ -2,7 +2,15 @@
 
 2. Find out how to install the data into the database (fail is the first 5 or 6 possible links dont look prommising)
   * googling strings:
-    * how to install osm into my computer
     * how to instal osm into ubuntu   tutorial found!!
-  * reading this tutorial:
-    * http://www.slideshare.net/MarcHuang1/osm-installation-en
+  * reading this tutorial http://www.slideshare.net/MarcHuang1/osm-installation-en, quite long but found stuff
+  * my steps
+```
+      createdb -E UTF8 mexico
+      psql mexico
+          create extension postgis;
+      sudo apt-get install osm2pgsql
+      osm2pgsql -help
+      osm2pgsql --slim -a -d mexico mexico-latest.osm.pbf
+```
+
