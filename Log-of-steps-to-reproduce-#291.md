@@ -168,9 +168,8 @@ One way streets are 73%, with reverse geometry is 2%, and two way is 24%, I thos
   If the data is most of the time collected by people on cars, then osm will receive the sequence of points in the order the car is circulating, so the direction of the geometry indicates the direction of a circulating car. So, going in the direction of the geometry goes with the flow of the cars. And to see if its two way, maybe not enough valid data osm has received to verify its two way.
 
 Decision: I'll treat un-tagged as one way streets as follows
-
-          ```
+```
           cost = length
           reverse_cost = -1
-          ```
+```
 With that, 88%+- of the records are expect to be correct.
