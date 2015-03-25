@@ -117,7 +117,7 @@ delete from  planet_osm_line
           reverse_cost = length
           ```
 
-    - Tagged as two way: "oneway" = 'no' or "oneway" = '1'
+    - Tagged as two way: "oneway" = 'no'
 
           ```
           cost = length
@@ -132,9 +132,43 @@ select count(*) from planet_osm_line where ("oneway" is null or  "oneway" = 'no;
 select count(*) from planet_osm_line where not ("oneway" is null or  "oneway" = 'no;yes');
  122533
 ```
-The mayority of the lines are not tagged, so the decision on how I am going to handle cost and reverse_cost I will make it by inspecting the data
+The mayority of the lines are not tagged, so the decision on how I am going to handle cost and reverse_cost I will make it by inspecting the data, and some numbers and some reasoning
 
+* by inspection:
+     I compared the places I know in the Qgis map I made, vs google maps, so by visual inspection the untaged streets are one way.
 
+* some numbers:
 
-  
+The following table, 14.75% of the data is tagged, 85% is not. So what "guessing" combination for cost, reverse_causes the least error?
+One way streets are 73%, with reverse gemoetry is 2%, and two way is 24%, I those percentages hold on the untagged streets, and choose two-way then I 64% of the data is going to be wrong, if I choose reversed one way 82% is going to be wrong, if I choose one-way 22% is going to be wrong. So best is to choose 1 way.
+```
+| ------ |--------- |---------| -------- | ----- | ------- | --------- |
+| oneway | # of     |   % of  |   tag    | # of  | % of    | % of      |
+| status | records  | records |          | recs  | recs    |total recs |
+|        |   A      |  B/T    |          |  C    | C/A*100 | C/T*100   |
+| ------ |--------- |---------| -------- | ----- | ------- | --------- |
+|        |          |         | one way  | 89685 |  73.2%  | 10.8%     |
+| tagged |   122533 | 14.75%  | rev. one |  3281 |   2.7%  |  0.3%     | 
+|        |          |         | two way  | 29567 |  24.1%  |  3.5%     |
+| ------ |--------- |---------| -------- | ----- | ------- | --------- |--------- |
+|                                                                      | estimated|
+| ------ |--------- |---------| -------- | ----- | ------- | --------- |--------- |
+|        |          |         | one way  |       |  73.2%  | 62.4%     | 518613   |                      
+| un     |   708488 |  85.25% | rev. one |       |   2.7%  |  2.3%     |  19129   |
+| tagged |          |         | two way  |       |  24.1%  | 20.5%     | 145240   |
+| ------ |--------- |---------| -------- | ----- | ------- | --------- |--------- |
+| Total  | T=831021 | 100%    |                            | 99.8%     |
+| ------ |--------- |---------| -------- | ----- | ------- | --------- |
+```
 
+* By reasoning
+
+  If the data is most of the time collected by people on cars, then osm will receive the sequence of points in the order the car is circulating, so the direction of the geometry indicates the direction of a circulating car. So, going in the direction of the geometry goes with the flow of the cars. And to see if its two way, maybe not enough valid data osm has received to verify its two way.
+
+Conclusion: I'll treat un-tagged as 1 way as follows
+
+          ```
+          cost = length
+          reverse_cost = -1
+          ```
+With that, 88%+- of the records are correct.
