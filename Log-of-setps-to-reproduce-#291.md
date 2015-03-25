@@ -1,8 +1,8 @@
 1. got the data: http://www.geofabrik.de/data/download.html
 
-2. Find out how to install the data into the database (fail is the first 5 or 6 possible links dont look prommising)
+2. Find out how to install the data into the database (fail is the first 5 or 6 possible links don’t look promising)
   * googling strings:
-    * how to instal osm into ubuntu   tutorial found!!
+    * how to install osm into ubuntu   tutorial found!!
   * reading this tutorial http://www.slideshare.net/MarcHuang1/osm-installation-en, quite long but found stuff
   * my steps
 ```
@@ -29,7 +29,7 @@ lots of columns!!!!
 I see this very interesting
 http://wiki.openstreetmap.org/wiki/Way
 
-I am analyzing the data I get:
+I am analysing the data I get:
 ```
 select oneway,count(*) from planet_osm_roads group by oneway;
  oneway | count 
@@ -54,7 +54,7 @@ select oneway,count(*) from planet_osm_line group by oneway;
  no;yes |      2
 ```
 http://wiki.openstreetmap.org/wiki/Key:oneway 
-737887 records dont have info about direction in lines
+737887 records don’t have info about direction in lines
 
 * Also analysing with Qgis:
 
@@ -84,7 +84,9 @@ select count(*) from planet_osm_line where name is NULL;
 
   - I want to follow the structure of http://docs.pgrouting.org/2.0/en/doc/src/developer/sampledata.html#sampledata because they use that in the majority of the functions, so it is wise thing to follow the structure:
 ```osm_id  source target cost reverse_cost  way```
-the geometry is there but with name way so to avoid doing ```way as the_geom ``` I need to change the name
+the geometry is there but with name way so to avoid doing `way as the_geom ` I need to change the name.
+
+    Better: in a new table, with only the data relevant for pgRouting, so I will copy the structure in the sample data, X,Y I can get them later based on the geometry. except that I will have an additional column osm_id bigint to reference the original data if necessary.
 
   - I will use only  planet_osm_line  has 860,524 records
   - to simplify the problem (for issue purposes) Can I ignore the fact that there are railways, waterways, etc. and think of them as roads?. (maybe its on those that the NULL applies, going to check this) decided to get rid of them. 
@@ -140,7 +142,7 @@ The mayority of the lines are not tagged, so the decision on how I am going to h
 * some numbers:
 
 The following table, 14.75% of the data is tagged, 85% is not. So what "guessing" combination for cost, reverse_causes the least error?
-One way streets are 73%, with reverse gemoetry is 2%, and two way is 24%, I those percentages hold on the untagged streets, and choose two-way then I 64% of the data is going to be wrong, if I choose reversed one way 82% is going to be wrong, if I choose one-way 22% is going to be wrong. So best is to choose 1 way.
+One way streets are 73%, with reverse geometry is 2%, and two way is 24%, I those percentages hold on the untagged streets, and choose two-way then I 64% of the data is going to be wrong, if I choose reversed one way 82% is going to be wrong, if I choose one-way 22% is going to be wrong. So best is to choose 1 way.
 ```
 | ------ |--------- |---------| -------- | ----- | ------- | --------- |
 | oneway | # of     |   % of  |   tag    | # of  | % of    | % of      |
@@ -165,7 +167,7 @@ One way streets are 73%, with reverse gemoetry is 2%, and two way is 24%, I thos
 
   If the data is most of the time collected by people on cars, then osm will receive the sequence of points in the order the car is circulating, so the direction of the geometry indicates the direction of a circulating car. So, going in the direction of the geometry goes with the flow of the cars. And to see if its two way, maybe not enough valid data osm has received to verify its two way.
 
-Decision: I'll treat un-tagged as 1 way as follows
+Decision: I'll treat un-tagged as one way streets as follows
 
           ```
           cost = length
