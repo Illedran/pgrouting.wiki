@@ -173,4 +173,4 @@ Decision: I'll treat un-tagged as one way streets as follows
           cost = length
           reverse_cost = -1
           ```
-With that, 88%+- of the records are correct.
+With that, 88%+- of the records are expect to be correct.
