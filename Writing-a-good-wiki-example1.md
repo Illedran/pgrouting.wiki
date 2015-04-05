@@ -14,3 +14,4 @@ Vs Using a bullet list
 Links
 * [example 2](Writing a good wiki example2)
 * [back](Writing a good wiki page)
+* [pgRouting Wiki](https://github.com/pgRouting/pgrouting/wiki)
