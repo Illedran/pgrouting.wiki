@@ -8,5 +8,5 @@ This demo takes you yo the file and line
 This demo takes you only to the file
 * _pgr_getTableName(tab)
   * [Documentation] (https://github.com/pgRouting/pgrouting/blob/develop/src/common/sql/pgrouting_utilities.sql)
-  * [Working example] ( https://github.com/pgRouting/pgrouting/blob/develop/src/common/sql/pgrouting_topology.sqll)
+  * [Working example] ( https://github.com/pgRouting/pgrouting/blob/develop/src/common/sql/pgrouting_topology.sql)
 
