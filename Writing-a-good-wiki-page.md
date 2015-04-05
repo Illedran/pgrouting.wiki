@@ -40,7 +40,7 @@ Essentially, just like this document! You present information using this simple 
     * Writing a good wiki example2
     * Writing a good wiki example3
 
-# Link to pgrouting
+# Allways have a link to the main pgRouting wiki
 
     [pgRouting Wiki](https://github.com/pgRouting/pgrouting/wiki)
 
