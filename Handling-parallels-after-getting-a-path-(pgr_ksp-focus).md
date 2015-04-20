@@ -137,8 +137,8 @@ CREATE OR REPLACE function   expand_parallel_edge_paths(tab text)
                  route := rnum;
                  source := rec.source;
                  target := rec.target;
-                 -- using module arithmetic iterate through the various edge 
-                 choicesedge := rec.edges[(j % (array_length(rec.edges, 1)))+1];
+                 -- using module arithmetic iterate through the various edge choices
+                 edge := rec.edges[(j % (array_length(rec.edges, 1)))+1];
                  -- return a new record
                  RETURN next;
                  seq2 := seq2 + 1;    -- increment the record count
@@ -158,3 +158,28 @@ CREATE OR REPLACE function   expand_parallel_edge_paths(tab text)
    $body$
    language plpgsql volatile strict   cost 100 rows 100;
 ```
+
+## Test it
+
+select * from expand_parallel_edge_paths( 'paths' );
+ seq | route | source | target | edge 
+-----+-------+--------+--------+------
+   1 |     0 |      1 |      2 |    1
+   2 |     0 |      2 |      3 |    2
+   3 |     0 |      3 |      4 |    5
+   4 |     0 |      4 |     -1 |   -1
+   5 |     1 |      1 |      2 |    1
+   6 |     1 |      2 |      3 |    3
+   7 |     1 |      3 |      4 |    5
+   8 |     1 |      4 |     -1 |   -1
+   9 |     2 |      1 |      2 |    1
+  10 |     2 |      2 |      3 |    4
+  11 |     2 |      3 |      4 |    5
+  12 |     2 |      4 |     -1 |   -1
+  13 |     3 |      1 |      2 |    1
+  14 |     3 |      2 |      5 |    6
+  15 |     3 |      5 |      6 |    7
+  16 |     3 |      6 |      3 |    8
+  17 |     3 |      3 |      4 |    5
+  18 |     3 |      4 |     -1 |   -1
+(18 rows)
