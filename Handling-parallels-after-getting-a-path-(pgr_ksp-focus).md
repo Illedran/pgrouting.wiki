@@ -1,3 +1,5 @@
+## The drawing
+
 
 
 ## Data
@@ -161,6 +163,7 @@ CREATE OR REPLACE function   expand_parallel_edge_paths(tab text)
 
 ## Test it
 
+```
 select * from expand_parallel_edge_paths( 'paths' );
  seq | route | source | target | edge 
 -----+-------+--------+--------+------
@@ -183,3 +186,4 @@ select * from expand_parallel_edge_paths( 'paths' );
   17 |     3 |      3 |      4 |    5
   18 |     3 |      4 |     -1 |   -1
 (18 rows)
+```
