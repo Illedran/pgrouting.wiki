@@ -1,3 +1,4 @@
+```
 drop table if exists parallel;
 CREATE TABLE parallel (
     id serial,
@@ -61,3 +62,4 @@ group by seq,route,source,target order by seq;
    6 |     1 |      5 |      6 | {7}
    7 |     1 |      6 |      3 | {8}
    8 |     1 |      3 |      4 | {5}
+```
