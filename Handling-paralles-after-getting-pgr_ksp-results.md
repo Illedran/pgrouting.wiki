@@ -50,8 +50,15 @@ CREATE AGGREGATE array_accum (anyelement)
 );
 
 
-select distinct seq,route,source,target, array_accum(id) as edges  from (select seq, route, source, target from parallel, parallel_routes where id = edge) as r join parallel using (source,target) 
+select distinct seq,route,source,target, array_accum(id) as edges into
+paths
+from (select seq, route, source, target from parallel,
+parallel_routes where id = edge) as r
+join parallel using (source,target)
 group by seq,route,source,target order by seq;
+
+
+ksp_test=# select * from paths;
  seq | route | source | target |  edges  
 -----+-------+--------+--------+---------
    0 |     0 |      1 |      2 | {1}
@@ -62,4 +69,74 @@ group by seq,route,source,target order by seq;
    6 |     1 |      5 |      6 | {7}
    7 |     1 |      6 |      3 | {8}
    8 |     1 |      3 |      4 | {5}
+
+
+create or replace function multiply( integer, integer )
+returns integer as
+$$
+select $1 * $2;
+$$
+language sql stable;
+
+drop aggregate prod(integer);
+create aggregate prod(integer)
+(
+sfunc = multiply,
+stype = integer,
+initcond = 1
+);
+
+create or replace function expand_parallel_edge_paths( tab text )
+returns table ( seq integer, route integer, source integer, target
+integer, edge integer ) as
+$body$
+declare
+nroutes integer;
+newroutes integer;
+rec record;
+seq2 integer := 1;
+rnum integer := 0;
+
+begin
+
+-- get the number of distinct routes
+execute 'select count(DISTINCT route) from ' || tab into nroutes;
+
+for i in 0..nroutes-1 loop
+-- compute the number of new routes this route will expand into
+-- this is the product of the lengths of the edges array for each route
+execute 'select prod(array_length(edges, 1))-1 from ' ||
+quote_ident(tab) || ' where route=' || i into newroutes;
+
+-- now we generate the number of new routes for this route
+-- by repeatedly listing the route and swapping out the parallel edges
+for j in 0..newroutes loop
+-- query the specific route
+for rec in execute 'select * from ' || quote_ident(tab) ||' where
+route=' || i || ' order by seq' loop
+seq := seq2;
+route := rnum;
+source := rec.source;
+target := rec.target;
+-- using module arithmetic iterate through the various edge choices
+edge := rec.edges[(j % (array_length(rec.edges, 1)))+1];
+-- return a new record
+return next;
+seq2 := seq2 + 1; -- increment the record count
+end loop;
+seq := seq2;
+route := rnum;
+source := rec.target;
+target := -1;
+edge := -1;
+return next;
+seq2 := seq2 + 1; 
+rnum := rnum + 1; -- increment the route count
+end loop;
+end loop;
+
+end;
+$body$
+LANGUAGE plpgsql VOLATILE STRICT
+COST 100 rows 100;
 ```
