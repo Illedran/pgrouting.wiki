@@ -1,6 +1,6 @@
 ## The drawing
 
-
+![The image.](https://cloud.githubusercontent.com/assets/5035290/7243360/d8d24f96-e791-11e4-974a-d90a99feb0d3.png)
 
 ## Data
 ```
