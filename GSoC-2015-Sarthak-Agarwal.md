@@ -1,8 +1,8 @@
 ## Biography
 * Name: Sarthak Agarwal
 * Country: India
-* School: International Institute Of Information Technology- Hyderabad, B.Tech(Hons) + Masters
-*Presets ￼ Degree: B.Tech in CSE and MS by Research in CSE
+* School: International Institute Of Information Technology- Hyderabad
+* Degree: B.Tech in CSE and MS by Research in CSE
 * Email :sarthak0415@gmail.com , sarthak.a@research.iiit.ac.in 
 
 
