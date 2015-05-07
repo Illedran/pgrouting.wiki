@@ -8,6 +8,6 @@
 
 ## GSoC project
 * [Project Proposal](https://www.google-melange.com/gsoc/proposal/review/student/google/gsoc2015/sarthak0415/5629499534213120)
-* Repository [yet to created](/)
+* Repository [pgrouting/sarthak-0415](https://github.com/sarthak-0415/pgrouting/tree/sarthak-0415)
 
 ## My Status Reports
