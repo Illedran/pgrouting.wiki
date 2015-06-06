@@ -11,5 +11,5 @@
 * Repository [pgrouting/sarthak-0415](https://github.com/sarthak-0415/pgrouting/tree/sarthak-0415)
 
 ## My Status Reports
-[Week 1] (https://github.com/pgRouting/pgrouting/wiki/Week-%231-Report)
-[Week 2] (https://github.com/pgRouting/pgrouting/wiki/Week-%232-Report)
+* [Week 1] (https://github.com/pgRouting/pgrouting/wiki/Week-%231-Report)
+* [Week 2] (https://github.com/pgRouting/pgrouting/wiki/Week-%232-Report)
