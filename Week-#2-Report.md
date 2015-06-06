@@ -14,8 +14,7 @@
 
 ## What will I be working on next week? 
 * I am presenting a paper at [FOSS4G India](http://foss4gindia.in/) conference, So I will be occupied in the conference for some time.
-* Study in detail their process of EXTRACTING data from OSM
-* start filling the wiki about [osm tags](http://wiki.openstreetmap.org/wiki/Tags)
+* start filling the wiki about [osm tags](http://wiki.openstreetmap.org/wiki/Tags)focusing on the tags osrm uses [here](https://github.com/Project-OSRM/osrm-backend/blob/master/profiles/car.lua)
 
 
 ## Did I meet with any stumbling blocks?
