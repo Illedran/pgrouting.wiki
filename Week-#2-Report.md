@@ -6,15 +6,17 @@
   *   Understanding the osm2pgRouting architecture. 
 
 ## What did i do this week?
-* 90 mins meeting with the client discussing on implementation details and issues already raised
-* Forked the osm2pgrouting repo and read the code.
+* 90 mins meeting with the mentor discussing on implementation details and issues already raised
+* Forked the osm2pgrouting [repo](https://github.com/sarthak-0415/osm2pgrouting/tree/develop ) and read the code.
 * Study the current implementation of osm2pgrouting tool.
 * Study [this](http://www.boost.org/doc/libs/1_58_0/doc/html/program_options/overview.html) link on boost library and implemented some examples although I am not very clear how they are working
 * Worked on issue [#42](https://github.com/pgRouting/osm2pgrouting/issues/42) and [#43](https://github.com/pgRouting/osm2pgrouting/issues/43) and other related issues and they will be resolved by next week.
 
 ## What will I be working on next week? 
-* Set up a OSRM server to run the application.
+* I am presenting a paper at [FOSS4G India](http://foss4gindia.in/) conference, So I will be occupied in the conference for some time.
 * Study in detail their process of EXTRACTING data from OSM
+* start filling the wiki about [osm tags](http://wiki.openstreetmap.org/wiki/Tags)
+
 
 ## Did I meet with any stumbling blocks?
 * Boost is new to me so I have implementation doubts which I will ask my mentor after full research.
