@@ -1,7 +1,7 @@
 ## My initial plan: 
 
   *   To understand how boost works.
-  *   Form osm2pgrouting repo.
+  *   Fork osm2pgrouting repo.
   *   To work on issues created on osm2pgrouting repo. 
   *   Understanding the osm2pgRouting architecture. 
 
