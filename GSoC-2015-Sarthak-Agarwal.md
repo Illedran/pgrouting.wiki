@@ -13,3 +13,4 @@
 ## My Status Reports
 * [Week 1] (https://github.com/pgRouting/pgrouting/wiki/Week-%231-Report)
 * [Week 2] (https://github.com/pgRouting/pgrouting/wiki/Week-%232-Report)
+* [Week 3] (https://github.com/pgRouting/pgrouting/wiki/Week-%233-Report)
