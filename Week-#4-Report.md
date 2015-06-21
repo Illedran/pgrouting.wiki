@@ -6,9 +6,9 @@
   *   Understanding the osm2pgRouting architecture. 
 
 ## What did i do this week?
-* Readn and Tested first program_options from boost libabry.
-* Coded the first phase of program_options for osm2pgRouting
-* Tried to integrate the code with the exisiting osm2pgRouting.coo
+* Readn and Tested first program_options from boost libabry.[link] (https://github.com/sarthak-0415/program_options/blob/develop/example/osm2pgrouting_program_options.cpp)
+* Coded the first phase of program_options for osm2pgRouting [link] (https://github.com/sarthak-0415/osm2pgrouting/blob/gsoc-develop/src/prog_options.cpp)
+* Tried to integrate the code with the exisiting osm2pgRouting.cpp [link] (https://github.com/sarthak-0415/osm2pgrouting/blob/gsoc-develop/src/osm2pgrouting.cpp)
 
 ## What will I be working on next week? 
 * start filling the wiki about [osm tags](http://wiki.openstreetmap.org/wiki/Tags)focusing on the tags osrm uses [here](https://github.com/Project-OSRM/osrm-backend/blob/master/profiles/car.lua)
