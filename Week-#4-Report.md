@@ -1,11 +1,13 @@
 ## My initial plan: 
 
   *   To understand how boost works.
-  *   Fork osm2pgrouting repo.
-  *   To work on issues created on osm2pgrouting repo. 
-  *   Understanding the osm2pgRouting architecture. 
+  *   Meeting with the mentor
+  *   To work on issues created on osm2pgrouting repo about program_options. 
+  *   Understanding the osm2pgRouting architecture.
+  *   Work on wiki 
 
 ## What did i do this week?
+* Meeting with the mentor on Tuesday for 6 Hours.
 * Readn and Tested first program_options from boost libabry.[link] (https://github.com/sarthak-0415/program_options/blob/develop/example/osm2pgrouting_program_options.cpp)
 * Coded the first phase of program_options for osm2pgRouting [link] (https://github.com/sarthak-0415/osm2pgrouting/blob/gsoc-develop/src/prog_options.cpp)
 * Tried to integrate the code with the exisiting osm2pgRouting.cpp [link] (https://github.com/sarthak-0415/osm2pgrouting/blob/gsoc-develop/src/osm2pgrouting.cpp)
