@@ -37,6 +37,7 @@
 * [[Two Queue Algorithm|Two-Queue-Algorithm]]
 * [[VRP Algorithms|VRP-Algorithms]]
 * [[Round-Based Public Transit Routing]]
+* [[Farthest Insertion to solve TSP]]
 
 ## Friends of pgRouting
 
