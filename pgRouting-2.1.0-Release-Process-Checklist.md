@@ -38,7 +38,7 @@ More ideas: https://github.com/postgis/postgis/blob/svn-trunk/HOWTO_RELEASE
       postgreSQL 9.4, boost 1.98, postGIS ??
 
 - [ ] Check English documentation
-- [ ] CMakeLists.txt has been updated with the correct version number
+- [x] CMakeLists.txt has been updated with the correct version number
 - [ ] An appropriate tag has been created for this release
 - [ ] alpha step
       - [ ] got feedback
