@@ -1,5 +1,4 @@
 * [pgRouting Home Page](http://pgrouting.org/)
-* [[pgRouting 2.0 Release Announcement|pgRouting-2.0.0-Announcement]]
 * [pgRouting Workshop - Tutorial](http://workshop.pgrouting.org/)
 
 ## Learning pgRouting
@@ -10,12 +9,23 @@
 * [[Developer - Getting Started|Developer---Getting-Started]]
 * [[Developer - How to debug|Developer---How-to-debug]]
 * [[Automated Testing (Unit Tests)|Automated-Testing-(Unit-Tests)]]
+* [[pgRouting Release Process Checklist|pgRouting-Release-Process-Checklist]]
+* [[Future Planning and Refactoring]]
+
+### 2.1
+
+* [[2.1 Development Plan|2.1-Development-Plan]]
+* [[pgRouting-2.1.0-Release-Process-Checklist]]
+
+### 2.0
+
+* [[pgRouting 2.0 Release Announcement|pgRouting-2.0.0-Announcement]]
 * [[2.0 Development Plan|2.0-Development-Plan]]
 * [[2.0 Development Guidelines and Standards]]
 * [[Revision of return results|Revision-of-return-results]]
-* [[pgRouting Release Process Checklist|pgRouting-Release-Process-Checklist]]
 * [[Package Maintainers]]
-* [[Future Planning and Refactoring]]
+
+
 
 ## Documentation
 * [[Writing a good wiki page]]
