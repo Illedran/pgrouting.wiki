@@ -4,33 +4,34 @@ This page hopefully documents that things that need to get done to make a produc
 
 More ideas: https://github.com/postgis/postgis/blob/svn-trunk/HOWTO_RELEASE
 
-- [ ] Hopefully the release goals have been set and completed
+- [x] Hopefully the release goals have been set and completed
 - [ ] Create/update the change log for Version 2.1.0
-- [ ] Edit doc/test/utilities-any.rest and update version numbers
+- [x] Edit doc/test/utilities-any.rest and update version numbers
 - [ ] Edit doc/index.html.in and add new release to it, remove obsolete stuff
-- [ ] Travis compiles and tests run
+- [x] Travis compiles and tests run (with gcc 4.6.3)
 ```
                    postGIS
       postgreSQL |  2.0  | 2.1 |
       -----------+-------+-----+
-            9.1  |       |     |
+            9.1  |   ok  |  ok |
       -----------+-------+-----+
-            9.2  |       |     |
+            9.2  |   ok  |  ok |
       -----------+-------+-----+
-            9.3  |       |     |
+            9.3  |   ok  |  ok |
       -----------+-------+-----+
-            9.4  |       |     |
+            9.4  |   ok  |  ok |
 ```
-- [ ] Winnie compiles and tests run
+- [x] Winnie compiles and tests run
 
       postGIS  2.1
 ```
+                 | gcc481 | gcc48  |
       postgreSQL | 32 bit | 64 bit |
       -----------+--------+--------+
-            9.3  |        |        |
-      -----------+-------+---------+
-            9.4  |        |        |
-      -----------+-------+---------+
+            9.3  |ok      | ok     | 
+      -----------+--------+--------+
+            9.4  |ok      | ok     | 
+      -----------+--------+--------+
 ```
 - [ ] Mac compiles and tests run
 
