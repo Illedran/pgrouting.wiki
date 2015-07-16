@@ -39,10 +39,10 @@ More ideas: https://github.com/postgis/postgis/blob/svn-trunk/HOWTO_RELEASE
 - [ ] Check English documentation
 - [ ] CMakeLists.txt has been updated with the correct version number
 - [ ] An appropriate tag has been created for this release
-- [ ] beta step
+- [ ] alpha step
       - [ ] got feedback
       - [ ] resolved issues
-- [ ] alpha step
+- [ ] beta step
       - [ ] got feedback
       - [ ] resolved issues
 - [ ] RCn step
