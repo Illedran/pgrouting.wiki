@@ -33,9 +33,9 @@ More ideas: https://github.com/postgis/postgis/blob/svn-trunk/HOWTO_RELEASE
             9.4  |ok      | ok     | 
       -----------+--------+--------+
 ```
-- [ ] Mac compiles and tests run
+- [x] Mac compiles and tests run
 
-      postgreSQL 9.4, boost 1.98, postGIS ??
+      postgreSQL 9.4, boost 1.98, postGIS OK
 
 - [ ] Check English documentation
 - [x] CMakeLists.txt has been updated with the correct version number
