@@ -8,7 +8,7 @@ More ideas: https://github.com/postgis/postgis/blob/svn-trunk/HOWTO_RELEASE
 - [x] Create/update the change log for Version 2.1.0
 - [x] Create/update the NEWS
 - [x] Edit doc/test/utilities-any.rest and update version numbers
-- [ ] Edit doc/index.html.in and add new release to it, remove obsolete stuff
+- [x] Edit doc/index.html.in and add new release to it, remove obsolete stuff
 - [x] Travis compiles and tests run (with gcc 4.6.3)
 ```
                    postGIS
@@ -38,18 +38,21 @@ More ideas: https://github.com/postgis/postgis/blob/svn-trunk/HOWTO_RELEASE
 
       postgreSQL 9.4, boost 1.98, postGIS OK
 
-- [ ] Check English documentation
+
 - [x] CMakeLists.txt has been updated with the correct version number
 - [x] An appropriate tag has been created for this release
+
 - [ ] alpha step
-      - [ ] got feedback
-      - [ ] resolved issues
+   - [x] Alpha Documentation has been build and pushed to gh-pages (also ``index.html`` has been modified)
+   - [ ] got feedback
+   - [ ] resolved issues
 - [ ] beta step
       - [ ] got feedback
       - [ ] resolved issues
 - [ ] RCn step
       - [ ] got feedback
       - [ ] resolved issues
+- [ ] English documentation issues have being solved
 - [ ] Edit VERSION to be "v2.1.0-0-<hash> master"
 - [ ] Build and run final tests and verify version numbers
 - [ ] Merge stable release into master and build and test here
