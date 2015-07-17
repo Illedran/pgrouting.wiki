@@ -5,7 +5,7 @@ This page hopefully documents that things that need to get done to make a produc
 More ideas: https://github.com/postgis/postgis/blob/svn-trunk/HOWTO_RELEASE
 
 - [x] Hopefully the release goals have been set and completed
-- [ ] Create/update the change log for Version 2.1.0
+- [x] Create/update the change log for Version 2.1.0
 - [x] Edit doc/test/utilities-any.rest and update version numbers
 - [ ] Edit doc/index.html.in and add new release to it, remove obsolete stuff
 - [x] Travis compiles and tests run (with gcc 4.6.3)
@@ -39,7 +39,7 @@ More ideas: https://github.com/postgis/postgis/blob/svn-trunk/HOWTO_RELEASE
 
 - [ ] Check English documentation
 - [x] CMakeLists.txt has been updated with the correct version number
-- [ ] An appropriate tag has been created for this release
+- [x] An appropriate tag has been created for this release
 - [ ] alpha step
       - [ ] got feedback
       - [ ] resolved issues
