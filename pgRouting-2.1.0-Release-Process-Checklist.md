@@ -6,6 +6,7 @@ More ideas: https://github.com/postgis/postgis/blob/svn-trunk/HOWTO_RELEASE
 
 - [x] Hopefully the release goals have been set and completed
 - [x] Create/update the change log for Version 2.1.0
+- [x] Create/update the NEWS
 - [x] Edit doc/test/utilities-any.rest and update version numbers
 - [ ] Edit doc/index.html.in and add new release to it, remove obsolete stuff
 - [x] Travis compiles and tests run (with gcc 4.6.3)
