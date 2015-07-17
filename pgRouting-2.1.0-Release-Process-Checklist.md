@@ -43,15 +43,36 @@ More ideas: https://github.com/postgis/postgis/blob/svn-trunk/HOWTO_RELEASE
 - [x] An appropriate tag has been created for this release
 
 - [ ] alpha step
+   - [ ] Tag in git as pgrouting-2.1.0-alpha1
+         ```
+git tag -a -m "Create the pgrouting-2.1.0-alpha1 tag" pgrouting-2.1.0-alpha1
+git push --tags
+```
    - [x] Alpha Documentation has been build and pushed to gh-pages (also ``index.html`` has been modified)
+   - [ ] send announcement to users and dev lists, ask for testers and feedback
    - [ ] got feedback
    - [ ] resolved issues
+   - [ ] repeat alpha2...n as required
 - [ ] beta step
-      - [ ] got feedback
-      - [ ] resolved issues
+   - [ ] Tag in git as pgrouting-2.1.0-beta1
+         ```
+git tag -a -m "Create the pgrouting-2.1.0-beta1 tag" pgrouting-2.1.0-beta1
+git push --tags
+```
+   - [ ] send announcement to users and dev lists, ask for testers and feedback
+   - [ ] got feedback
+   - [ ] resolved issues
+   - [ ] repeat beta2...n as required
 - [ ] RCn step
-      - [ ] got feedback
-      - [ ] resolved issues
+   - [ ] Tag in git as pgrouting-2.1.0-RC1
+         ```
+git tag -a -m "Create the pgrouting-2.1.0-RC1 tag" pgrouting-2.1.0-RC1
+git push --tags
+```
+   - [ ] send announcement to users and dev lists, ask for testers and feedback
+   - [ ] got feedback
+   - [ ] resolved issues
+   - [ ] repeat RC2...n as required
 - [ ] English documentation issues have being solved
 - [ ] Edit VERSION to be "v2.1.0-0-<hash> master"
 - [ ] Build and run final tests and verify version numbers
