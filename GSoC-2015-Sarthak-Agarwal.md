@@ -17,3 +17,4 @@
 * [Week 4] (https://github.com/pgRouting/pgrouting/wiki/Week-%234-Report)
 * [Week 5] (https://github.com/pgRouting/pgrouting/wiki/Week-%235-Report)
 * [Week 6] (https://github.com/pgRouting/pgrouting/wiki/Week-%236-Report)
+* [Week 7 & 8](https://github.com/pgRouting/pgrouting/wiki/Week-%237-and-%238-report)
