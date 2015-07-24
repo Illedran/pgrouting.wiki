@@ -75,6 +75,7 @@ More ideas: https://github.com/postgis/postgis/blob/svn-trunk/HOWTO_RELEASE
    - [ ] repeat RC2...n as required
 - [ ] English documentation issues have being solved
 - [ ] Edit VERSION to be "v2.1.0-0-<hash> master"
+- [ ] clean .travis.yml
 - [ ] Build and run final tests and verify version numbers
 - [ ] Merge stable release into master and build and test here
 - [ ] Push code and tag to github
