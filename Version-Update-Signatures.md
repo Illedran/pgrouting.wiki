@@ -1,0 +1,9 @@
+We have a system to automatically track PostgreSQL FUNCTION and TYPE signatures so that pgRouting can automatically generate the files needed for ``ALTER EXTENSION pgrouting UPDATE to '<version>'``. This system is mostly integrated into cmake and works like this.
+
+1. we store signature files for old releases in ``tools/sigs/pgrouting--<version>.sig`` and these are used along with the current version to generate the update scripts.
+2. when cmake is run it will create ``build/lib/pgrouting--<version>.sig`` for the current version using a perl script ``tools/mk-signature-file``
+3. cmake will also run ``tools/build-extension-update-files`` that will read all the files in ``tools/sigs/pgrouting--<versions>.sig`` and compare them to the current version and generate update script named ``build/lib/pgrouting--<old_version>--<current_version>.sql`` and these files will get installed appropriately with ``sudo make install``.
+4. when we do an official release, we need to also make sure the the final ``build/lib/pgrouting--<version>.sig`` also gets copied and committed into ``tools/sigs/pgrouting--<version>.sig`` so it will be available when we make the next release so we can generate update scripts for that.
+
+## ISSUES and LIMITATIONS
+* the current perl scripts mentioned above do not handle a TYPE definition change with the same name other than to throw and error. We do not check if the column name changes on for column types and this might be an issue.
