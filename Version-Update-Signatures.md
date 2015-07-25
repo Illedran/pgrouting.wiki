@@ -6,4 +6,4 @@ We have a system to automatically track PostgreSQL FUNCTION and TYPE signatures 
 4. when we do an official release, we need to also make sure the the final ``build/lib/pgrouting--<version>.sig`` also gets copied and committed into ``tools/sigs/pgrouting--<version>.sig`` so it will be available when we make the next release so we can generate update scripts for that.
 
 ## ISSUES and LIMITATIONS
-* the current perl scripts mentioned above do not handle a TYPE definition change with the same name other than to throw and error. We do not check if the column name changes on for column types and this might be an issue.
+* the current perl scripts mentioned above do not handle a TYPE definition change with the same TYPE name other than to throw an error. We do not check if the column name changes on for column types and this might be an issue.
