@@ -6,9 +6,9 @@ We have a system to automatically track PostgreSQL FUNCTION and TYPE signatures 
 4. when we do an official release, we need to also make sure the the final ``build/lib/pgrouting--<version>.sig`` also gets copied and committed into ``tools/sigs/pgrouting--<version>.sig`` so it will be available when we make the next release so we can generate update scripts for that.
 
 ## What Do YOU need to do?
-For the most part you do not need to do anything special when you are developing code. The system is automated and runs every time you ``cmake``.
+As a **Developer**, you do not need to do anything special when you are developing code. The system is automated and runs every time you ``cmake``.
 
-If you are the **Release Manager** then you need to perform step 4. above as part of the release process. This should be documented in your Release Plan Checklist.
+If you are the **Release Manager** then you need to perform step 4. above as part of the release process. When you make the final release, the ``build/lib/pgrouting--<versions>.sig`` need to be copied and commited into the ``tools/sigs/`` so it is available for future releases. I added this to the Release Plan Checklist.
 
 ## ISSUES and LIMITATIONS
 * the current perl scripts mentioned above do not handle a TYPE definition change with the same TYPE name other than to throw an error. We do not check if the column name changes on for column types and this might be an issue.
