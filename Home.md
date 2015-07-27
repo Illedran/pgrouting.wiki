@@ -1,6 +1,8 @@
 * [pgRouting Home Page](http://pgrouting.org/)
 * [pgRouting Workshop - Tutorial](http://workshop.pgrouting.org/)
 
+
+[[Notes on Download,Installation and building pgRouting | Notes-on-Download,-Installation-and-building-pgRouting]]
 ## Learning pgRouting
 
 * [[Writing Functions and user contributed functions - GISTS|Third-Party-Resources-and-Writing-functions]]
