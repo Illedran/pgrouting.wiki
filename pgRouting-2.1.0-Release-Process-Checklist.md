@@ -77,7 +77,13 @@ More ideas: https://github.com/postgis/postgis/blob/svn-trunk/HOWTO_RELEASE
 - [ ] Edit VERSION to be "v2.1.0-0-<hash> master"
 - [ ] clean .travis.yml
 - [ ] Build and run final tests and verify version numbers
-- [ ] Copy ``build/lib/pgrouting--<version>.sig`` to ``tools/sigs/pgrouting--<version>.sig`` and add and commit the file (see: [[Version Update Signatures|Version-Update-Signatures]] )
+- [ ] Perform step 4 of [[Version Update Signatures|Version-Update-Signatures]] )
+      ```
+      cp build/lib/pgrouting--2_1.0.sig tools/sigs/pgrouting--2.1.0.sig
+      git add  tools/sigs/pgrouting--2.1.0.sig
+      git commit -a -m 'Add the final version update signatures pgrouting--2.1.0.sig'
+      git push
+      ```
 - [ ] Merge stable release into master and build and test here
 - [ ] Push code and tag to github
 - [ ] Documentation has been build and pushed to gh-pages (also ``index.html`` has been modified)
