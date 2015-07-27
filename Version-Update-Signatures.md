@@ -7,7 +7,7 @@
 original text:
 As a **Developer**, you do not need to do anything special when you are developing code. The system is automated and runs every time you ``cmake``.
 
-- **Release Manager** Before a release:
+- **Release Manager** Before a release (step 4 of how it works):
       ```
       cp build/lib/pgrouting--<versions>.sig tools/sigs/pgrouting--<versions>.sig
       git add  tools/sigs/pgrouting--<versions>.sig
