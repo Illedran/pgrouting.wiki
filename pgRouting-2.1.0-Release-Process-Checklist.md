@@ -80,7 +80,7 @@ More ideas: https://github.com/postgis/postgis/blob/svn-trunk/HOWTO_RELEASE
 - [ ] Perform step 4 of [[Version Update Signatures|Version-Update-Signatures]]
 
       ```
-      cp build/lib/pgrouting--2_1.0.sig tools/sigs/pgrouting--2.1.0.sig
+      cp build/lib/pgrouting--2.1.0.sig tools/sigs/pgrouting--2.1.0.sig
       git add  tools/sigs/pgrouting--2.1.0.sig
       git commit -a -m 'Add the final version update signatures pgrouting--2.1.0.sig'
       git push
