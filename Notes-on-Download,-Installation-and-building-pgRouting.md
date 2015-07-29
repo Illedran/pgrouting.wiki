@@ -9,12 +9,13 @@
 - Installing
 
   - Installing from binaries
+Experimental binaries are available via PostGIS windows build bot - http://postgis.net/windows_downloads
+Production builds are available via EDB Stackbuilder - PostGIS bundle and get installed when you install PostGIS.
 
+  - Issues - 
     For PostgreSQL 64-bit VC++ builds, there is an issue with trsp giving the wrong answer. This issue doesn't seem to exist with the 32-bit builds.  Refer to https://github.com/pgRouting/pgrouting/issues/339 for details
 
-  - Installing from source
 
-    No note has being added
 
 - Building from source
 
