@@ -50,8 +50,8 @@ More ideas: https://github.com/postgis/postgis/blob/svn-trunk/HOWTO_RELEASE
       `git push --tags`
    - [x] Alpha Documentation has been build and pushed to gh-pages (also ``index.html`` has been modified)
    - [x] send announcement to users and dev lists, ask for testers and feedback
-   - [ ] got feedback
-   - [ ] resolved issues
+   - [x] got feedback
+   - [x] resolved issues
    - [ ] repeat alpha2...n as required
 - [ ] beta step
    - [ ] Tag in git as pgrouting-2.1.0-beta1
