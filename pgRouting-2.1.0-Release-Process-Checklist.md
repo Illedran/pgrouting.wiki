@@ -52,13 +52,17 @@ More ideas: https://github.com/postgis/postgis/blob/svn-trunk/HOWTO_RELEASE
    - [x] send announcement to users and dev lists, ask for testers and feedback
    - [x] got feedback
    - [x] resolved issues
-   - [ ] repeat alpha2...n as required
+   - [ ] Inform that beta release is planned for Monday August 3
+         - [ ] dev-list
+         - [ ] users-list
+   - [ ] Finish documentation
 - [ ] beta step
+   - [ ] Beta Documentation has been build and pushed to gh-pages (also ``index.html`` has been modified)
    - [ ] Tag in git as pgrouting-2.1.0-beta1
-
+```
       `git tag -a -m "Create the pgrouting-2.1.0-beta1 tag" pgrouting-2.1.0-beta1`
-
       `git push --tags`
+```
    - [ ] send announcement to users and dev lists, ask for testers and feedback
    - [ ] got feedback
    - [ ] resolved issues
