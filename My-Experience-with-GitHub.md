@@ -2,7 +2,29 @@ The real feeling of being a FOSS4G developer is missing if have not contribute a
 
 I would like to share some of my experience and knowledge which I gathered during the whole process.
 
- 
+Questions before which I always had:
+
+Q1. My idea sounds crap.
+
+Q2. Where shall I go to get some feedback?
+
+Q3. My codes does not look perfectly designed.
+
+Q4. How to deal with this GitHub monster?
+
+What I did
+
+A1. Do some RnD on web-forums to see if there is already a solution or not. But don't waste too much time. Better to dwell into it. But listening to your intuition is also important.
+
+A2. Searched and posted my idea on  gis.stackexchange to see what other people of similar interest has to say about it.
+
+A3. Don't worry about the perfect. Even proprietary packages also keep on releasing improved versions to incorporate best practices and recent developments.
+
+A4. Take some very basic online lessons on git to understand basic idea. I found [link](http://nvie.com/posts/a-successful-git-branching-model/) to be highly informative. Git-Branching-Model printout is always on my office table. Besides, don't worry, other developers will guide you through the process. This is the power of community effort.
+
+How to contribute I you have something really solid?
+
+Create an issue on pgRouting repo about your idea and let the discussion start.
 
 Step by Step processing
 
