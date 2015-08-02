@@ -6,7 +6,7 @@
 
 ## What did i do this week?
 * Compiled and merged the code on master branch.
-* Read the task given by mentor on cost column bug.
+* Read the task given by mentor on cost column bug.[link](https://github.com/sarthak-0415/osm2pgrouting/tree/modify-cost-column/src)
 * Read the code and marked all possible places which could have caused the bug.
 * Tried working on it and ask my doubts.
 * Coded and merged to the upstream branch.
