@@ -15,4 +15,4 @@
 * I have got chicken pox so I might not able to work a lot , but I will work on the same task.
 
 ## Did I meet with any stumbling blocks?
-* No
+* Yes, I am diagnosed with chicken pox so couldnt work much this week, The infection is travelling down my throat, so the condition could get worsen this week
