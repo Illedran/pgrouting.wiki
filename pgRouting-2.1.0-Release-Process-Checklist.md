@@ -98,8 +98,11 @@ More ideas: https://github.com/postgis/postgis/blob/svn-trunk/HOWTO_RELEASE
 - [ ] The source tarball link from Github has been updated in the docs and on the download page
 - [ ] Project website has been updated
 - [ ] Upstream Linux distribution packagers have been notified
-  - who ... Devrim Gunduz <devrim at gunduz (dot) org>
+
+   - who ... 
+   - Devrim Gunduz <devrim at gunduz (dot) org>
    - Daniel -- do you do Ubuntu?  Markus Wanner? 
+   - Mac -- KingChaos - 
 - [ ] Upstream Windows distribution packagers have been notified
   - Regina <lr (at) pcorp (dot) us>
 - [ ] An announcement has been written, reviewed sent to -users, -dev, postgis-users, OSGeo-discuss, OSGeo-Announce mailing list.
