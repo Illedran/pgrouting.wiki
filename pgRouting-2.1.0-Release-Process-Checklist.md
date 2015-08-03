@@ -52,21 +52,19 @@ More ideas: https://github.com/postgis/postgis/blob/svn-trunk/HOWTO_RELEASE
    - [x] send announcement to users and dev lists, ask for testers and feedback
    - [x] got feedback
    - [x] resolved issues
-   - [ ] Send announcement to users and dev lists that beta release is planned for Monday August 3
-   - [ ] Finish documentation
+   - [x] Finish documentation
 - [ ] beta step
-   - [ ] Beta Documentation has been build and pushed to gh-pages (also ``index.html`` has been modified)
    - [ ] Tag in git as v2.1.0-beta
 ```
       git checkout develop
       git tag -a -m "Create the v2.1.0-beta tag" v2.1.0-beta
       git push --tags
 ```
+   - [ ] Beta Documentation has been build and pushed to gh-pages (also ``index.html`` has been modified)
    - [ ] send announcement to users and dev lists, ask for testers and feedback
    - [ ] got feedback
    - [ ] resolved issues
    - [ ] Send announcement to users and dev lists that <release> release is planned for 
-   - [ ] repeat beta2...n as required
 - [ ] RCn step
    - [ ] Tag in git as v2.1.0-RC1
 ```
@@ -77,7 +75,6 @@ More ideas: https://github.com/postgis/postgis/blob/svn-trunk/HOWTO_RELEASE
    - [ ] send announcement to users and dev lists, ask for testers and feedback
    - [ ] got feedback
    - [ ] resolved issues
-   - [ ] repeat RC2...n as required
 - [ ] English documentation issues have being solved
 - [ ] Edit VERSION to be "v2.1.0-0-<hash> master"
 - [ ] clean .travis.yml
