@@ -61,16 +61,18 @@ More ideas: https://github.com/postgis/postgis/blob/svn-trunk/HOWTO_RELEASE
       git push --tags
 ```
    - [x] Beta Documentation has been build and pushed to gh-pages (also ``index.html`` has been modified)
-   - [x] Create the release
+   - [x] Draft and publish a new release on the Github "Release" Page: https://github.com/pgRouting
+/pgrouting/releases
    - [ ] send announcement to users and dev lists, ask for testers and feedback
    - [ ] got feedback
    - [ ] resolved issues
-   - [ ] Send announcement to users and dev lists that <release> release is planned for 
+
+
 - [ ] RCn step
-   - [ ] Tag in git as v2.1.0-RC1
+   - [ ] Tag in git as pgrouting-2.1.0--RCN
 ```
       git checkout develop
-      git tag -a -m "Create the pgrouting-v2.1.0-RC1 tag" pgrouting-v2.1.0-RC1
+      git tag -a -m "Create the pgrouting-2.1.0-RCN tag" pgrouting-2.1.0-RCN
       git push --tags
 ```
    - [ ] send announcement to users and dev lists, ask for testers and feedback
