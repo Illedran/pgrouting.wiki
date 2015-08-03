@@ -19,6 +19,7 @@ More ideas: https://github.com/postgis/postgis/blob/svn-trunk/HOWTO_RELEASE
 - [ ] Push code and tag to github
 - [ ] Documentation has been build and pushed to gh-pages (also ``index.html`` has been modified)
 - [ ] The source tarball link from Github has been updated in the docs and on the download page
+- [ ] Draft abd publish a new release on the Github "Release" Page: https://github.com/pgRouting/pgrouting/releases
 - [ ] Project website has been updated
 - [ ] Upstream Linux distribution packagers have been notified
   - who ...
