@@ -57,7 +57,7 @@ More ideas: https://github.com/postgis/postgis/blob/svn-trunk/HOWTO_RELEASE
    - [ ] Tag in git as v2.1.0-beta
 ```
       git checkout develop
-      git tag -a -m "Create the v2.1.0-beta tag" v2.1.0-beta
+      git tag -a -m "Create the pgrouting-v2.1.0-beta tag" pgrouting-v2.1.0-beta
       git push --tags
 ```
    - [ ] Beta Documentation has been build and pushed to gh-pages (also ``index.html`` has been modified)
@@ -69,7 +69,7 @@ More ideas: https://github.com/postgis/postgis/blob/svn-trunk/HOWTO_RELEASE
    - [ ] Tag in git as v2.1.0-RC1
 ```
       git checkout develop
-      git tag -a -m "Create the v2.1.0-RC1 tag" v2.1.0-RC1
+      git tag -a -m "Create the pgrouting-v2.1.0-RC1 tag" pgrouting-v2.1.0-RC1
       git push --tags
 ```
    - [ ] send announcement to users and dev lists, ask for testers and feedback
