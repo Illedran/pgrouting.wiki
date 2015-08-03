@@ -24,19 +24,21 @@ More ideas: https://github.com/postgis/postgis/blob/svn-trunk/HOWTO_RELEASE
 ```
 - [x] Winnie compiles and tests run
 
-      postGIS  2.1
+      postGIS  2.1, postGIS 2.2.0dev, boost 1.58/1.53
 ```
-                 | gcc481 | gcc48  |
+                 | gcc481 | gcc483 |
       postgreSQL | 32 bit | 64 bit |
       -----------+--------+--------+
             9.3  |ok      | ok     | 
       -----------+--------+--------+
             9.4  |ok      | ok     | 
       -----------+--------+--------+
+       9.5alpha  |ok      | ok     | 
+      -----------+--------+--------+
 ```
 - [x] Mac compiles and tests run
 
-      postgreSQL 9.4, boost 1.98, postGIS OK
+      postgreSQL 9.4, boost 1.58, postGIS OK
 
 
 - [x] CMakeLists.txt has been updated with the correct version number
@@ -96,7 +98,8 @@ More ideas: https://github.com/postgis/postgis/blob/svn-trunk/HOWTO_RELEASE
 - [ ] The source tarball link from Github has been updated in the docs and on the download page
 - [ ] Project website has been updated
 - [ ] Upstream Linux distribution packagers have been notified
-  - who ...
+  - who ... Devrim Gunduz <devrim at gunduz (dot) org>
+   - Daniel -- do you do Ubuntu?  Markus Wanner? 
 - [ ] Upstream Windows distribution packagers have been notified
   - Regina <lr (at) pcorp (dot) us>
 - [ ] An announcement has been written, reviewed sent to -users, -dev, postgis-users, OSGeo-discuss, OSGeo-Announce mailing list.
