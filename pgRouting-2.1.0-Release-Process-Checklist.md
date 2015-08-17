@@ -65,21 +65,27 @@ More ideas: https://github.com/postgis/postgis/blob/svn-trunk/HOWTO_RELEASE
    - [x] Beta Documentation has been build and pushed to gh-pages (also ``index.html`` has been modified)
    - [x] Draft and publish a new release on the Github "Release" Page: https://github.com/pgRouting
 /pgrouting/releases
-   - [ ] send announcement to users and dev lists, ask for testers and feedback
-   - [ ] got feedback
-   - [ ] resolved issues
+   - [x] send announcement to users and dev lists, ask for testers and feedback
+   - [x] got feedback
+   - [x] resolved issues
 
 
 - [ ] RCn step
-   - [ ] Tag in git as pgrouting-2.1.0--RCN
+   - [x] Tag in git as pgrouting-2.1.0--RCN
 ```
       git checkout develop
-      git tag -a -m "Create the pgrouting-2.1.0-RCN tag" pgrouting-2.1.0-RCN
+      vi VERSION
+      (modify to rc1)
+      git tag -a -m "Create the pgrouting-2.1.0-rc1 tag" pgrouting-2.1.0-rc1
       git push --tags
 ```
-   - [ ] send announcement to users and dev lists, ask for testers and feedback
+   - [x] Beta Documentation has been build and pushed to gh-pages (also ``index.html`` has been modified)
+   - [x] Draft and publish a new release on the Github "Release" Page: https://github.com/pgRouting
+   - [x] send announcement to users and dev lists, ask for testers and feedback
    - [ ] got feedback
    - [ ] resolved issues
+
+
 - [ ] English documentation issues have being solved
 - [ ] Edit VERSION to be "v2.1.0-0-<hash> master"
 - [ ] clean .travis.yml
