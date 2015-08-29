@@ -44,7 +44,7 @@ More ideas: https://github.com/postgis/postgis/blob/svn-trunk/HOWTO_RELEASE
 - [x] CMakeLists.txt has been updated with the correct version number
 - [x] An appropriate tag has been created for this release
 
-- [ ] alpha step
+- [x] alpha step
    - [x] Tag in git as pgrouting-2.1.0-alpha1
 
       `git tag -a -m "Create the pgrouting-2.1.0-alpha1 tag" pgrouting-2.1.0-alpha1`
@@ -55,7 +55,7 @@ More ideas: https://github.com/postgis/postgis/blob/svn-trunk/HOWTO_RELEASE
    - [x] got feedback
    - [x] resolved issues
    - [x] Finish documentation
-- [ ] beta step
+- [x] beta step
    - [x] Tag in git as pgrouting-2.1.0-beta
 ```
       git checkout develop
@@ -70,7 +70,7 @@ More ideas: https://github.com/postgis/postgis/blob/svn-trunk/HOWTO_RELEASE
    - [x] resolved issues
 
 
-- [ ] RCn step
+- [x] RC1 step
    - [x] Tag in git as pgrouting-2.1.0--RCN
 ```
       git checkout develop
@@ -82,9 +82,42 @@ More ideas: https://github.com/postgis/postgis/blob/svn-trunk/HOWTO_RELEASE
    - [x] Beta Documentation has been build and pushed to gh-pages (also ``index.html`` has been modified)
    - [x] Draft and publish a new release on the Github "Release" Page: https://github.com/pgRouting
    - [x] send announcement to users and dev lists, ask for testers and feedback
+   - [x] got feedback
+   - [x] resolved issues
+
+- [ ] RC2 step
+   - [x] Tag in git as pgrouting-2.1.0--RC2
+```
+      git checkout develop
+      vi VERSION
+      (modify to rc2)
+      git commit -a -m 'update to VERSIN to rc2'
+      git tag -a -m "Create the pgrouting-2.1.0-rc2 tag" pgrouting-2.1.0-rc2
+      git push --tags
+```
+   - [x] RC2 Documentation has been build and pushed to gh-pages (also ``index.html`` has been modified)
+```
+      git checkout pgrouting-2.1.0-rc2
+      cd build
+      cmake -DWITH_DOC=ON ..
+      make doc
+      cd ..
+      git checkout gh-pages
+      mkdir v2.1.0-rc2
+      # it's the rc2 documentation, but also the latest in develop
+      cp -r build/doc/html/en/* v2.1.0-rc2
+      cp -r build/doc/html/en/* dev
+      vi index.html
+          <edit to add the link to v2.1.0-rc2>
+      git add v2.1.0-rc2
+      git commit -a -m 'added the v2.1.0-rc2 documentation'
+      git push
+      git checkout develop
+```
+   - [x] Draft and publish a new release on the Github [Release](https://github.com/pgRouting/pgrouting/releases) Page:
+   - [x] send announcement to users and dev lists, ask for testers and feedback
    - [ ] got feedback
    - [ ] resolved issues
-
 
 - [ ] English documentation issues have being solved
 - [ ] Edit VERSION to be "v2.1.0-0-<hash> master"
