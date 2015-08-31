@@ -116,6 +116,39 @@ More ideas: https://github.com/postgis/postgis/blob/svn-trunk/HOWTO_RELEASE
 ```
    - [x] Draft and publish a new release on the Github [Release](https://github.com/pgRouting/pgrouting/releases) Page:
    - [x] send announcement to users and dev lists, ask for testers and feedback
+   - [x] got feedback
+   - [x] resolved issues
+- [ ] RC3 step
+   - [x] Tag in git as pgrouting-2.1.0--RC3
+```
+      git checkout develop
+      vi VERSION
+      (modify to rc3)
+      git commit -a -m 'update to VERSION to rc3'
+      git tag -a -m "Create the pgrouting-2.1.0-rc3 tag" pgrouting-2.1.0-rc3
+      git push --tags
+```
+   - [x] RC3 Documentation has been build and pushed to gh-pages (also ``index.html`` has been modified)
+```
+      git checkout pgrouting-2.1.0-rc3
+      cd build
+      cmake -DWITH_DOC=ON ..
+      make doc
+      cd ..
+      git checkout gh-pages
+      mkdir v2.1.0-rc3
+      # it's the rc3 documentation, but also the latest in develop
+      cp -r build/doc/html/en/* v2.1.0-rc3
+      cp -r build/doc/html/en/* dev
+      vi index.html
+          <edit to add the link to v2.1.0-rc3>
+      git add v2.1.0-rc3
+      git commit -a -m 'added the v2.1.0-rc3 documentation'
+      git push
+      git checkout develop
+```
+   - [x] Draft and publish a new release on the Github [Release](https://github.com/pgRouting/pgrouting/releases) Page:
+   - [x] send announcement to users and dev lists, ask for testers and feedback
    - [ ] got feedback
    - [ ] resolved issues
 
