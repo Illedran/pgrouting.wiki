@@ -153,7 +153,7 @@ More ideas: https://github.com/postgis/postgis/blob/svn-trunk/HOWTO_RELEASE
    - [x] resolved issues
 
 **RELEASE OF 2.0.1**
-   - [ ] Tag in git as pgrouting-2.0.1
+   - [x] Tag in git as pgrouting-2.0.1
 ```
       git fetch origin
       git checkout master
@@ -164,11 +164,11 @@ More ideas: https://github.com/postgis/postgis/blob/svn-trunk/HOWTO_RELEASE
       git tag -a -m "Create the pgrouting-2.0.1 tag" pgrouting-2.0.1
       git push --tags
 ```
-   - [ ] Documentation for 2.0.1 didn't change so no need to rebuild
-   - [] Draft and publish a new release on the Github [Release](https://github.com/pgRouting/pgrouting/releases) Page
+   - [x] Documentation for 2.0.1 didn't change so no need to rebuild
+   - [x] Draft and publish a new release on the Github [Release](https://github.com/pgRouting/pgrouting/releases) Page
 
 **RELEASE OF 2.1.0**
-   - [ ] clean .travis.yml
+   - [x] clean .travis.yml
 ```
       git checkout develop
       vi .travis.yml
