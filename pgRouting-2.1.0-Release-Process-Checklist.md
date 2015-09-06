@@ -118,7 +118,7 @@ More ideas: https://github.com/postgis/postgis/blob/svn-trunk/HOWTO_RELEASE
    - [x] send announcement to users and dev lists, ask for testers and feedback
    - [x] got feedback
    - [x] resolved issues
-- [ ] RC3 step
+- [x] RC3 step
    - [x] Tag in git as pgrouting-2.1.0--RC3
 ```
       git checkout develop
@@ -149,24 +149,83 @@ More ideas: https://github.com/postgis/postgis/blob/svn-trunk/HOWTO_RELEASE
 ```
    - [x] Draft and publish a new release on the Github [Release](https://github.com/pgRouting/pgrouting/releases) Page:
    - [x] send announcement to users and dev lists, ask for testers and feedback
-   - [ ] got feedback
-   - [ ] resolved issues
+   - [x] got feedback
+   - [x] resolved issues
 
-- [ ] English documentation issues have being solved
-- [ ] Edit VERSION to be "v2.1.0-0-<hash> master"
-- [ ] clean .travis.yml
+**RELEASE OF 2.0.1**
+   - [ ] Tag in git as pgrouting-2.0.1
+```
+      git fetch origin
+      git checkout master
+      git pull
+      vi VERSION
+      modify to 2.0.1
+      git commit -a -m 'update to VERSION to 2.0.1'
+      git tag -a -m "Create the pgrouting-2.0.1 tag" pgrouting-2.0.1
+      git push --tags
+```
+   - [ ] Documentation for 2.0.1 didn't change so no need to rebuild
+   - [] Draft and publish a new release on the Github [Release](https://github.com/pgRouting/pgrouting/releases) Page
+
+**RELEASE OF 2.1.0**
+   - [ ] clean .travis.yml
+```
+      git checkout develop
+      vi .travis.yml
+          <make it work for master and develop only>
+```
+   - [ ] merge into master
+```
+      git checkout master
+      git merge develop
+```
+
+   - [ ] Update version
+```
+      vi VERSION 
+        <"v2.1.0-0-<hash> master">
+
 - [ ] Build and run final tests and verify version numbers
 - [ ] Perform step 4 of [[Version Update Signatures|Version-Update-Signatures]]
-
       ```
       cp build/lib/pgrouting--2.1.0.sig tools/sigs/pgrouting--2.1.0.sig
       git add  tools/sigs/pgrouting--2.1.0.sig
-      git commit -a -m 'Add the final version update signatures pgrouting--2.1.0.sig'
-      git push
       ```
-- [ ] Merge stable release into master and build and test here
+- [ ] test update
+      ```
+      tools/test-update
+      ```
 - [ ] Push code and tag to github
-- [ ] Documentation has been build and pushed to gh-pages (also ``index.html`` has been modified)
+      ```
+      git commit -a -m 'update VERSION to final release 2.1.0'
+      git tag -a -m "Create the pgrouting-2.1.0 tag" pgrouting-2.1.0
+      git push --tags
+      ```
+   - [] Draft and publish a new release on the Github [Release](https://github.com/pgRouting/pgrouting/releases) Page
+
+   - [ ] Final release documentation has been build and pushed to gh-pages (also ``index.html`` has been modified)
+```
+      git checkout pgrouting-2.1.0
+      cd build
+      #build all the documentation, not only the html.
+      cmake -DWITH_DOC=ON ..
+      make doc
+      cd ..
+      git checkout gh-pages
+      mkdir v2.1.0
+      # it's the final documentation, but only English documentation. html, pdf & (MAN?)
+      cp -r build/doc/html/en/* 2.1
+      # And also the one in dev (only english html)
+      cp -r build/doc/html/en/* dev  
+      vi index.html
+          <edit to add the link to 2.1>
+          <remove the links to the pre-releases documentation>
+      git add 2.1
+      git commit -a -m 'added the v2.1 documentation'
+      git push
+      git checkout master
+```
+
 - [ ] The source tarball link from Github has been updated in the docs and on the download page
 - [ ] Project website has been updated
 - [ ] Upstream Linux distribution packagers have been notified
