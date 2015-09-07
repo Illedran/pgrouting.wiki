@@ -174,49 +174,53 @@ More ideas: https://github.com/postgis/postgis/blob/svn-trunk/HOWTO_RELEASE
       vi .travis.yml
           <make it work for master and develop only>
 ```
-   - [ ] merge into master
-```
-      git checkout master
-      git merge develop
-```
 
-   - [ ] Update version
-```
-      vi VERSION 
-        <"v2.1.0-0-<hash> master">
 
-- [ ] Build and run final tests and verify version numbers
-- [ ] Perform step 4 of [[Version Update Signatures|Version-Update-Signatures]]
+- [x] Build and run final tests and verify version numbers
+      ```
+      tools/test-update
+      tools/test-runner
+      ```
+
+- [x] Perform step 4 of [[Version Update Signatures|Version-Update-Signatures]]
       ```
       cp build/lib/pgrouting--2.1.0.sig tools/sigs/pgrouting--2.1.0.sig
       git add  tools/sigs/pgrouting--2.1.0.sig
+      git commit -a -m 'added 2.1.0 signatures'
+      git push
       ```
-- [ ] test update
-      ```
-      tools/test-update
-      ```
-- [ ] Push code and tag to github
+
+- [x] get the commit(hash) number
+```
+  git log
+```
+
+- [x] Update hash# and branch
+```
+      vi VERSION 
+        <"pgRouting-2.1.0-0-<hash> master">
+- [x] Push code and tag to github
       ```
       git commit -a -m 'update VERSION to final release 2.1.0'
+      git push
+      git stash
       git tag -a -m "Create the pgrouting-2.1.0 tag" pgrouting-2.1.0
       git push --tags
       ```
-   - [] Draft and publish a new release on the Github [Release](https://github.com/pgRouting/pgrouting/releases) Page
 
-   - [ ] Final release documentation has been build and pushed to gh-pages (also ``index.html`` has been modified)
+
+   - [x] Final release documentation has been build and pushed to gh-pages (also ``index.html`` has been modified)
 ```
       git checkout pgrouting-2.1.0
       cd build
-      #build all the documentation, not only the html.
+      #build all the documentation, not only the html. (but I don't know how to build latex)
       cmake -DWITH_DOC=ON ..
       make doc
       cd ..
       git checkout gh-pages
-      mkdir v2.1.0
+      mkdir 2.1
       # it's the final documentation, but only English documentation. html, pdf & (MAN?)
       cp -r build/doc/html/en/* 2.1
-      # And also the one in dev (only english html)
-      cp -r build/doc/html/en/* dev  
       vi index.html
           <edit to add the link to 2.1>
           <remove the links to the pre-releases documentation>
@@ -226,7 +230,22 @@ More ideas: https://github.com/postgis/postgis/blob/svn-trunk/HOWTO_RELEASE
       git checkout master
 ```
 
-- [ ] The source tarball link from Github has been updated in the docs and on the download page
+- [x] merge into master
+```
+      git checkout master
+      git merge pgrouting-2.1.0
+```
+
+- [x] Draft and publish a new release on the Github [Release](https://github.com/pgRouting/pgrouting/releases) Page. Include
+      - [x] The contents of the news
+      - [x] link to the documentation
+- [x] change develop to be develop of nex version
+   - [x] go thru all the sql files and make it with next library version: 2.2
+
+- [x] The source tarball link from Github has been updated in the documentation and on the download page
+   - [x] in the documentation
+   - [x] in the download page
+
 - [ ] Project website has been updated
 - [ ] Upstream Linux distribution packagers have been notified
 
