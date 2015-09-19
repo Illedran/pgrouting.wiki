@@ -64,6 +64,10 @@ Production builds are available via EDB Stackbuilder - PostGIS bundle and get in
 
     No note has being added
 
+- Japanese original version
+
+    here goes japanese original version
+
 ## FreeBSD
 - Downloading
 
