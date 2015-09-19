@@ -60,7 +60,7 @@ clone pgrouting
 git clone https://github.com/pgRouting/pgrouting
 ```
 insstall boost
-http://www.boost.org/doc/libs/1_59_0/more/getting_started/unix-variants.html
+[installation guidline](http://www.boost.org/doc/libs/1_59_0/more/getting_started/unix-variants.html)
 
 - Downloading
 
