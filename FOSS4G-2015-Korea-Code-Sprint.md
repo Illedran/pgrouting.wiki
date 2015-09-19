@@ -1,4 +1,4 @@
-# Yoichi's work
+# Kim's work
 
 # Vicky's work
 You need to have preinstalled:
