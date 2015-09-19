@@ -1,5 +1,8 @@
 # Kim's work
 
+# Mezene Worku
+
+
 # Vicky's work
 You need to have preinstalled:
   - postgreSQL
