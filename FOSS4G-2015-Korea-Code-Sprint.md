@@ -5,7 +5,7 @@
    - I am trying to install pgRouting version 2.1. 
    - I already installed PostgreSQL 9.4 & PostGIS 2.1.8. 
    - The documentation says pgRouting comes bundled with PostGIS. 
-   - But the version installed is pgRouting 2.0; I need the 2.1 version and now Working on it!!
+   - But the version installed is pgRouting 2.0; I need the 2.1 version and now am working on it!!
 
 # Vicky's work
 You need to have preinstalled:
