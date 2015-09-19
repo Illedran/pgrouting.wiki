@@ -46,6 +46,18 @@ Production builds are available via EDB Stackbuilder - PostGIS bundle and get in
 
 
 ## RHEL/CentOS/Fedora
+
+make sure you have git
+```
+git --version
+```
+
+clone pgrouting
+
+```
+git clone https://github.com/pgRouting/pgrouting
+```
+
 - Downloading
 
   No note has being added
