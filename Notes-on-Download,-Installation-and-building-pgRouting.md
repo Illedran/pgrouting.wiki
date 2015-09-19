@@ -46,21 +46,6 @@ Production builds are available via EDB Stackbuilder - PostGIS bundle and get in
 
 
 ## RHEL/CentOS/Fedora
-You need to have preinstalled:
-  - postgreSQL
-  - postGIS
-
-make sure you have git
-```
-git --version
-```
-
-clone pgrouting
-```
-git clone https://github.com/pgRouting/pgrouting
-```
-insstall boost
-[installation guidline](http://www.boost.org/doc/libs/1_59_0/more/getting_started/unix-variants.html)
 
 - Downloading
 
