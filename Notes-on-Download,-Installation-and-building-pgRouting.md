@@ -64,7 +64,7 @@ Production builds are available via EDB Stackbuilder - PostGIS bundle and get in
             yum install epel-release
     
 
-    2. Install PostgreSQL and PostGIS accordingly [this](https://trac.osgeo.org/postgis/wiki/UsersWikiPostGIS21CentOS6pgdg) instruction.
+    2. Install PostgreSQL and PostGIS according to [this](https://trac.osgeo.org/postgis/wiki/UsersWikiPostGIS21CentOS6pgdg) instruction.
 
     3. Install appropriate version of CGAL:
 
