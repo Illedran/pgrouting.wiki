@@ -55,7 +55,25 @@ Production builds are available via EDB Stackbuilder - PostGIS bundle and get in
 
   - Installing from binaries
 
-    No note has being added
+    The following instructions are for **RHEL/CentOS 6**.
+    
+    1. Add repositories for dependencies:
+    
+            wget http://repo.enetres.net/enetres.repo -O /etc/yum.repos.d/enetres.repo
+            wget http://nextgis.ru/programs/centos/nextgis.repo -O /etc/yum.repos.d/nextgis.repo
+            yum install epel-release
+    
+
+    2. Install PostgreSQL and PostGIS accordingly [this](https://trac.osgeo.org/postgis/wiki/UsersWikiPostGIS21CentOS6pgdg) instruction.
+
+    3. Install appropriate version of CGAL:
+
+            yum localinstall ftp://ftp5.gwdg.de/pub/opensuse/repositories/Application:/Geo/CentOS_6/x86_64/libCGAL10-4.5.1-22.1.x86_64.rpm
+
+    4. Install pgRouting:
+
+            yum install pgrouting_94
+
 
   - Installing from source
 
