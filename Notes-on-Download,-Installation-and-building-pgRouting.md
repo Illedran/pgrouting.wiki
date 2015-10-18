@@ -71,9 +71,9 @@ Production builds are available via EDB Stackbuilder - PostGIS bundle and get in
 
     2. Install PostgreSQL and PostGIS according to [this](https://trac.osgeo.org/postgis/wiki/UsersWikiPostGIS21CentOS6pgdg) instruction.
 
-    3. Install appropriate version of CGAL:
+    3. Install CGAL:
 
-            yum install ftp://ftp5.gwdg.de/pub/opensuse/repositories/Application:/Geo/CentOS_6/x86_64/libCGAL10-4.5.1-22.1.x86_64.rpm
+            yum install libCGAL10
 
     4. Install pgRouting:
 
