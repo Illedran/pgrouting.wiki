@@ -53,10 +53,15 @@ Production builds are available via EDB Stackbuilder - PostGIS bundle and get in
 
 - Installing
 
-  - Installing from binaries
+- Installing from binaries
+
+
+    Packaged by:
+      - Denis Rykov
+      - Maxim Dubinin
 
     The following instructions are for **RHEL/CentOS 6**.
-    
+
     1. Add repositories for dependencies:
     
             wget http://repo.enetres.net/enetres.repo -O /etc/yum.repos.d/enetres.repo
@@ -75,7 +80,7 @@ Production builds are available via EDB Stackbuilder - PostGIS bundle and get in
             yum install pgrouting_94
 
 
-  - Installing from source
+- Installing from source
 
     No note has being added
 
