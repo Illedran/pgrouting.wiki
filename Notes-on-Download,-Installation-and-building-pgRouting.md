@@ -57,8 +57,7 @@ Production builds are available via EDB Stackbuilder - PostGIS bundle and get in
 
 
     Packaged by:
-      - Denis Rykov
-      - Maxim Dubinin
+      - Denis Rykov, Maxim Dubinin [NextGIS](http://nextgis.com)
 
     The following instructions are for **RHEL/CentOS 6**.
 
@@ -78,7 +77,8 @@ Production builds are available via EDB Stackbuilder - PostGIS bundle and get in
     4. Install pgRouting:
 
             yum install pgrouting_94
-
+    
+    More info (and packages for CentOS) can be found [here](https://github.com/nextgis/gis_packages_centos/wiki/Using-this-repo).
 
 - Installing from source
 
