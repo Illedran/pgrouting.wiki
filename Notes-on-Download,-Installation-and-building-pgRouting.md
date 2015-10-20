@@ -57,7 +57,7 @@ Production builds are available via EDB Stackbuilder - PostGIS bundle and get in
 
 
     Packaged by:
-      - Denis Rykov, Maxim Dubinin [NextGIS](http://nextgis.com)
+      - Denis Rykov, Maxim Dubinin ([NextGIS](http://nextgis.com))
 
     The following instructions are for **RHEL/CentOS 6**.
 
