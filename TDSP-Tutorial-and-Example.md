@@ -4,6 +4,8 @@ Compile and install the code from the github gsoc-tdsp branch.
 
 **This project was built against pgRouting 1.x and will need some work to convert it to compile under the 2.0, 2.1, or 2.2 build structure.**
 
+**It does compile using Boost 1.43**
+
 ```sql
         cmake -DWITH_DD=ON
         sudo make install
