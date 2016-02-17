@@ -28,7 +28,7 @@ To give you an idea about possible pgRouting GSoC topics:
 
 * Stephen Woodbridge: https://github.com/woodbri Mentor/co-mentored in 2009, 2010, 2011, 2012, 2013, 2014
 * Daniel Kastl: https://github.com/dkastl Mentor/co-mentored in 2009, 2010, 2011, 2012, 2013, 2014, 2015
-* Vicky Vergara: https://github.com/cvvergara 2015
+* Vicky Vergara: https://github.com/cvvergara Mentor/co-mentored in 2015
 
 ## Completed in prior years
 * Network Partitioning implemented in GSoC 2013.
