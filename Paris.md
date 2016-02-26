@@ -1,4 +1,14 @@
- I achieved quit an advanced graph processing method using combination of pgpointcloud, postgis, pgrouting, networkx, scikit learn, postgis topology.
+# PARIS
+
+## code & requirements
+###the code
+https://gist.github.com/Remi-C/85b32364a1e8b33af006
+### depends on python functions in rc_lib:
+rc_lib: https://github.com/Remi-C/PPPP_utilities
+
+## Not the 7 bridges problem
+
+I achieved quit an advanced graph processing method using combination of pgpointcloud, postgis, pgrouting, networkx, scikit learn, postgis topology.
 
 I put it here as example so other people using pgrouting may know that is can be used for advanced stuff, all within the database.
 
