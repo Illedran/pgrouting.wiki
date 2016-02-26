@@ -11,7 +11,7 @@
 
 ## Using pgRrouting
 
-* [[Paris]] By @Remi-C
+* [[Paris]] By [Remi-C](https://github.com/Remi-C)
 
 
 ## Development
