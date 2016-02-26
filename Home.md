@@ -4,11 +4,15 @@
 
 [[Notes on Download,Installation and building pgRouting | Notes-on-Download,-Installation-and-building-pgRouting]]
 
-[[FOSS4G2015 Korea Code Sprint | FOSS4G-2015-Korea-Code-Sprint]]
 
 ## Learning pgRouting
 
 * [[Writing Functions and user contributed functions - GISTS|Third-Party-Resources-and-Writing-functions]]
+
+## Using pgRrouting
+
+* [[Paris]]
+
 
 ## Development
 * [[Developer - Getting Started|Developer---Getting-Started]]
@@ -66,6 +70,10 @@
 * [[Driving Direction Instructions|Driving-Direction-Instructions]]
 * [[Working with OSM Data|Working-with-OSM-Data]]
 * [[Handling-parallels-after-getting-a-path-(pgr_ksp-focus)]]
+
+### FOSS4G
+
+[[FOSS4G2015 Korea Code Sprint | FOSS4G-2015-Korea-Code-Sprint]]
 
 ### Google Summer of Code
 
