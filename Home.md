@@ -22,6 +22,11 @@
 * [[pgRouting Release Process Checklist|pgRouting-Release-Process-Checklist-TEMPLATE]]
 * [[Future Planning and Refactoring]]
 
+### 2.2
+
+* [[2.2 Development Plan|2.2-Development-Plan]]
+* [[pgRouting-2.2.0-Release-Process-Checklist]]
+
 ### 2.1
 
 * [[2.1 Development Plan|2.1-Development-Plan]]
