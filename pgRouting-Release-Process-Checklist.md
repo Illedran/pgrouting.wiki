@@ -1,11 +1,5 @@
 This page hopefully documents that things that need to get done to make a product release.
 
-**TODO: We need to add missing steps, and add details for how to do each step.**
-
-More ideas: https://github.com/postgis/postgis/blob/svn-trunk/HOWTO_RELEASE
-
-This page hopefully documents that things that need to get done to make a product release.
-
 **TODO: If needed, add missing steps, and add details for how to do each step.**
 
 More ideas: https://github.com/postgis/postgis/blob/svn-trunk/HOWTO_RELEASE
