@@ -5,39 +5,38 @@ This page hopefully documents that things that need to get done to make a produc
 More ideas: https://github.com/postgis/postgis/blob/svn-trunk/HOWTO_RELEASE
 
 - [ ] Hopefully the release goals have been set and completed
-- [ ] Create/update the change log for Version 2.1.0
-- [ ] Create/update the NEWS
-- [ ] Edit doc/test/utilities-any.rest and update version numbers
-- [ ] Edit doc/index.html.in and add new release to it, remove obsolete stuff
-- [ ] Travis compiles and tests run (with gcc 4.6.3)
-```
-                   postGIS
-      postgreSQL |  2.0  | 2.1 | 2.2
-      -----------+-------+-----+------
-            9.1  |     |   |
-      -----------+-------+-----+------
-            9.2  |     |   |
-      -----------+-------+-----+------
-            9.3  |     |   |
-      -----------+-------+-----+------
-            9.4  |     |   |
-      -----------+-------+-----+------
-            9.5  |     |   |
-```
-- [ ] Winnie compiles and tests run
+- [x] Create/update the change log for Version 2.1.0
+- [x] Create/update the NEWS
+- [x] Edit doc/test/utilities-any.rest and update version numbers
+- [x] Edit doc/index.html.in and add new release to it, remove obsolete stuff
+- [ ] Develop: Travis compiles and tests run (with gcc 4.8.3)
 
-      postGIS  2.1, postGIS 2.2.0dev, boost 1.58/1.53
-```
-                 | gcc481 | gcc483 |
-      postgreSQL | 32 bit | 64 bit |
-      -----------+--------+--------+
-            9.3  |ok      | ok     | 
-      -----------+--------+--------+
-            9.4  |ok      | ok     | 
-      -----------+--------+--------+
-            9.5  |ok      | ok     | 
-      -----------+--------+--------+
-```
+
+OS | postgreSQL & postGis | status
+-----------|-------|----
+Trusty   |  9.1 & 2.1 | --
+Trusty   |  9.2 & 2.1 | --
+Trusty   |  9.3 & 2.1 | --
+Trusty   |  9.4 & 2.1 | --
+Trusty   |  9.5 & 2.2 | --
+Precise   |  9.1 & 2.1 | --
+Precise   |  9.2 & 2.1 | --
+Precise   |  9.3 & 2.1 | --
+Precise   |  9.4 & 2.1 | --
+Precise   |  9.5 & 2.1 | --
+
+
+- [ ] Jenkins: Winnie compiles and tests run (postGIS 2.2.0 on develop)
+
+BITS | postgreSQL| status
+-----------|-------|----
+32   |  9.3  | --
+32   |  9.4  | --
+32   |  9.5| --
+64   |  9.3  | --
+64   |  9.4  | --
+64   |  9.5  | --
+
 - [ ] Mac compiles and tests run
 
       postgreSQL 9.4, boost 1.58, postGIS OK
