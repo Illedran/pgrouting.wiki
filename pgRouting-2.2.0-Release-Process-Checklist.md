@@ -16,11 +16,11 @@ More ideas: https://github.com/postgis/postgis/blob/svn-trunk/HOWTO_RELEASE
 
 OS | postgreSQL & postGis | status
 -----------|-------|----
-Trusty   |  9.1 & 2.1 | --
-Trusty   |  9.2 & 2.1 | --
-Trusty   |  9.3 & 2.1 | --
-Trusty   |  9.4 & 2.1 | --
-Trusty   |  9.5 & 2.2 | --
+Trusty   |  9.1 & 2.1 | OK
+Trusty   |  9.2 & 2.1 | OK
+Trusty   |  9.3 & 2.1 | OK
+Trusty   |  9.4 & 2.1 | OK
+Trusty   |  9.5 & 2.2 | OK
 Precise   |  9.1 & 2.1 | OK
 Precise   |  9.2 & 2.1 | OK
 Precise   |  9.3 & 2.1 | OK
