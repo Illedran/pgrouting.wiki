@@ -28,6 +28,8 @@ Precise   |  9.5 & 2.1 | --
 
 - [ ] Jenkins: Winnie compiles and tests run (postGIS 2.2.0 on develop)
 
+http://winnie.postgis.net:1500/view/pgRouting/job/pgRouting_matrix_branch_develop/
+
 BITS | postgreSQL| status
 -----------|-------|----
 32   |  9.3  | --
