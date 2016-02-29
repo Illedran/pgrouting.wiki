@@ -11,6 +11,7 @@ More ideas: https://github.com/postgis/postgis/blob/svn-trunk/HOWTO_RELEASE
 - [x] Edit doc/index.html.in and add new release to it, remove obsolete stuff
 - [ ] Develop: Travis compiles and tests run (with gcc 4.8.3)
 
+[[precise | https://travis-ci.org/pgRouting/pgrouting/jobs/112660038]]
 
 OS | postgreSQL & postGis | status
 -----------|-------|----
@@ -19,11 +20,11 @@ Trusty   |  9.2 & 2.1 | --
 Trusty   |  9.3 & 2.1 | --
 Trusty   |  9.4 & 2.1 | --
 Trusty   |  9.5 & 2.2 | --
-Precise   |  9.1 & 2.1 | --
-Precise   |  9.2 & 2.1 | --
-Precise   |  9.3 & 2.1 | --
-Precise   |  9.4 & 2.1 | --
-Precise   |  9.5 & 2.1 | --
+Precise   |  9.1 & 2.1 | OK
+Precise   |  9.2 & 2.1 | OK
+Precise   |  9.3 & 2.1 | OK
+Precise   |  9.4 & 2.1 | OK
+Precise   |  9.5 & 2.1 | OK
 
 
 - [ ] Jenkins: Winnie compiles and tests run (postGIS 2.2.0 on develop)
