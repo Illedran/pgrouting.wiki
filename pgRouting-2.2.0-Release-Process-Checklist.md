@@ -12,6 +12,7 @@ More ideas: https://github.com/postgis/postgis/blob/svn-trunk/HOWTO_RELEASE
 - [ ] Develop: Travis compiles and tests run (with gcc 4.8.3)
 
 [[precise | https://travis-ci.org/pgRouting/pgrouting/jobs/112660038]]
+[[Trusty | https://travis-ci.org/pgRouting/pgrouting/builds/112677637]]
 
 OS | postgreSQL & postGis | status
 -----------|-------|----
