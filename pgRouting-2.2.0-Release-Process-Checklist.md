@@ -9,7 +9,7 @@ More ideas: https://github.com/postgis/postgis/blob/svn-trunk/HOWTO_RELEASE
 - [x] Create/update the NEWS
 - [x] Edit doc/test/utilities-any.rest and update version numbers
 - [x] Edit doc/index.html.in and add new release to it, remove obsolete stuff
-- [ ] Develop: Travis compiles and tests run (with gcc 4.8.3)
+- [x] Develop: Travis compiles and tests run (with gcc 4.8.3)
 
 [[precise | https://travis-ci.org/pgRouting/pgrouting/jobs/112660038]]
 [[Trusty | https://travis-ci.org/pgRouting/pgrouting/builds/112677637]]
@@ -43,7 +43,7 @@ BITS | postgreSQL| status
 
 - [ ] Mac compiles and tests run
 
-      postgreSQL 9.4, boost 1.58, postGIS OK
+      postgreSQL 9.4, boost 1.58, postGIS 
 
 
 - [ ] CMakeLists.txt has been updated with the correct version number
