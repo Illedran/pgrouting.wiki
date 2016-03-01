@@ -46,16 +46,16 @@ BITS | postgreSQL| status
       postgreSQL 9.4, boost 1.58, postGIS 
 
 
-- [ ] CMakeLists.txt has been updated with the correct version number
-- [ ] An appropriate tag has been created for this release
+- [x] CMakeLists.txt has been updated with the correct version number
+- [x] An appropriate tag has been created for this release
 
 - [ ] alpha step
-   - [ ] Tag in git as pgrouting-2.2.0-alpha1
+   - [x] Tag in git as pgrouting-2.2.0-alpha1
 
-      `git tag -a -m "Create the pgrouting-2.2.0-alpha1 tag" pgrouting-2.2.0-alpha1`
+      `git tag -a -m "Create the pgrouting-2.2.0-alpha tag" pgrouting-2.2.0-alpha`
 
       `git push --tags`
-   - [ ] Alpha Documentation has been build and pushed to gh-pages (also ``index.html`` has been modified)
+   - [x] Alpha Documentation has been build and pushed to gh-pages (also ``index.html`` has been modified)
    - [ ] send announcement to users and dev lists, ask for testers and feedback
    - [ ] got feedback
    - [ ] resolved issues
