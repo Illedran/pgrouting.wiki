@@ -41,9 +41,9 @@ BITS | postgreSQL| status
 64   |  9.4  | --
 64   |  9.5  | --
 
-- [ ] Mac compiles and tests run
+- [ ] Mac compiles and tests run, NEED RO FIND A TESTER
 
-      postgreSQL 9.4, boost 1.58, postGIS 
+      postgreSQL 9.?, boost 1.?, postGIS 2.?
 
 
 - [x] CMakeLists.txt has been updated with the correct version number
@@ -56,19 +56,19 @@ BITS | postgreSQL| status
 
       `git push --tags`
    - [x] Alpha Documentation has been build and pushed to gh-pages (also ``index.html`` has been modified)
-   - [ ] send announcement to users and dev lists, ask for testers and feedback
-   - [ ] got feedback
-   - [ ] resolved issues
+   - [x] send announcement to users and dev lists, ask for testers and feedback
+   - [x] got feedback
+   - [x] resolved issues
    - [ ] Finish documentation
-- [ ] beta step
-   - [ ] Tag in git as pgrouting-2.2.0-beta
+- [ ] beta1 step
+   - [x] Tag in git as pgrouting-2.2.0-beta1
 ```
       git checkout develop
-      git tag -a -m "Create the pgrouting-2.2.0-beta tag" pgrouting-2.2.0-beta
+      git tag -a -m "Create the pgrouting-2.2.0-beta1 tag" pgrouting-2.2.0-beta1
       git push --tags
 ```
-   - [ ] Beta Documentation has been build and pushed to gh-pages (also ``index.html`` has been modified)
-   - [ ] Draft and publish a new release on the Github "Release" Page: https://github.com/pgRouting
+   - [x] Beta Documentation has been build and pushed to gh-pages (also ``index.html`` has been modified)
+   - [x] Draft and publish a new release on the Github "Release" Page: https://github.com/pgRouting
 /pgrouting/releases
    - [ ] send announcement to users and dev lists, ask for testers and feedback
    - [ ] got feedback
