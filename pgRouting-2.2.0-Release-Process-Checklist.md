@@ -49,8 +49,8 @@ BITS | postgreSQL| status
 - [x] CMakeLists.txt has been updated with the correct version number
 - [x] An appropriate tag has been created for this release
 
-- [ ] alpha step
-   - [x] Tag in git as pgrouting-2.2.0-alpha1
+# alpha step
+   - [x] Tag in git as pgrouting-2.2.0-alpha
 
       `git tag -a -m "Create the pgrouting-2.2.0-alpha tag" pgrouting-2.2.0-alpha`
 
@@ -59,15 +59,15 @@ BITS | postgreSQL| status
    - [x] send announcement to users and dev lists, ask for testers and feedback
    - [x] got feedback
    - [x] resolved issues
-   - [ ] Finish documentation
-- [ ] beta1 step
+  
+# beta1 step
    - [x] Tag in git as pgrouting-2.2.0-beta1
 ```
       git checkout develop
       git tag -a -m "Create the pgrouting-2.2.0-beta1 tag" pgrouting-2.2.0-beta1
       git push --tags
 ```
-   - [x] Beta Documentation has been build and pushed to gh-pages (also ``index.html`` has been modified)
+   - [x] Beta1 Documentation has been build and pushed to gh-pages (also ``index.html`` has been modified)
    - [x] Draft and publish a new release on the Github "Release" Page: https://github.com/pgRouting
 /pgrouting/releases
    - [ ] send announcement to users and dev lists, ask for testers and feedback
@@ -75,7 +75,7 @@ BITS | postgreSQL| status
    - [ ] resolved issues
 
 
-- [ ] RC1 step
+#  RC1 step
    - [ ] Tag in git as pgrouting-2.2.0--RCN
 ```
       git checkout develop
