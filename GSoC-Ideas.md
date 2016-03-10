@@ -1,4 +1,4 @@
-So you are interested in becoming a Google Summer of Code student, This is great! but what should you do to improve your changes of being selected? We recommend reading [THIS](https://wiki.osgeo.org/wiki/Google_Summer_of_Code_Recommendations_for_Students) to start with.
+So you are interested in becoming a Google Summer of Code student, This is great! but what should you do to improve your chances of being selected? We recommend reading [THIS](https://wiki.osgeo.org/wiki/Google_Summer_of_Code_Recommendations_for_Students) to start with.
 
 * Remember to be proactive
 * Pick a bug or ask for one and work on fixing it so you learn the product and development environment
