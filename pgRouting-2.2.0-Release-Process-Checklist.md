@@ -41,7 +41,7 @@ BITS | postgreSQL| status
 64   |  9.4  | --
 64   |  9.5  | --
 
-- [ ] Mac compiles and tests run, NEED RO FIND A TESTER
+- [ ] Mac compiles and tests run, NEED TO FIND A TESTER
 
       postgreSQL 9.?, boost 1.?, postGIS 2.?
 
@@ -70,9 +70,24 @@ BITS | postgreSQL| status
    - [x] Beta1 Documentation has been build and pushed to gh-pages (also ``index.html`` has been modified)
    - [x] Draft and publish a new release on the Github "Release" Page: https://github.com/pgRouting
 /pgrouting/releases
+   - [x] send announcement to users and dev lists, ask for testers and feedback
+   - [x] got feedback
+   - [x] resolved issues
+
+# beta2 step
+   - [x] Tag in git as pgrouting-2.2.0-beta2
+```
+      git checkout develop
+      git tag -a -m "Create the pgrouting-2.2.0-beta2 tag" pgrouting-2.2.0-beta2
+      git push --tags
+```
+   - [x] Beta1 Documentation has been build and pushed to gh-pages (also ``index.html`` has been modified)
+   - [x] Draft and publish a new release on the Github "Release" Page: https://github.com/pgRouting
+/pgrouting/releases
    - [ ] send announcement to users and dev lists, ask for testers and feedback
    - [ ] got feedback
    - [ ] resolved issues
+
 
 
 #  RC1 step
