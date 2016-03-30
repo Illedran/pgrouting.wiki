@@ -84,23 +84,23 @@ BITS | postgreSQL| status
    - [x] Beta1 Documentation has been build and pushed to gh-pages (also ``index.html`` has been modified)
    - [x] Draft and publish a new release on the Github "Release" Page: https://github.com/pgRouting
 /pgrouting/releases
-   - [ ] send announcement to users and dev lists, ask for testers and feedback
-   - [ ] got feedback
-   - [ ] resolved issues
+   - [x] send announcement to users and dev lists, ask for testers and feedback
+   - [x] got feedback
+   - [x] resolved issues
 
 
 
 #  RC1 step
-   - [ ] Tag in git as pgrouting-2.2.0--RCN
+   - [x] Tag in git as pgrouting-2.2.0--RC1
 ```
       git checkout develop
       vi VERSION
       (modify to rc1)
-      git tag -a -m "Create the pgrouting-2.2.0-rc1 tag" pgrouting-2.2.0-rc1
+      git tag -a -m "Create the pgrouting-2.2.0-RC1 tag" pgrouting-2.2.0-RC1
       git push --tags
 ```
-   - [ ] Beta Documentation has been build and pushed to gh-pages (also ``index.html`` has been modified)
-   - [ ] Draft and publish a new release on the Github "Release" Page: https://github.com/pgRouting
+   - [x] RC1 Documentation has been build and pushed to gh-pages (also ``index.html`` has been modified)
+   - [x] Draft and publish a new release on the Github "Release" Page: https://github.com/pgRouting
    - [ ] send announcement to users and dev lists, ask for testers and feedback
    - [ ] got feedback
    - [ ] resolved issues
