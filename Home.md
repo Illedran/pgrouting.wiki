@@ -71,6 +71,7 @@
 
 ## Other topics
 
+* [Contraction](https://github.com/sankepallyrohithreddy/pgrouting/wiki/Contraction)
 * [[Create Topology With Z Levels at Intersections|Create-Topology-With-Z-Levels-at-Intersections]]
 * [[Driving Direction Instructions|Driving-Direction-Instructions]]
 * [[Working with OSM Data|Working-with-OSM-Data]]
