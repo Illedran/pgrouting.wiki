@@ -7,6 +7,10 @@
 | Reproduce examples | - |
 
 # C++ Styling & STL
-https://www.youtube.com/watch?v=eidEEmGLQcU
-https://www.youtube.com/watch?v=86xWVb4XIyE
-https://www.youtube.com/watch?v=0iWb_qi2-uI
+
+
+CppCon 2015: Michael VanLoon “STL Algorithms in Action” https://www.youtube.com/watch?v=eidEEmGLQcU
+
+Bjarne Stroustrup - The Essence of C++ https://www.youtube.com/watch?v=86xWVb4XIyE
+
+Bjarne Stroustrup: C++11 Style https://www.youtube.com/watch?v=0iWb_qi2-uI
