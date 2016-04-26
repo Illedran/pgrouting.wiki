@@ -11,12 +11,12 @@
 ## Important dates
 | Day(s) | - 
 | -------------------------------------- | --------- |
-| 04/25  | Liberation Day (National holiday) |
+| 04/25  | Liberation Day (National holiday) - no coding |
 | 05/23 | Coding starts |
-| 06/02 | Republic Day (National holiday) |
-| 06/06 - 06/12 | Finals week |
+| 06/02 | Republic Day (National holiday) - no coding |
+| 06/06 - 06/12 | Finals week - no coding  |
 | 06/20 - 06/27 | Midterm evaluation |
-| 01/08 - 07/08 | Holidays (also, birthday on the 1st) |
+| 01/08 - 07/08 | Holidays (also, birthday on the 1st) - no coding  |
 | 08/15 - 08/23 | Submissions |
 | 08/23 - 08/29 | Final evaluation |
 
