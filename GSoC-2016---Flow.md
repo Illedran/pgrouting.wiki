@@ -8,13 +8,17 @@
 | Reproduce examples | - |
 
 # Calendar
-
+## Important dates
 | Day(s) | - 
 | -------------------------------------- | --------- |
 | 04/25  | Liberation Day (National holiday) |
-| 02/06 | Republic Day (National holiday) |
+| 05/23 | Coding starts |
+| 06/02 | Republic Day (National holiday) |
 | 06/06 - 06/12 | Finals week |
+| 06/20 - 06/27 | Midterm evaluation |
 | 01/08 - 07/08 | Holidays (also, birthday on the 1st) |
+| 08/15 - 08/23 | Submissions |
+| 08/23 - 08/29 | Final evaluation |
 
 # C++ Styling & STL
 
