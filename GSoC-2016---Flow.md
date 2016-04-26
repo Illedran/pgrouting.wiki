@@ -1,13 +1,22 @@
-# 04/25
+# 04/26 ...
 | Task | Status
 | -------------------------------------- | --------- |
-| Reorganizing dev environment & my workstation | - |
+| Reorganizing dev environment & my workstation | 90% |
+| Watch videos (see below) | - |
 | Write report on videos | - |
 | Read docs of Boost Graph Library | - |
 | Reproduce examples | - |
 
-# C++ Styling & STL
+# Calendar
 
+| Day(s) | - 
+| -------------------------------------- | --------- |
+| 04/25  | Liberation Day (National holiday) |
+| 02/06 | Republic Day (National holiday) |
+| 06/06 - 06/12 | Finals week |
+| 01/08 - 07/08 | Holidays (also, birthday on the 1st) |
+
+# C++ Styling & STL
 
 CppCon 2015: Michael VanLoon “STL Algorithms in Action” https://www.youtube.com/watch?v=eidEEmGLQcU
 
