@@ -1,4 +1,5 @@
-# 04/26 ...
+# Plans
+## 04/26
 | Task | Status
 | -------------------------------------- | --------- |
 | Reorganizing dev environment & my workstation | 90% |
