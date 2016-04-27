@@ -7,7 +7,7 @@
 | Write report on videos | WIP |
 | Read docs of Boost Graph Library | - |
 | Reproduce examples | - |
-| Rewrite GSoC abstract | - |
+| Rewrite abstract | - |
 
 # Calendar
 ## Important dates
