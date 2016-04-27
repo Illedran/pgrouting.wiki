@@ -13,14 +13,14 @@
 ## Important dates
 | Day(s) | - 
 | -------------------------------------- | --------- |
-| 04/25  | Liberation Day (National holiday) - no coding |
-| 05/23 | Coding starts |
-| 06/02 | Republic Day (National holiday) - no coding |
-| 06/06 - 06/12 | Finals week - no coding  |
-| 06/20 - 06/27 | Midterm evaluation |
-| 01/08 - 07/08 | Holidays (also, birthday on the 1st) - no coding  |
-| 08/15 - 08/23 | Submissions |
-| 08/23 - 08/29 | Final evaluation |
+| Apr 25  | Liberation Day (National holiday) - no coding |
+| May 23 | Coding starts |
+| Jun 02 | Republic Day (National holiday) - no coding |
+| Jun 06 - Jun 12 | Finals week - no coding  |
+| Jun 20 - Jun 27 | Midterm evaluation |
+| Aug 01 - Aug 07 | Holidays (also, birthday on the 1st) - no coding  |
+| Aug 15 - Aug 23 | Submissions |
+| Aug 23 - Aug 29 | Final evaluation |
 
 # C++ Styling & STL
 
