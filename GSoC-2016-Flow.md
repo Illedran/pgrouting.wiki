@@ -41,7 +41,7 @@
 | Jun 28 - Jul 12 | Task 2 |
 | Jul 13 - Jul 31 | Task 3 |
 | Aug 01 - Aug 07 | Holidays (also, birthday on the 1st) - no coding  |
-| Aug 08 - Aug 18 | Finishing up, writing tests, fixing bugs... |
+| Aug 08 - Aug 18 | Writing tests, fixing bugs... |
 | Aug 15 - Aug 23 | Submissions |
 | Aug 23 - Aug 29 | Final evaluation |
 
