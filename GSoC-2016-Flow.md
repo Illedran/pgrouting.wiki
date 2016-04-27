@@ -3,8 +3,8 @@
 | Task | Status
 | -------------------------------------- | --------- |
 | Reorganizing dev environment & my workstation | DONE |
-| Watch videos (see below) | Work in progres... |
-| Write report on videos | Work in progres... |
+| Watch videos (see below) | Work in progress |
+| Write report on videos | Work in progress |
 | Read docs of Boost Graph Library | - |
 | Reproduce examples | - |
 | Rewrite abstract | - |
