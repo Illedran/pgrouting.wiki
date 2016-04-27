@@ -1,4 +1,4 @@
-# Gsoc 2016: Flow Algorithms
+# GSoC 2016: Flow Algorithms
 
 ## Table of Contents
 * [April-24](#april-24)
@@ -36,8 +36,12 @@
 | May 23 - Jun 05 | Coding starts - Task 1 |
 | Jun 02 | Republic Day (National holiday) - no coding |
 | Jun 06 - Jun 12 | Finals week - no coding  |
+| Jun 13 - Jun 20 | Finishing up Task 1  |
 | Jun 20 - Jun 27 | Midterm evaluation |
+| Jun 28 - Jul 12 | Task 2 |
+| Jul 13 - Jul 31 | Task 3 |
 | Aug 01 - Aug 07 | Holidays (also, birthday on the 1st) - no coding  |
+| Aug 08 - Aug 18 | Finishing up, writing tests, fixing bugs... |
 | Aug 15 - Aug 23 | Submissions |
 | Aug 23 - Aug 29 | Final evaluation |
 
