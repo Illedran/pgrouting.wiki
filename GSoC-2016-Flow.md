@@ -32,7 +32,6 @@
 
 | Day(s) | - 
 | -------------------------------------- | --------- |
-
 | Apr 25  | Liberation Day (National holiday) - no coding |
 | May 23 - Jun 05 | Coding starts - Task 1 |
 | Jun 02 | Republic Day (National holiday) - no coding |
