@@ -2,11 +2,12 @@
 ## 04/26
 | Task | Status
 | -------------------------------------- | --------- |
-| Reorganizing dev environment & my workstation | 90% |
-| Watch videos (see below) | - |
-| Write report on videos | - |
+| Reorganizing dev environment & my workstation | DONE |
+| Watch videos (see below) | WIP |
+| Write report on videos | WIP |
 | Read docs of Boost Graph Library | - |
 | Reproduce examples | - |
+| Rewrite GSoC abstract | - |
 
 # Calendar
 ## Important dates
