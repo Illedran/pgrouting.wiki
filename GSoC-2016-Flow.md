@@ -25,7 +25,7 @@
 | Reproduce examples | - |
 | Rewrite abstract | DONE |
 
-# Calendar/Timeline 
+# Calendar
 ## Important dates
 
 (see application down for tentative task description)
