@@ -1,10 +1,19 @@
 # GSoC 2016: Flow Algorithms
 
+Abstract
+This project aims to add functionality in order to solve the maximum flow problem in pgRouting.
+
+A flow network is a directed graph where each edge has a capacity and a flow. The flow through an edge must not exceed the capacity of the edge. Additionally, the incoming and outgoing flow of a node must be equal except the for source which only has outgoing flow, and the destination(sink) which only has incoming flow.
+
+Flow algorithms have several other applications in network routing, delivery & transportation, circulation and more.
+
+For more info, see my [application](https://summerofcode.withgoogle.com/serve/4991956757250048/).
+
 ## Table of Contents
 * [April-24](#april-24)
 * [Calendar](#calendar)
 * [References](#references)
-
+* [Reports] (#reports)
 
 # Plans
 
@@ -44,6 +53,8 @@
 | Aug 08 - Aug 14 | Writing tests, fixing bugs... |
 | Aug 15 - Aug 23 | Submissions |
 | Aug 23 - Aug 29 | Final evaluation |
+
+# Reports
 
 # References
 
