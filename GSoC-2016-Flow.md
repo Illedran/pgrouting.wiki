@@ -57,6 +57,10 @@ For more info, see my [application](https://summerofcode.withgoogle.com/serve/49
 
 # Reports
 
+
+### Mini-report/thoughts on C++ videos:
+Lots of very interesting things in the STL one. The partial_sort vs nth_element + sort example got me thinking: I studied the [quickselect](https://en.wikipedia.org/wiki/Quickselect) implementation to solve the problem and was curious whether the STL actually uses it. Turns out it actually uses [introselect](https://en.wikipedia.org/wiki/Introselect) which switches between the good average performance algorithm and the best worst performance algorithm.
+
 # References
 
 * My GSoC application - https://summerofcode.withgoogle.com/serve/4991956757250048/
