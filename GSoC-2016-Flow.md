@@ -29,7 +29,7 @@ For more info, see my [application](https://summerofcode.withgoogle.com/serve/49
 | Task | Status
 | -------------------------------------- | --------- |
 | Reorganizing dev environment & my workstation | DONE |
-| Watch videos (see below) | Work in progress |
+| Watch videos (see below) | Work in progress 2/3 |
 | Write report on videos | Work in progress |
 | Read docs of Boost Graph Library | - |
 | Reproduce examples | - |
@@ -38,7 +38,7 @@ For more info, see my [application](https://summerofcode.withgoogle.com/serve/49
 # Calendar
 ## Important dates
 
-(see application down for tentative task description)
+(see application for tentative task description)
 
 | Day(s) | - 
 | -------------------------------------- | --------- |
