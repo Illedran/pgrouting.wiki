@@ -24,8 +24,6 @@ For more info, see my [application](https://summerofcode.withgoogle.com/serve/49
 * overall STATUS: PENDING
 * Completed Date:
 
-
-
 | Task | Status
 | -------------------------------------- | --------- |
 | Reorganizing dev environment & my workstation | DONE |
@@ -35,7 +33,8 @@ For more info, see my [application](https://summerofcode.withgoogle.com/serve/49
 | Reproduce examples | DONE |
 | Rewrite abstract | DONE |
 
-The max flow algorithms in Boost follow the DIMACS 
+The max flow algorithms in Boost follow the [DIMACS max flow problem specification](http://lpsolve.sourceforge.net/5.5/DIMACS_maxf.htm). I reproduced the examples found [here](https://github.com/boostorg/graph/tree/master/example).
+Also found this for generating input data: [genrmf](http://www.informatik.uni-trier.de/~naeher/Professur/research/generators/maxflow/genrmf/index.html)
 
 # Calendar
 ## Important dates
