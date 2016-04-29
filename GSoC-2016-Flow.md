@@ -11,12 +11,23 @@ For more info, see my [application](https://summerofcode.withgoogle.com/serve/49
 
 ## Table of Contents
 * [Plans] (#plans)
+    * [April-29](#april-29)
     * [April-24](#april-24)
 * [Calendar](#calendar)
 * [References](#references)
 * [Reports] (#reports)
 
 # Plans
+
+## April 29
+* Plan date: April-29
+* overall STATUS: PENDING
+* Completed Date:
+
+| Task | Status
+| -------------------------------------- | --------- |
+| Test [genrmf](http://www.informatik.uni-trier.de/~naeher/Professur/research/generators/maxflow/genrmf/index.html) | - |
+| Find a way to visualize input & results | - |
 
 ## April 24
 
@@ -33,7 +44,8 @@ For more info, see my [application](https://summerofcode.withgoogle.com/serve/49
 | Reproduce examples | DONE |
 | Rewrite abstract | DONE |
 
-The max flow algorithms in Boost follow the [DIMACS max flow problem specification](http://lpsolve.sourceforge.net/5.5/DIMACS_maxf.htm). I reproduced the examples found [here](https://github.com/boostorg/graph/tree/master/example).
+The max flow algorithms in Boost follow the [DIMACS max flow problem specification](http://lpsolve.sourceforge.net/5.5/DIMACS_maxf.htm). I reproduced the examples found [here](https://github.com/boostorg/graph/tree/master/example), scroll down to max_flow.
+
 Also found this for generating input data: [genrmf](http://www.informatik.uni-trier.de/~naeher/Professur/research/generators/maxflow/genrmf/index.html)
 
 # Calendar
