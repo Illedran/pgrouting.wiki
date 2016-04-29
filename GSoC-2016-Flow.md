@@ -30,10 +30,12 @@ For more info, see my [application](https://summerofcode.withgoogle.com/serve/49
 | -------------------------------------- | --------- |
 | Reorganizing dev environment & my workstation | DONE |
 | Watch videos (see below) | Work in progress 2/3 |
-| Write report on videos | Work in progress |
-| Read docs of Boost Graph Library | - |
-| Reproduce examples | - |
+| [Write report on videos](https://github.com/Illedran/pgrouting/wiki/GSoC-2016-Flow/_edit#mini-reportthoughts-on-c-videos) | Work in progress |
+| Read docs of Boost Graph Library | DONE |
+| Reproduce examples | DONE |
 | Rewrite abstract | DONE |
+
+The max flow algorithms in Boost follow the DIMACS 
 
 # Calendar
 ## Important dates
