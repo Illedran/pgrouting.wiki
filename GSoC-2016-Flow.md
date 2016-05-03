@@ -38,8 +38,8 @@ For more info, see my [application](https://summerofcode.withgoogle.com/serve/49
 | Task | Status
 | -------------------------------------- | --------- |
 | Reorganizing dev environment & my workstation | DONE |
-| Watch videos (see below) | Work in progress 2/3 |
-| [Write report on videos](https://github.com/Illedran/pgrouting/wiki/GSoC-2016-Flow#mini-reportthoughts-on-c-videos) | Work in progress |
+| Watch videos (see below) | DONE |
+| [Write report on videos](https://github.com/Illedran/pgrouting/wiki/GSoC-2016-Flow#mini-reportthoughts-on-c-videos) | DONE |
 | Read docs of Boost Graph Library | DONE |
 | Reproduce examples | DONE |
 | Rewrite abstract | DONE |
@@ -73,6 +73,9 @@ Also found this for generating input data: [genrmf](http://www.informatik.uni-tr
 
 ### Mini-report/thoughts on C++ videos:
 Lots of very interesting things in the STL one. The partial_sort vs nth_element + sort example got me thinking: I studied the [quickselect](https://en.wikipedia.org/wiki/Quickselect) implementation to solve the problem and was curious whether the STL actually uses it. Turns out it actually uses [introselect](https://en.wikipedia.org/wiki/Introselect) which switches between the good average performance algorithm and the best worst performance algorithm.
+
+Other stuff:
+[Move constructors](http://en.cppreference.com/w/cpp/language/move_constructor)
 
 # References
 
