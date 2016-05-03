@@ -20,20 +20,20 @@ For more info, see my [application](https://summerofcode.withgoogle.com/serve/49
 # Plans
 
 ## April 29
-* Plan date: April-29
+* Plan date: April 29
 * overall STATUS: PENDING
 * Completed Date:
 
 | Task | Status
 | -------------------------------------- | --------- |
-| Test [genrmf](http://www.informatik.uni-trier.de/~naeher/Professur/research/generators/maxflow/genrmf/index.html) | - |
+| Test [genrmf](http://www.informatik.uni-trier.de/~naeher/Professur/research/generators/maxflow/genrmf/index.html) | DONE |
 | Find a way to visualize input & results | - |
 
 ## April 24
 
-* Plan date: April-24
-* overall STATUS: PENDING
-* Completed Date:
+* Plan date: April 24
+* overall STATUS: DONE
+* Completed Date: May 2
 
 | Task | Status
 | -------------------------------------- | --------- |
