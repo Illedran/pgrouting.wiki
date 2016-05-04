@@ -28,6 +28,7 @@ For more info, see my [application](https://summerofcode.withgoogle.com/serve/49
 | -------------------------------------- | --------- |
 | Test [genrmf](http://www.informatik.uni-trier.de/~naeher/Professur/research/generators/maxflow/genrmf/index.html) | DONE |
 | Find a way to visualize input & results | - |
+| Fix docs on 2.2 | - |
 
 ## April 24
 
