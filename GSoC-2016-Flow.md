@@ -28,7 +28,16 @@ For more info, see my [application](https://summerofcode.withgoogle.com/serve/49
 | -------------------------------------- | --------- |
 | Test [genrmf](http://www.informatik.uni-trier.de/~naeher/Professur/research/generators/maxflow/genrmf/index.html) | DONE |
 | Find a way to visualize input & results | - |
-| Fix docs on 2.2 | - |
+| Work on [issue #555](https://github.com/pgRouting/pgrouting/issues/555) | DONE |
+
+| Issue 555 | Status
+| -------------------------------------- | --------- |
+| Create branch hotFix/issue555 | DONE |
+| Modify documentation file: pgr_analyzeGraph.rst | DONE |
+| Push & pull request | DONE |
+| Wait for merge | DONE |
+| Generate updated documentation | DONE |
+| Update documentation on gh_pages | - |
 
 ## April 24
 
