@@ -29,7 +29,7 @@ For more info, see my [application](https://summerofcode.withgoogle.com/serve/49
 | Test [genrmf](http://www.informatik.uni-trier.de/~naeher/Professur/research/generators/maxflow/genrmf/index.html) | DONE |
 | Find a way to visualize input & results | - |
 | Work on [issue #555](https://github.com/pgRouting/pgrouting/issues/555) | DONE |
-| Created [issue #556](https://github.com/pgRouting/pgrouting/issues/559) | DONE |
+| Created [issue #559](https://github.com/pgRouting/pgrouting/issues/559) | DONE |
 
 | Issue 555 | Status
 | -------------------------------------- | --------- |
