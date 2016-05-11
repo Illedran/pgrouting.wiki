@@ -11,23 +11,32 @@ For more info, see my [application](https://summerofcode.withgoogle.com/serve/49
 
 ## Table of Contents
 * [Plans] (#plans)
-    * [April-29](#april-29)
-    * [April-24](#april-24)
+    * [May 11](#may-11)
+    * [April 29](#april-29)
+    * [April 24](#april-24)
 * [Calendar](#calendar)
 * [References](#references)
 * [Reports] (#reports)
 
 # Plans
 
-## April 29
-* Plan date: April 29
+## May 11
+* Plan date: May 11
 * overall STATUS: PENDING
 * Completed Date:
 
 | Task | Status
 | -------------------------------------- | --------- |
-| Test [genrmf](http://www.informatik.uni-trier.de/~naeher/Professur/research/generators/maxflow/genrmf/index.html) | DONE |
 | Find a way to visualize input & results | - |
+
+## April 29
+* Plan date: April 29
+* overall STATUS: DONE
+* Completed Date: May 11
+
+| Task | Status
+| -------------------------------------- | --------- |
+| Test [genrmf](http://www.informatik.uni-trier.de/~naeher/Professur/research/generators/maxflow/genrmf/index.html) | DONE |
 | Work on [issue #555](https://github.com/pgRouting/pgrouting/issues/555) | DONE |
 | Created [issue #559](https://github.com/pgRouting/pgrouting/issues/559) | DONE |
 
@@ -38,7 +47,7 @@ For more info, see my [application](https://summerofcode.withgoogle.com/serve/49
 | Push & pull request | DONE |
 | Wait for merge | DONE |
 | Generate updated documentation | DONE |
-| Update documentation on gh_pages | - |
+| Update documentation on gh_pages | DONE |
 
 ## April 24
 
