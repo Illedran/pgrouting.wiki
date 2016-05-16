@@ -28,6 +28,7 @@ For more info, see my [application](https://summerofcode.withgoogle.com/serve/49
 | Task | Status
 | -------------------------------------- | --------- |
 | Find a way to visualize input & results | - |
+| Update branches | DONE |
 
 ## April 29
 * Plan date: April 29
