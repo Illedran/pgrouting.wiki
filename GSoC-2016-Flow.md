@@ -19,15 +19,24 @@ For more info, see my [application](https://summerofcode.withgoogle.com/serve/49
 * [Reports] (#reports)
 
 # Plans
-
-## May 11
-* Plan date: May 11
+## May 16
+* Plan date: May 16
 * overall STATUS: PENDING
-* Completed Date:
+* Completed Date: 
 
 | Task | Status
 | -------------------------------------- | --------- |
-| Find a way to visualize input & results | - |
+| Flow function signatures | [www.graphviz.org](DONE) |
+| Real data example | - | 
+
+## May 11
+* Plan date: May 11
+* overall STATUS: DONE
+* Completed Date: May 16
+
+| Task | Status
+| -------------------------------------- | --------- |
+| Find a way to visualize input & results | [www.graphviz.org](DONE) |
 | Update branches | DONE |
 
 ## April 29
