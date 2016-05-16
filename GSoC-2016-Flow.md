@@ -26,7 +26,7 @@ For more info, see my [application](https://summerofcode.withgoogle.com/serve/49
 
 | Task | Status
 | -------------------------------------- | --------- |
-| Flow function signatures | [www.graphviz.org](DONE) |
+| Flow function signatures | - |
 | Real data example | - | 
 
 ## May 11
@@ -36,7 +36,7 @@ For more info, see my [application](https://summerofcode.withgoogle.com/serve/49
 
 | Task | Status
 | -------------------------------------- | --------- |
-| Find a way to visualize input & results | [www.graphviz.org](DONE) |
+| Find a way to visualize input & results | [DONE](www.graphviz.org) |
 | Update branches | DONE |
 
 ## April 29
