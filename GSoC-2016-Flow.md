@@ -27,8 +27,10 @@ For more info, see my [application](https://summerofcode.withgoogle.com/serve/49
 
 | Task | Status
 | -------------------------------------- | --------- |
-| Flow function signatures | - |
-| Real data example | - | 
+| Flow function signatures | DONE |
+| Real data example | IN PROGRESS | 
+| Create documentation | IN PROGRESS |
+| Code template | IN PROGRESS |
 
 ## May 11
 * Plan date: May 11
