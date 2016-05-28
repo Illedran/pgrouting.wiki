@@ -23,12 +23,15 @@ For more info, see my [application](https://summerofcode.withgoogle.com/serve/49
 # Reports
 ## Week 1
 1) What did you get done this week?
-I created a working example using the sample data using an implementation from Boost. Documentation, tests are still a work in progress.
+
+I created a working example using the sample data using an implementation from Boost. I also started working on documentation, but that is a still a work in progress.
 
 2) What do you plan on doing next week?
-Clean up code, finish the documentation and possibly add more implementations.
+
+Clean code, continue the documentation and possibly add different implementations offered from Boost.
 
 3) Are you blocked on anything?
+
 Nope.
 
 # Plans
