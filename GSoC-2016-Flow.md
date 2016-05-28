@@ -10,6 +10,7 @@ Flow algorithms have several other applications in network routing, delivery & t
 For more info, see my [application](https://summerofcode.withgoogle.com/serve/4991956757250048/).
 
 ## Table of Contents
+* [Weekly Reports] ($weekly-reports)
 * [Plans] (#plans)
     * [May 16](#may-16)
     * [May 11](#may-11)
@@ -18,6 +19,17 @@ For more info, see my [application](https://summerofcode.withgoogle.com/serve/49
 * [Calendar](#calendar)
 * [References](#references)
 * [Reports] (#reports)
+
+# Reports
+## Week 1
+1) What did you get done this week?
+I created a working example using the sample data using an implementation from Boost. Documentation, tests are still a work in progress.
+
+2) What do you plan on doing next week?
+Clean up code, finish the documentation and possibly add more implementations.
+
+3) Are you blocked on anything?
+Nope.
 
 # Plans
 ## May 16
