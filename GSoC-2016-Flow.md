@@ -28,9 +28,11 @@ For more info, please contact me!
 I implemented an additional wrapper using Boost and wrote some tests. I cleaned up/refactored some of the code, in particular the common library between all the implementations(the one that handles creating the graph and returning the results).
 
 2) What do you plan on doing next week?
+
 As written in my application, next week I won't be able to work as much due to finals at my university. However, I think I can manage to add the last implementation from Boost.
 
 3) Are you blocked on anything?
+
 No, but I need to learn how to write the documentation more efficiently.
 
 ## Week 1
