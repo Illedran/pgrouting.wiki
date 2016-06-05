@@ -35,19 +35,32 @@ Clean code, continue the documentation and possibly add different implementation
 Nope.
 
 # Plans
-## May 16
-* Plan date: May 16
-* overall STATUS: PENDING
+## June 5
+* Plan date: June 5
+* overall STATUS: Pending
 * Completed Date: 
 
 | Task | Status
 | -------------------------------------- | --------- |
+| Code refactoring | DONE |
+| Created implementation #2 (edmonds-karp) | DONE |
+| Work on docs... | IN PROGRESS |
+| Default maxflow implementation in SQL | DONE |
+| Create tests | DONE |
+
+## May 16
+* Plan date: May 16
+* overall STATUS: DONE
+* Completed Date: June 5
+
+| Task | Status
+| -------------------------------------- | --------- |
 | Flow function signatures | DONE |
-| Real data example | IN PROGRESS | 
-| Create documentation | IN PROGRESS |
+| Created implementation #1 (push-relabel) | DONE |
+| Real data example | DONE(using sample data) | 
+| Create initial documentation | DONE |
 | Code template | DONE |
 | Create example | DONE |
-| Create tests | ... |
 
 ## May 11
 * Plan date: May 11
