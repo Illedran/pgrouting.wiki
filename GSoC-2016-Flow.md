@@ -10,7 +10,7 @@ Flow algorithms have several other applications in network routing, delivery & t
 For more info, see my [application](https://summerofcode.withgoogle.com/serve/4991956757250048/).
 
 ## Table of Contents
-* [Weekly Reports] ($weekly-reports)
+* [Reports] (#reports)
 * [Plans] (#plans)
     * [May 16](#may-16)
     * [May 11](#may-11)
