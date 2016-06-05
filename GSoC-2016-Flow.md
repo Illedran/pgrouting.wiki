@@ -7,7 +7,7 @@ A flow network is a directed graph where each edge has a capacity and a flow. Th
 
 Flow algorithms have several other applications in network routing, delivery & transportation, circulation and more.
 
-For more info, see my [application](https://summerofcode.withgoogle.com/serve/4991956757250048/).
+For more info, please contact me!
 
 ## Table of Contents
 * [Reports] (#reports)
