@@ -12,6 +12,7 @@ For more info, please contact me!
 ## Table of Contents
 * [Reports] (#reports)
 * [Plans] (#plans)
+    * [June 5](#june-5)
     * [May 16](#may-16)
     * [May 11](#may-11)
     * [April 29](#april-29)
@@ -54,7 +55,8 @@ Nope.
 | Task | Status
 | -------------------------------------- | --------- |
 | Code refactoring | DONE |
-| Created implementation #2 (edmonds-karp) | DONE |
+| Create implementation #3 (boykov-kolmogorov) | ... |
+| Create implementation #2 (edmonds-karp) | DONE |
 | Work on docs... | IN PROGRESS |
 | Default maxflow implementation in SQL | DONE |
 | Create tests | DONE |
