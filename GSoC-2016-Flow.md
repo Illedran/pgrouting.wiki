@@ -22,6 +22,21 @@ For more info, please contact me!
 * [Reports] (#reports)
 
 # Reports
+
+## Week 3
+
+1) What did you get done this week?
+
+As said in my last report, I did not have time to work as much due to my finals. I managed to add the code for the last maximum flow implementation but I still have to fix some details in the PostgreSQL functions.
+
+2) What do you plan on doing next week?
+
+Next week will be the last one before the mid term assessments. I plan to fix what I said above, finish the documentation and discuss with my mentors about any improvement to the code, tests, etc...
+
+3) Are you blocked on anything?
+
+No.
+
 ## Week 2
 1) What did you get done this week?
 
