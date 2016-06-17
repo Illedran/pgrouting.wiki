@@ -64,6 +64,17 @@ Clean code, continue the documentation and possibly add different implementation
 Nope.
 
 # Plans
+## June 17
+* Plan date: June 17
+* overall STATUS: Pending
+* Completed Date: 
+
+| Task | Status
+| -------------------------------------- | --------- |
+| Split SQL files into one for each implementation | - |
+| Add tests for 3rd implementation | - |
+| Camel case function names | - |
+
 ## June 5
 * Plan date: June 5
 * overall STATUS: Pending
@@ -72,7 +83,7 @@ Nope.
 | Task | Status
 | -------------------------------------- | --------- |
 | Code refactoring | DONE |
-| Create implementation #3 (boykov-kolmogorov) | ... |
+| Create implementation #3 (boykov-kolmogorov) | DONE |
 | Create implementation #2 (edmonds-karp) | DONE |
 | Work on docs... | IN PROGRESS |
 | Default maxflow implementation in SQL | DONE |
