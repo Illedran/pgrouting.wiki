@@ -77,8 +77,8 @@ Nope.
 
 ## June 5
 * Plan date: June 5
-* overall STATUS: Pending
-* Completed Date: 
+* overall STATUS: Done 
+* Completed Date: June 17
 
 | Task | Status
 | -------------------------------------- | --------- |
