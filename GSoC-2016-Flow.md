@@ -12,6 +12,7 @@ For more info, please contact me!
 ## Table of Contents
 * [Reports] (#reports)
 * [Plans] (#plans)
+    * [June 17](#june-17)
     * [June 5](#june-5)
     * [May 16](#may-16)
     * [May 11](#may-11)
