@@ -24,6 +24,20 @@ For more info, please contact me!
 
 # Reports
 
+## Week 4
+
+1) What did you get done this week?
+
+This week was spent adding the code for the last implementation for maximum flow (Boykov-Kolmogorov) offered by Boost and refactoring a bit some of the code after some discussions with my mentors. The rest of the time was spent adding documentation.
+
+2) What do you plan on doing next week?
+
+Now that all the implementations and the base of the documentation is down, I can actually start writing some applications. I also think it could be useful to have some more different sample data in order to show off the algorithms.
+
+3) Are you blocked on anything?
+
+No.
+
 ## Week 3
 
 1) What did you get done this week?
@@ -72,9 +86,10 @@ Nope.
 
 | Task | Status
 | -------------------------------------- | --------- |
-| Split SQL files into one for each implementation | - |
+| Split SQL files into one for each implementation | DONE |
 | Add tests for 3rd implementation | - |
-| Camel case function names | - |
+| Camel case function names | DONE |
+| Merge develop and Windows branches | DONE |
 
 ## June 5
 * Plan date: June 5
