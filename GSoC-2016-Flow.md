@@ -25,6 +25,18 @@ For more info, please contact me!
 
 # Reports
 
+## Week 5
+
+1) What did you get done this week?
+
+This week I created some additional sample data in order to better show off the functionality of flow algorithms. I also started to try writing some PgTAP tests but I am going to need help to check exactly what I need to test, how, etc... I also created a function that calculates the max flow for multiple sources/sinks.
+
+2) What do you plan on doing next week?
+While creating the multiple source/sink version I realized that maybe the current function signatures I have planned have not been so good. I want to discuss this with my mentors and possibly have only one function with the implementation as a parameter. Once that is done, I can move on to writing the documentation and other implementations.
+
+3) Are you blocked on anything?
+I am going to ask for help about writing the PgTAP tests in this coming week.
+
 ## Week 4
 
 1) What did you get done this week?
