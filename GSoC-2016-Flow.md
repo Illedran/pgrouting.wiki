@@ -12,6 +12,7 @@ For more info, please contact me!
 ## Table of Contents
 * [Reports] (#reports)
 * [Plans] (#plans)
+    * [June 26](#june-26)
     * [June 17](#june-17)
     * [June 5](#june-5)
     * [May 16](#may-16)
@@ -79,15 +80,27 @@ Clean code, continue the documentation and possibly add different implementation
 Nope.
 
 # Plans
-## June 17
-* Plan date: June 17
+## June 26
+* Plan date: June 26
 * overall STATUS: Pending
 * Completed Date: 
 
 | Task | Status
 | -------------------------------------- | --------- |
+| Do sample application with multi source/sink | DONE |
+| Discuss function signatures with mentors | ... |
+
+
+
+## June 17
+* Plan date: June 17
+* overall STATUS: Done
+* Completed Date: June 26
+
+| Task | Status
+| -------------------------------------- | --------- |
 | Split SQL files into one for each implementation | DONE |
-| Add tests for 3rd implementation | - |
+| Add tests for 3rd implementation | DONE |
 | Camel case function names | DONE |
 | Merge develop and Windows branches | DONE |
 
