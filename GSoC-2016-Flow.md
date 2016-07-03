@@ -25,6 +25,17 @@ For more info, please contact me!
 
 # Reports
 
+## Week 6
+
+1) What did you get done this week?
+I created all the possible signatures for one to one, one to many, many to one and many to many versions of the maximum flow algorithms. Additionally, some major internal code revision happened which led to a lot less code duplication, more clarity and higher maintainability. I added an additional function from boost that calculated the maximum cardinality matching in a graph.
+
+2) What do you plan on doing next week?
+Due to the code changes, some of the documentation will have to change. Additionally, I need to write some more for the new function and also write tests for all of this: I plan to work on this next week.
+
+3) Are you blocked on anything?
+No.
+
 ## Week 5
 
 1) What did you get done this week?
