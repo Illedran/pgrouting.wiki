@@ -27,23 +27,29 @@ For more info, please contact me!
 ## Week 7
 
 1) What did you get done this week?
+
 This week I wrote some documentation and examples for some of the signatures I mentioned last week. I also added another application that calculates the number of edge disjoint paths between two vertices. Currently, this only calculates the number of paths and not all the edges of the paths through the graph. This is a possible addition I am looking into. I also refactored the signature of the maximum cardinality matching function to include a parameter for directed/undirected graphs.
 
 2) What do you plan on doing next week?
+
 Now that the majority of the code is written, I want to focus on the documentation, a lot of which is still missing. I am also interested in looking into automating tests using PgTAP.
 
 3) Are you blocked on anything?
+
 No.
 
 ## Week 6
 
 1) What did you get done this week?
+
 I created all the possible signatures for one to one, one to many, many to one and many to many versions of the maximum flow algorithms. Additionally, some major internal code revision happened which led to a lot less code duplication, more clarity and higher maintainability. I added an additional function from boost that calculated the maximum cardinality matching in a graph.
 
 2) What do you plan on doing next week?
+
 Due to the code changes, some of the documentation will have to change. Additionally, I need to write some more for the new function and also write tests for all of this: I plan to work on this next week.
 
 3) Are you blocked on anything?
+
 No.
 
 ## Week 5
@@ -53,9 +59,11 @@ No.
 This week I created some additional sample data in order to better show off the functionality of flow algorithms. I also started to try writing some PgTAP tests but I am going to need help to check exactly what I need to test, how, etc... I also created a function that calculates the max flow for multiple sources/sinks.
 
 2) What do you plan on doing next week?
+
 While creating the multiple source/sink version I realized that maybe the current function signatures I have planned have not been so good. I want to discuss this with my mentors and possibly have only one function with the implementation as a parameter. Once that is done, I can move on to writing the documentation and other implementations.
 
 3) Are you blocked on anything?
+
 I am going to ask for help about writing the PgTAP tests in this coming week.
 
 ## Week 4
