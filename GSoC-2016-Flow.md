@@ -121,6 +121,20 @@ Clean code, continue the documentation and possibly add different implementation
 Nope.
 
 # Plans
+## July 12
+* Plan date: July 12
+* overall STATUS: Pending
+* Completed Date: 
+
+| Task | Status
+| -------------------------------------- | --------- |
+| Write docs | IN PROGRESS |
+| Discuss "basic" edge for function signatues | DONE |
+| Refactor maximum cardinality matching | DONE |
+| Added edge disjoint paths function | DONE |
+| Edge disjoint paths one/many to many/one | DONE |
+| Write automated tests with PgTAP | ... |
+
 ## June 26
 * Plan date: June 26
 * overall STATUS: Pending
@@ -129,7 +143,7 @@ Nope.
 | Task | Status
 | -------------------------------------- | --------- |
 | Do sample application with multi source/sink | DONE |
-| Discuss function signatures with mentors | ... |
+| Discuss function signatures with mentors | DONE |
 
 
 
