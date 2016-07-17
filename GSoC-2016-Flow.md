@@ -25,6 +25,25 @@ For more info, please contact me!
 * [Reports] (#reports)
 
 # Reports
+## Week 8
+
+1) What did you get done this week?
+
+This week I finished writing most part of the documentation, tests, and examples. PgTAP unit tests were written to test all the signatures&parameters of the max flow functions and error handling was added where it was required. I also refactored the signature of maximum cardinality matching and edge disjoint paths after discussion with the mentors.
+
+2) What do you plan on doing next week?
+
+Next week I plan to do several things:
+ - Add more PgTAP tests covering other functions and checking of the actual results.
+ - Expand the pgr_edgedisjointpaths function in order to list all the actual paths and not just the number.
+ - Feasibility study on implementing other [possible implementations](https://jorlin.scripts.mit.edu/docs/papersfolder/O%28nm%29MaxFlow.pdf) of maxflow that offer even better complexities. Discussion with mentors on this topic.
+
+
+3) Are you blocked on anything?
+
+No.
+
+
 ## Week 7
 
 1) What did you get done this week?
