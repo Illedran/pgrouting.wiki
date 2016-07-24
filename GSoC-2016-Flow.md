@@ -25,6 +25,24 @@ For more info, please contact me!
 * [Reports] (#reports)
 
 # Reports
+## Week 9
+
+1) What did you get done this week?
+
+This week I started studying the algorithm in the paper I linked last week. It is quite complicated and requires knowledge of a lot of other algorithms (it is made up of different sub-algorithms with better complexities it can fall back to). I started prototyping these in Python. 
+For the rest of the week I implemented a way for the edge_disjoint_paths function to actually return the paths and not just their number.
+
+2) What do you plan on doing next week?
+
+Next week I plan to do several things:
+ - Continue studying additional max_flow implementations.
+ - Finish up all the possible signatures for the new edge_disjoint_paths function.
+ - While working this week, I realized that there are a lot of small things I can add and improve through the codebase, in regards to both functionality and efficiency.
+
+3) Are you blocked on anything?
+
+No.
+
 ## Week 8
 
 1) What did you get done this week?
