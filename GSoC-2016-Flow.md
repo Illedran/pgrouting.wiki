@@ -12,6 +12,7 @@ For more info, please contact me!
 ## Table of Contents
 * [Reports] (#reports)
 * [Plans] (#plans)
+    * [July 31](#july-31)
     * [July 12](#july-12)
     * [June 26](#june-26)
     * [June 17](#june-17)
@@ -25,6 +26,21 @@ For more info, please contact me!
 * [Reports] (#reports)
 
 # Reports
+## Week 10
+
+1) What did you get done this week?
+
+This week I did the code improvements I mentioned last week. All of the functions now have an additional return value that represents the ID of the original edge in the graph. This meant I had to refactor docs and tests.
+For the remainder of the week, a lot of work went into making sure the project builds correctly on Travis and Appveyor, with the tests included.
+
+2) What do you plan on doing next week?
+
+Next week I am going to be on holiday, so I will not be able to work.
+
+3) Are you blocked on anything?
+
+No.
+
 ## Week 9
 
 1) What did you get done this week?
