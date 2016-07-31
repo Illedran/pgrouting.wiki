@@ -159,19 +159,33 @@ Clean code, continue the documentation and possibly add different implementation
 Nope.
 
 # Plans
-## July 12
-* Plan date: July 12
-* overall STATUS: Pending
+## July 31
+* Plan date: July 31
+* overall STATUS: PENDING
 * Completed Date: 
 
 | Task | Status
 | -------------------------------------- | --------- |
-| Write docs | IN PROGRESS |
+| Expanded edge disjoint paths function for routes | DONE |
+| Added PgTAP tests for max flow applications | DONE |
+| Expanded all function signatures with edge_id | DONE |
+| Building on Travis & Appveyor | DONE |
+| Tests on Travis & Appveyor | DONE |
+| Study additional max flow algorithms | ... |
+
+## July 12
+* Plan date: July 12
+* overall STATUS: DONE
+* Completed Date: July 24
+
+| Task | Status
+| -------------------------------------- | --------- |
+| Write docs | DONE |
 | Discuss "basic" edge for function signatues | DONE |
 | Refactor maximum cardinality matching | DONE |
 | Added edge disjoint paths function | DONE |
 | Edge disjoint paths one/many to many/one | DONE |
-| Write automated tests with PgTAP | ... |
+| Write automated tests with PgTAP | DONE |
 
 ## June 26
 * Plan date: June 26
