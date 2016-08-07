@@ -34,7 +34,7 @@ As said in the last report, this week I was on holiday and could not work.
 
 2) What do you plan on doing next week?
 
-The release of pgRouting 2.3 is imminent. As such, I will mostly focus on completing all the user and developer documentation.
+The release of pgRouting 2.3 is imminent. As such, I will mostly focus on completing all the user and developer documentation by adding more examples, tests and improving the sample data.
 
 3) Are you blocked on anything?
 
